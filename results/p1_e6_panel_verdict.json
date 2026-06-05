@@ -1,0 +1,104 @@
+{
+  "script": "p1_e6_panel_llm.py",
+  "status": "EXPLORATORY §E8 inter-rater (NIE zastępuje zarejestrowanego intra-rater Haiku)",
+  "date": "2026-06-04",
+  "panel": [
+    "openai/gpt-4o",
+    "meta-llama/llama-3.1-70b-instruct",
+    "mistralai/mistral-large",
+    "deepseek/deepseek-chat"
+  ],
+  "dropped_models": [
+    "google/gemini-2.0-flash-001"
+  ],
+  "n_records": 100,
+  "temperature": 0.0,
+  "fleiss_kappa_interrater": 0.9770086628074064,
+  "cells": {
+    "pubmed_class1": {
+      "n": 50,
+      "per_model": {
+        "openai/gpt-4o": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "substitution",
+            50
+          ]
+        },
+        "meta-llama/llama-3.1-70b-instruct": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "substitution",
+            49
+          ]
+        },
+        "mistralai/mistral-large": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "substitution",
+            50
+          ]
+        },
+        "deepseek/deepseek-chat": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "substitution",
+            50
+          ]
+        }
+      },
+      "majority_deterministic_pct": 100.0,
+      "majority_dominant": [
+        "substitution",
+        50
+      ],
+      "majority_retain": true
+    },
+    "openalex_class5": {
+      "n": 50,
+      "per_model": {
+        "openai/gpt-4o": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "serialization-loss",
+            49
+          ]
+        },
+        "meta-llama/llama-3.1-70b-instruct": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "serialization-loss",
+            50
+          ]
+        },
+        "mistralai/mistral-large": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "serialization-loss",
+            49
+          ]
+        },
+        "deepseek/deepseek-chat": {
+          "deterministic_pct": 100.0,
+          "dominant": [
+            "serialization-loss",
+            50
+          ]
+        }
+      },
+      "majority_deterministic_pct": 100.0,
+      "majority_dominant": [
+        "serialization-loss",
+        49
+      ],
+      "majority_retain": true
+    }
+  },
+  "agreement_vs_registered_haiku_t1": {
+    "openai/gpt-4o": 0.91,
+    "meta-llama/llama-3.1-70b-instruct": 0.91,
+    "mistralai/mistral-large": 0.91,
+    "deepseek/deepseek-chat": 0.92
+  },
+  "is_dry_run": false
+}

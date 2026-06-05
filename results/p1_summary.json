@@ -1,0 +1,62 @@
+{
+  "n_papers": 4000,
+  "primary_classes": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "decision_table": {
+    "crossref": {
+      "greek": "faithful",
+      "math": "faithful",
+      "typographic": "faithful",
+      "whitespace": "faithful"
+    },
+    "openalex": {
+      "greek": "faithful",
+      "math": "faithful",
+      "typographic": "partial",
+      "whitespace": "loss"
+    },
+    "pubmed": {
+      "greek": "faithful",
+      "math": "faithful",
+      "typographic": "loss",
+      "whitespace": "faithful"
+    },
+    "s2": {
+      "greek": "faithful",
+      "math": "faithful",
+      "typographic": "faithful",
+      "whitespace": "partial"
+    }
+  },
+  "coverage": {
+    "pubmed": 0.9935,
+    "crossref": 0.75425,
+    "openalex": 0.99425,
+    "s2": 0.98325
+  },
+  "loss_cells": [
+    {
+      "class_id": 1,
+      "source": "pubmed"
+    },
+    {
+      "class_id": 5,
+      "source": "openalex"
+    }
+  ],
+  "fdr_loss_sig_cells": [
+    {
+      "class_id": 1,
+      "source": "pubmed"
+    },
+    {
+      "class_id": 5,
+      "source": "openalex"
+    }
+  ],
+  "is_dry_run": false
+}

@@ -1,0 +1,39 @@
+{
+  "script": "p1_e6_audit_llm.py + p1_e6_kappa.py",
+  "auditor": "claude-haiku-4-5-20251001 (LLM, blind, 2 passes temp=0)",
+  "cohen_kappa_intra_rater": 1.0,
+  "observed_agreement_t1_t2": 1.0,
+  "n_records": 100,
+  "retention_rule": "loss utrzymane jeśli górny CI<5% (już spełnione) AND deterministyczny mechanizm ≥90% (ambiguous w mianowniku)",
+  "cells": {
+    "pubmed_class1": {
+      "n": 50,
+      "deterministic_pct": 100.0,
+      "dominant": [
+        "substitution",
+        50
+      ],
+      "distribution": {
+        "substitution": 50
+      },
+      "verdict": "RETAINED (systematic loss)"
+    },
+    "openalex_class5": {
+      "n": 50,
+      "deterministic_pct": 100.0,
+      "dominant": [
+        "serialization-loss",
+        42
+      ],
+      "distribution": {
+        "serialization-loss": 42,
+        "substitution": 8
+      },
+      "verdict": "RETAINED (systematic loss)"
+    }
+  },
+  "key_unsealed": {
+    "A": "pubmed",
+    "B": "openalex"
+  }
+}

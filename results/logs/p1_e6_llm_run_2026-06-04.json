@@ -1,0 +1,15 @@
+{
+  "script": "p1_e6_audit_llm.py",
+  "date": "2026-06-04",
+  "model_requested": "claude-haiku-4-5",
+  "model_resolved": "claude-haiku-4-5-20251001",
+  "temperature_t1": 0.0,
+  "temperature_t2": 0.0,
+  "n_records": 100,
+  "t1_retries": 0,
+  "t1_ambiguous": 0,
+  "t2_retries": 0,
+  "t2_ambiguous": 0,
+  "blinding_note": "Prompt zbudowany wyłącznie z kolumn arkusza (source_code A/B). Klucz p1_e6_key.json NIE otwierany. Uwaga: rekord z api_abstract_excerpt zawierającym słowo 'PubMed' to TREŚĆ artykułu (autorzy przeszukiwali PubMed jako bazę), nie etykieta źródła — nie zdradza A/B.",
+  "is_dry_run": false
+}

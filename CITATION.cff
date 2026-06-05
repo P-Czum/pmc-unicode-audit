@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Unicode preservation in biomedical bibliographic APIs: a PMC Open Access audit"
+authors:
+  - family-names: Czuma
+    given-names: Przemysław
+type: software
+version: 1.0.0
+date-released: 2026-06-05
+doi: "10.5281/zenodo.20556349"
+url: "https://osf.io/269b5"
+license: MIT
+keywords:
+  - Unicode
+  - bibliographic metadata
+  - PubMed
+  - Crossref
+  - OpenAlex
+  - Semantic Scholar
+  - scientometrics
+  - reproducibility

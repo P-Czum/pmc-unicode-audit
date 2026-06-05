@@ -1,0 +1,726 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="psyg13200" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Psychogeriatrics</journal-id><journal-id journal-id-type="iso-abbrev">Psychogeriatrics</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="publisher-id">PSYG</journal-id><journal-title-group><journal-title>Psychogeriatrics</journal-title></journal-title-group><issn pub-type="ppub">1346-3500</issn><issn pub-type="epub">1479-8301</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12997142</article-id><article-id pub-id-type="pmcid-ver">PMC12997142.1</article-id><article-id pub-id-type="pmcaid">12997142</article-id><article-id pub-id-type="pmcaiid">12997142</article-id><article-id pub-id-type="pmid">39370134</article-id><article-id pub-id-type="doi">10.1111/psyg.13200</article-id><article-id pub-id-type="publisher-id">PSYG13200</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Death anxiety among the oldest old in <styled-content style="fixed-case" toggle="no">Germany</styled-content>. Evidence from the nationally representative ‘<styled-content style="fixed-case" toggle="no">Old Age</styled-content> in <styled-content style="fixed-case" toggle="no">Germany</styled-content> (<styled-content style="fixed-case" toggle="no">D80</styled-content>+)’</article-title><alt-title alt-title-type="right-running-head">Death anxiety among the oldest old</alt-title><alt-title alt-title-type="left-running-head">A. Hajek <italic toggle="no">et al.</italic>
+</alt-title></title-group><contrib-group><contrib id="psyg13200-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Hajek</surname><given-names initials="A">André</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6886-2745</contrib-id><xref rid="psyg13200-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>a.hajek@uke.de</email></address></contrib><contrib id="psyg13200-cr-0002" contrib-type="author"><name name-style="western"><surname>Jacob</surname><given-names initials="L">Louis</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1071-1239</contrib-id><xref rid="psyg13200-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="psyg13200-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="psyg13200-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="psyg13200-cr-0003" contrib-type="author"><name name-style="western"><surname>Pengpid</surname><given-names initials="S">Supa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7714-8869</contrib-id><xref rid="psyg13200-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="psyg13200-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="psyg13200-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="psyg13200-cr-0004" contrib-type="author"><name name-style="western"><surname>Peltzer</surname><given-names initials="K">Karl</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5980-0876</contrib-id><xref rid="psyg13200-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="psyg13200-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><xref rid="psyg13200-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="psyg13200-cr-0005" contrib-type="author"><name name-style="western"><surname>Gyasi</surname><given-names initials="RM">Razak M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6733-1539</contrib-id><xref rid="psyg13200-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref><xref rid="psyg13200-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="psyg13200-cr-0006" contrib-type="author"><name name-style="western"><surname>Soysal</surname><given-names initials="P">Pinar</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6042-1718</contrib-id><xref rid="psyg13200-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="psyg13200-cr-0007" contrib-type="author"><name name-style="western"><surname>Veronese</surname><given-names initials="N">Nicola</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9328-289X</contrib-id><xref rid="psyg13200-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="psyg13200-cr-0008" contrib-type="author"><name name-style="western"><surname>Kostev</surname><given-names initials="K">Karel</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2124-7227</contrib-id><xref rid="psyg13200-aff-0014" ref-type="aff">
+<sup>14</sup>
+</xref></contrib><contrib id="psyg13200-cr-0009" contrib-type="author"><name name-style="western"><surname>Aarabi</surname><given-names initials="G">Ghazal</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5484-2594</contrib-id><xref rid="psyg13200-aff-0015" ref-type="aff">
+<sup>15</sup>
+</xref></contrib><contrib id="psyg13200-cr-0010" contrib-type="author"><name name-style="western"><surname>König</surname><given-names initials="HH">Hans‐Helmut</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5711-6862</contrib-id><xref rid="psyg13200-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="psyg13200-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Health Economics and Health Services Research</named-content>
+<institution>University Medical Center Hamburg‐Eppendorf, Hamburg Center for Health Economics</institution>
+<city>Hamburg</city>
+<country country="DE">Germany</country>
+</aff><aff id="psyg13200-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">AP‐HP, Université Paris Cité, Lariboisière‐Fernand Widal Hospital</named-content>
+<institution>Department of Physical Medicine and Rehabilitation</institution>
+<city>Paris</city>
+<country country="FR">France</country>
+</aff><aff id="psyg13200-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Université Paris Cité, INSERM U1153</named-content>
+<institution>Epidemiology of Ageing and Neurodegenerative Diseases (EpiAgeing)</institution>
+<city>Paris</city>
+<country country="FR">France</country>
+</aff><aff id="psyg13200-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Research and Development Unit</named-content>
+<institution>Parc Sanitari Sant Joan de Déu, CIBERSAM, ISCIII</institution>
+<city>Barcelona</city>
+<country country="ES">Spain</country>
+</aff><aff id="psyg13200-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Health Education and Behavioural Sciences, Faculty of Public Health</named-content>
+<institution>Mahidol University</institution>
+<city>Bangkok</city>
+<country country="TH">Thailand</country>
+</aff><aff id="psyg13200-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Public Health</named-content>
+<institution>Sefako Makgatho Health Sciences University</institution>
+<city>Pretoria</city>
+<country country="ZA">South Africa</country>
+</aff><aff id="psyg13200-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Healthcare Administration, College of Medical and Health Science</named-content>
+<institution>Asia University</institution>
+<city>Taichung</city>
+<country country="TW">Taiwan</country>
+</aff><aff id="psyg13200-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychology</named-content>
+<institution>University of the Free State</institution>
+<city>Bloemfontein</city>
+<country country="ZA">South Africa</country>
+</aff><aff id="psyg13200-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychology, College of Medical and Health Science</named-content>
+<institution>Asia University</institution>
+<city>Taichung</city>
+<country country="TW">Taiwan</country>
+</aff><aff id="psyg13200-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<institution>African Population and Health Research Centre</institution>
+<city>Nairobi</city>
+<country country="KE">Kenya</country>
+</aff><aff id="psyg13200-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">National Centre for Naturopathic Medicine, Faculty of Health</named-content>
+<institution>Southern Cross University</institution>
+<city>Lismore</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="psyg13200-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<named-content content-type="organisation-division">Department of Geriatric Medicine, Faculty of Medicine</named-content>
+<institution>Bezmialem Vakif University</institution>
+<city>Istanbul</city>
+<country country="TR">Turkey</country>
+</aff><aff id="psyg13200-aff-0013">
+<label>
+<sup>13</sup>
+</label>
+<named-content content-type="organisation-division">Geriatrics Section, Department of Internal Medicine</named-content>
+<institution>University of Palermo</institution>
+<city>Palermo</city>
+<country country="IT">Italy</country>
+</aff><aff id="psyg13200-aff-0014">
+<label>
+<sup>14</sup>
+</label>
+<institution>University Hospital Marburg, Philipps‐University Marburg</institution>
+<city>Marburg</city>
+<country country="DE">Germany</country>
+</aff><aff id="psyg13200-aff-0015">
+<label>
+<sup>15</sup>
+</label>
+<named-content content-type="organisation-division">Department of Periodontics, Preventive and Restorative Dentistry, Centre for Dental and Oral Medicine</named-content>
+<institution>University Medical Centre Hamburg‐Eppendorf</institution>
+<city>Hamburg</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+Correspondence: Prof. André Hajek, PhD, Department of Health Economics and Health Services Research, University Medical Centre Hamburg‐Eppendorf, Martinistr. 52, 20246 Hamburg, Germany. Email <email>a.hajek@uke.de</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>06</day><month>10</month><year>2024</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2024</year></pub-date><volume>24</volume><issue seq="180">6</issue><issue-id pub-id-type="pmc-issue-id">509708</issue-id><issue-id pub-id-type="doi">10.1111/psyg.v24.6</issue-id><fpage>1347</fpage><lpage>1355</lpage><history><date date-type="rev-recd"><day>11</day><month>9</month><year>2024</year></date><date date-type="received"><day>22</day><month>7</month><year>2024</year></date><date date-type="accepted"><day>20</day><month>9</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>18</day><month>03</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>19</day><month>03</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-19 00:25:14.863"><day>19</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Psychogeriatrics</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of Japanese Psychogeriatric Society.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PSYG-24-1347.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PSYG-24-1347.pdf"/><abstract><title>Abstract</title><sec id="psyg13200-sec-0001"><title>Background</title><p>There is a lack of studies investigating death anxiety among the oldest old based on a large, nationally representative sample during the pandemic. Thus, our aim was to investigate the prevalence and determinants of death anxiety among the oldest old in Germany during the Covid‐19 pandemic.</p></sec><sec id="psyg13200-sec-0002"><title>Methods</title><p>Cross‐sectional data were taken from the ‘Old Age in Germany’ (D80+) study. This is a large, nationwide representative study including individuals 80 years and over living at home and individuals in institutionalised settings (<italic toggle="no">N</italic> = 9542 individuals in the analytic sample).</p></sec><sec id="psyg13200-sec-0003"><title>Results</title><p>Overall, 30% of the respondents reported the absence of death anxiety, 45.5% reported a rather not strong death anxiety, 20.2% reported a rather strong death anxiety, and 4.3% reported a very strong death anxiety. Linear regressions revealed that higher death anxiety was significantly associated with being female (β = 0.21, <italic toggle="no">P</italic> &lt; 0.01), younger age (β = −0.02, <italic toggle="no">P</italic> &lt; 0.001), being married (β = 0.09, <italic toggle="no">P</italic> &lt; 0.001), high education (compared to low education, β = 0.07, <italic toggle="no">P</italic> &lt; 0.05), the presence of meaning in life (β = 0.13, <italic toggle="no">P</italic> &lt; 0.001), higher loneliness levels (β = 0.18, <italic toggle="no">P</italic> &lt; 0.001), the presence of multimorbidity (β = 0.07, <italic toggle="no">P</italic> &lt; 0.05), and poorer self‐rated health (β = −0.07, <italic toggle="no">P</italic> &lt; 0.001). A further analysis showed that probable depression (β = 0.31, <italic toggle="no">P</italic> &lt; 0.001) is also associated with higher death anxiety.</p></sec><sec id="psyg13200-sec-0004"><title>Conclusion</title><p>About one in four individuals had a strong or very strong fear of death during the pandemic. Several sociodemographic, psychosocial, and health‐related factors are associated with higher death anxiety. This better understanding of the determinants of death anxiety can be relevant for, among others, the affected individuals, informal and professional carers, as well as friends and relatives.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="psyg13200-kwd-0001">aged, 80 and above</kwd><kwd id="psyg13200-kwd-0002">death anxiety</kwd><kwd id="psyg13200-kwd-0003">depression</kwd><kwd id="psyg13200-kwd-0004">fear of death</kwd><kwd id="psyg13200-kwd-0005">loneliness</kwd><kwd id="psyg13200-kwd-0008">oldest old</kwd></kwd-group><counts><fig-count count="0"/><table-count count="4"/><page-count count="9"/><word-count count="5500"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:18.03.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="psyg13200-body-0001"><sec id="psyg13200-sec-0005"><title>INTRODUCTION</title><p>Individuals aged 80 years and over – often referred to as the ‘oldest old’ – are frequently exposed to the topic of death. For example, some of their friends and relatives may already have died or are dying. Their own health also usually declines significantly during this period of life. This can lead individuals to come to terms with their own mortality. Particularly during the Covid‐19 pandemic (a threat to human existence), when individuals aged 80 years and over had a higher mortality rate from the Covid‐19 infection than younger people, individuals became particularly aware of their own mortality.<xref rid="psyg13200-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> This can lead to death anxiety (also known as ‘fear of death’), referring to an ‘emotional reaction provoked by anticipation of death generated by perceptions of a real or imaginary threat to the existence of one's own’<xref rid="psyg13200-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> (p. 225).</p><p>Death anxiety is associated with low well‐being,<xref rid="psyg13200-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> poor mental health,<xref rid="psyg13200-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> and suicidality.<xref rid="psyg13200-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> On the other hand, fear of death can also lead to living life more consciously and savouring life to the full, leading to positive outcomes. However, we assume that fear of death was more likely to be associated with negative outcomes during the pandemic, particularly due to pandemic‐related restrictions (e.g., travelling, contact restrictions, curfews).<xref rid="psyg13200-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+</p><p>Due to its potential consequences for well‐being and suicidality, knowledge about the prevalence and determinants of death anxiety is of great importance. Thus far, former research has focused on death anxiety in specific groups, such as individuals with cancer<xref rid="psyg13200-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> or individuals with HIV/AIDS.<xref rid="psyg13200-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> For example, a recent meta‐analysis showed that higher death anxiety was, among other things, associated with being female, worse mental health, younger age, low education, or low sense of meaning in life among individuals with cancer.<xref rid="psyg13200-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> It should be noted that such individual factors may overlap or interact.<xref rid="psyg13200-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Additionally, they encompass aspects such as a person's spirituality, former life experiences, cultural standards, social support, and the surrounding environment.<xref rid="psyg13200-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>Patra <italic toggle="yes">et al</italic>.<xref rid="psyg13200-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> conducted a systematic review and meta‐analysis on death anxiety during the times of the Covid‐19 pandemic. They found a death anxiety score of 42.9% among the general population, whereas the score was 56.4% (95% CI: 52.7% to 60.1%) among older adults. The existing four studies<xref rid="psyg13200-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="psyg13200-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="psyg13200-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="psyg13200-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> included in this meta‐analysis<xref rid="psyg13200-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> dealing with death anxiety among older adults exclusively used data from Turkey and the United Arab Emirates. Moreover, the four studies are united by the fact that they are based on selective samples between 100 and 350 older individuals.<xref rid="psyg13200-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="psyg13200-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="psyg13200-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="psyg13200-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> In her recent meta‐analysis, Letzner<xref rid="psyg13200-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> also pointed out that ‘expanding and diversifying the age range up to 80+ years old would be noteworthy’ (p. 404). Due to the lack of studies investigating death anxiety among the oldest old based on a large, nationally representative sample during the pandemic, our aim was to investigate the prevalence and determinants of death anxiety among the oldest old in Germany in this period of time. Using nationally representative data also ensures the generalisability of our findings.</p><p>Knowledge about the determinants of death anxiety during the Covid‐19 pandemic is of great importance – particularly in the light of potential future pandemics. It may also be of importance for private and professional caregivers to provide better emotional support. This may improve the satisfaction of individuals susceptible to high death anxiety. Furthermore, some factors associated with death anxiety are modifiable (e.g., loneliness) and have the potential to alter death anxiety. This, in turn, is important because – as noted earlier – death anxiety can contribute to suicidal ideation<xref rid="psyg13200-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> and low well‐being.<xref rid="psyg13200-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p></sec><sec sec-type="methods" id="psyg13200-sec-0006"><title>METHODS</title><sec id="psyg13200-sec-0007"><title>Sample</title><p>Data were taken from the ‘Old Age in Germany’ (D80+) study, which reflected a large, nationally representative sample of individuals aged 80 years and over living in Germany. Individuals residing in the community as well as those living in institutionalised settings, such as nursing homes, were included in the D80+ study.</p><p>The University of Cologne conducted the D80+ study in cooperation with the Cologne Centre for Ethics, Rights, Economics, and Social Sciences of Health (ceres) and the German Centre of Gerontology (DZA). Funding was provided by the Federal Ministry for Family Affairs, Senior Citizens, Women and Youth (BMFSFJ). A well‐known institute for market and social research (Infas) conducted the data collection.</p><p>Due to the pandemic, written questionnaires (rather than initially planned face‐to‐face interviews) were used. Data were collected from November 2020 to April 2021. Albrecht <italic toggle="yes">et al</italic>.<xref rid="psyg13200-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> provided more details about the D80+ study. The analytic sample equalled <italic toggle="yes">N</italic> = 9542 individuals.</p><p>The ethics board of the Medical Faculty at the University of Cologne approved the D80+ study (Protocol #: 19‐1387_1). The D80+ study is in line with the Helsinki Declaration. A short introduction and the privacy statement were included in the questionnaire. When respondents completed and returned the questionnaire, consent was provided.</p></sec><sec id="psyg13200-sec-0008"><title>Outcome</title><p>In line with prior research,<xref rid="psyg13200-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> death anxiety was assessed using a common single‐item measure. The exact wording was: ‘How strong is your fear of your own dying?’ Four response categories were given: 1 = not strong at all; 2 = rather not strong; 3 = rather strong; 4 = very strong). Such single‐item assessments are quite reliable across time and correlate moderately with multi‐item tools.<xref rid="psyg13200-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p></sec><sec id="psyg13200-sec-0009"><title>Independent variables</title><p>Following past research,<xref rid="psyg13200-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="psyg13200-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="psyg13200-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="psyg13200-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> determinants were selected for regression analysis. More precisely, sociodemographic factors were included as follows in regression analysis: Sex (men; women), age, family status (five categories: married, living together with spouse; married, living separated from spouse; divorced; widowed; single), presence of children (no; yes), living arrangement (private household; institutionalised setting), and education (following the ISCED‐11 classification:<xref rid="psyg13200-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> low education; medium education; high education). The presence of physical activity (no; yes) was added as a lifestyle factor in regression analysis. Meaning in life (no; neither; yes; dichotomised into: no/neither or yes) and loneliness (single item ranging from 1 = never or almost never to 4 = always or almost always, whereby higher scores reflect higher loneliness levels) were added as psychosocial factors in regression analysis.</p><p>Health‐related factors were included as follows in regression analysis. Self‐rated health is based on a single‐item measure with four response options (from 1 = very bad to 4 = very good), functional impairment is based on a modified version of the Instrumental Activities of Daily Living (IADL) created by Lawton <italic toggle="yes">et al</italic>.<xref rid="psyg13200-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> It consists of seven items. By averaging the items, the final score was created. This final score ranges from 0 to 2, with higher values reflecting higher functional impairment. As is common, multimorbidity was defined as the presence of two or more chronic conditions. To this end, 21 chronic conditions, such as stroke or cancer, were considered. The chronic conditions are based on the multimorbidity index in old age.<xref rid="psyg13200-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="psyg13200-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>In further analysis, probable depression was quantified using the ‘Short Form of the Depression in Old Age Scale’ (DIA‐S4), which has favourable psychometric properties.<xref rid="psyg13200-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="psyg13200-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> The score of the DIA‐S4 ranges from 0 to 4, whereby higher values reflect more depressive symptoms. A cut‐off score of 1.5 was used to indicate probable depression following former research.<xref rid="psyg13200-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Probable depression was only included in this further model due to the unclear directionality<xref rid="psyg13200-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> between probable depression and death anxiety. In an additional model, it was also assessed for the factor of how the Covid‐19 pandemic has influenced one's health (from 1 = not at all to 5 = very strong).</p></sec><sec id="psyg13200-sec-0010"><title>Statistical analysis</title><p>First, the characteristics of the analytic sample are shown. Thereafter, the prevalence of death anxiety among the total sample and for certain subgroups (for example, by age groups, sex, marital status, living arrangement, or education) is provided. Subsequently, multiple linear regressions were used to investigate the determinants of death anxiety. Cluster‐robust standard errors (clustered at the individual level) were calculated. Sampling weights were used to account for the sampling design and non‐response.<xref rid="psyg13200-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p><p>In sensitivity analyses, ordered logistic regressions were used rather than linear regressions. Listwise deletion was first used. However, to account for missing data, a full‐information maximum likelihood (FIML) approach<xref rid="psyg13200-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> was additionally used. Variance inflation factors (VIFs) were calculated. However, the average VIF was 1.42 (with the highest VIF equalling 2.10), indicating the absence of multicollinearity. Statistical significance was set at <italic toggle="yes">P</italic> &lt; 0.05 in this study. Statistical analyses were performed using Stata 18.0 (Stata Corp., College Station, TX, USA).</p></sec></sec><sec sec-type="results" id="psyg13200-sec-0011"><title>RESULTS</title><sec id="psyg13200-sec-0012"><title>Sample characteristics and prevalence</title><p>Sample characteristics for the weighted analytic sample (n = 9542 individuals) are shown in Table <xref rid="psyg13200-tbl-0001" ref-type="table">1</xref>. The average age equalled 85.5 years (SD: 4.1 years, 80 to 100 years), with 61.8% of the individuals being female. Moreover, 90.0% of the individuals resided in a private household. More details are displayed in Table <xref rid="psyg13200-tbl-0001" ref-type="table">1</xref>.</p><table-wrap position="float" id="psyg13200-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Sample characteristics (analytic sample, with <italic toggle="no">N</italic> = 9542 individuals, weighted)</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Variables</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic> (%)/mean (SD)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Men</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3650 (38.2%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Women</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5892 (61.8%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, years</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">85.5 (4.1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Marital status</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Married, living together with spouse</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3831 (40.5%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Other: married, living separated from spouse; widowed; divorced; single</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5622 (59.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Presence of children</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">No</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">954 (10.0%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Yes</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">8588 (90.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Education</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Low education</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2106 (22.8%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Medium education</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4787 (51.8%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">High education</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2341 (25.4%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Living situation</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Private household</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">8584 (90.0%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Institutionalised setting</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">958 (10.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Physical activity</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">No</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4134 (43.3%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Yes</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5408 (56.7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Meaning in life</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Neither/no</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1979 (21.5%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Yes</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7237 (78.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Loneliness, 1 to 4, higher values reflect higher loneliness levels</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1.7 (0.8)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multimorbidity, two or more chronic conditions</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Absence of multimorbidity</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">960 (10.2%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Presence of multimorbidity</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">8440 (89.8%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Self‐rated health, 1 to 4, higher values reflect a more favourable self‐rated health</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2.6 (0.7)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Functional impairment, 0 to 2, higher values reflect a higher functional impairment</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">0.6 (0.7)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Probable depression</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Absence of probable depression</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5180 (59.6%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Presence of probable depression</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3506 (40.4%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Effect of the pandemic on one's own health, 1 to 5, higher values reflect stronger influence</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1.4 (0.8)</td></tr></tbody></table></table-wrap><p>In Table <xref rid="psyg13200-tbl-0002" ref-type="table">2</xref>, prevalence rates are shown (total sample), as well as by certain important subgroups. Overall, 30% of the respondents reported the absence of death anxiety, 45.5% reported a rather not strong death anxiety, 20.2% reported a rather strong death anxiety, and 4.3% reported a very strong death anxiety. Particular high differences in the prevalence rate were present between individuals with probable depression (e.g., strong or very strong death anxiety: 34.8%) and individuals without probable depression (strong or very strong death anxiety: 17.3%). Additional details are depicted in Table <xref rid="psyg13200-tbl-0002" ref-type="table">2</xref>.</p><table-wrap position="float" id="psyg13200-tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Prevalence rates (total sample and for certain groups; weighted)</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th colspan="4" align="center" valign="bottom" rowspan="1">Death anxiety (95% CI)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Group</th><th align="center" valign="bottom" rowspan="1" colspan="1">Not strong at all</th><th align="center" valign="bottom" rowspan="1" colspan="1">Rather not strong</th><th align="center" valign="bottom" rowspan="1" colspan="1">Rather strong</th><th align="center" valign="bottom" rowspan="1" colspan="1">Very strong</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Total sample</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.0% (29.0%–31.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">45.5% (44.4%–46.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.2% (19.2%–21.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.3% (3.8%–4.8%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">31.8% (30.3%–33.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">46.8 (45.1%–48.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">18.2% (17.0%–19.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.2% (2.7%–3.9%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">28.9% (27.5%–30.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">44.8 (43.2%–46.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">21.4% (20.1%–22.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.9% (4.3%–5.7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age group</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">80–84</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">29.0% (27.6%–30.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">46.0% (44.5%–47.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.6% (19.3%–21.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.5% (3.9%–5.2%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">85–89</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">31.3% (29.4%–33.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">44.3% (42.3%–46.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.2% (18.7%–21.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.2% (3.4%–5.1%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">90+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">32.1% (29.6%–34.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">45.8% (42.9%–48.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">18.4% (16.3%–20.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.7% (2.8%–5.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Family status</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Married</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">28.1% (26.7%–29.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">47.4% (45.8%–49.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.8% (19.4%–22.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.7% (3.1%–4.3%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Other<xref rid="psyg13200-note-0001" ref-type="table-fn">
+<sup>†</sup>
+</xref>
+</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">31.1% (29.6%–32.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">44.3% (42.6%–45.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.0% (18.7%–21.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.7% (4.1%–5.4%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Living arrangement</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Private household</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">29.8% (28.8%–30.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">46.0% (44.9%–47.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">19.9% (19.0%–20.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.3% (3.8%–4.8%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Institutionalised setting</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">32.2% (27.9%–36.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">41.1% (36.4%–45.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">22.3% (18.4%–26.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.5% (2.7%–7.4%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Education</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Low education</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">31.7% (29.4%–34.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">44.7% (42.0%–47.4%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">17.9% (16.1%–19.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5.7% (4.7%–7.0%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Medium education</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.1% (28.6%–31.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">44.4% (42.7%–46.0%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">21.2% (19.9%–22.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.4% (3.7%–5.2%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">High education</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">28.2% (26.3%–30.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">48.6% (46.5%–50.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.4% (18.7%–22.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2.7% (2.1%–3.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Region</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">West Germany</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.0% (28.8%–31.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">46.3% (45.0%–47.7%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">19.8% (18.8%–20.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.9% (3.4%–4.4%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">East Germany</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.0% (28.2%–31.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">42.7% (40.5%–44.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">21.6% (19.5%–23.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5.8% (4.6%–7.3%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Citizenship</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Other citizenship</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.5% (22.7%–39.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">48.8% (39.6%–58.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">16.1% (10.1%–24.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.6% (1.9%–10.5%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">German citizenship</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">30.2% (29.1%–31.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">45.6% (44.4%–46.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.1% (19.2%–21.0%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.2% (3.7%–4.7%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Depression</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Absence of probable depression</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">33.8% (32.4%–35.2%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">49.0% (47.5%–50.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">15.2% (14.2%–16.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2.1% (1.7%–2.5%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Presence of probable depression</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">23.9% (22.2%–25.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">41.4% (39.3%–43.5%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">27.0% (25.4%–28.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">7.8% (6.7%–9.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multimorbidity</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Absence of multimorbidity</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">36.8% (33.5%–40.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">44.6% (41.3%–47.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">15.1% (12.9%–17.6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">3.5% (2.5%–4.9%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Presence of multimorbidity</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">29.2% (28.1%–30.3%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">45.7% (44.4%–46.9%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">20.8% (19.8%–21.8%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4.4% (3.9%–4.9%)</td></tr></tbody></table><table-wrap-foot id="psyg13200-ntgp-0001"><fn id="psyg13200-note-0001"><label>
+<sup>†</sup>
+</label><p>Other includes: married, living separated from spouse, divorced, widowed, single.</p></fn></table-wrap-foot></table-wrap></sec><sec id="psyg13200-sec-0013"><title>Determinants of death anxiety</title><p>In Table <xref rid="psyg13200-tbl-0003" ref-type="table">3</xref>, the findings of regression analyses are shown (second column: with listwise deletion to handle missing data; third column: with FIML to handle missing data). We particularly refer to the regressions with FIML to address missing data in this section. However, it should be emphasised that both (i.e., models with listwise deletion and models with FIML) produced very similar results (in terms of significance and effect size).</p><table-wrap position="float" id="psyg13200-tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Determinants of death anxiety: results of linear regressions</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Independent variables</th><th align="center" valign="bottom" rowspan="1" colspan="1">Death anxiety (with listwise deletion to handle missing data)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Death anxiety (with full‐information maximum likelihood to handle missing data)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex: women (reference category: men)</td><td align="center" valign="top" rowspan="1" colspan="1">0.22<xref rid="psyg13200-note-0003" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.21<xref rid="psyg13200-note-0003" ref-type="table-fn">**</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.08–0.36)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.08–0.35)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.03 to −0.01)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.03 to −0.01)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Marital status: married (reference category: other<xref rid="psyg13200-note-0006" ref-type="table-fn">
+<sup>†</sup>
+</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">0.09<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.09<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.04–0.14)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.05–0.13)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Presence of at least one child: yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.03</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.05–0.09)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.04–0.10)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Living arrangement: institutionalised setting (reference category: private household)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.09<xref rid="psyg13200-note-0005" ref-type="table-fn">+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.18–0.01)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.16–0.03)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Education</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Medium (reference: low)</td><td align="center" valign="top" rowspan="1" colspan="1">0.06<xref rid="psyg13200-note-0004" ref-type="table-fn">*</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.04</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.00–.11)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.01–0.09)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">High</td><td align="center" valign="top" rowspan="1" colspan="1">0.09<xref rid="psyg13200-note-0003" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.07<xref rid="psyg13200-note-0004" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.02–0.15)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.01–0.13)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sports activity: yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.06–0.03)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.07–0.02)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Meaning in life: yes (reference category: neither/no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.14<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.13<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.08–0.19)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.08–0.18)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Loneliness (1 = never/almost never to 4 = almost or almost always, with higher values reflecting higher loneliness levels)</td><td align="center" valign="top" rowspan="1" colspan="1">0.18<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.18<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.15–.21)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.14–0.21)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multimorbidity (i.e., at least two chronic conditions): yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.09<xref rid="psyg13200-note-0003" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.07<xref rid="psyg13200-note-0004" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.03–0.15)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.01–0.13)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Self‐rated health (1 = very bad to 4 = very good)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.06<xref rid="psyg13200-note-0003" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.07<xref rid="psyg13200-note-0002" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.10 to −0.02)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.10 to −0.03)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Functional impairment (Instrumental Activities of Daily Living; ranging from 0 to 2, with higher values reflect higher functional impairment)</td><td align="center" valign="top" rowspan="1" colspan="1">0.04<xref rid="psyg13200-note-0005" ref-type="table-fn">+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.03</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.01–0.08)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.01–0.07)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Observations</td><td align="center" valign="top" rowspan="1" colspan="1">8682</td><td align="center" valign="top" rowspan="1" colspan="1">9542</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">R</italic>
+<sup>2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.04</td><td align="center" valign="top" rowspan="1" colspan="1">0.04</td></tr></tbody></table><table-wrap-foot id="psyg13200-ntgp-0002"><fn id="psyg13200-note-0002"><label>***</label><p>
+<italic toggle="yes">P</italic> &lt; 0.001;</p></fn><fn id="psyg13200-note-0003"><label>**</label><p>
+<italic toggle="yes">P</italic> &lt; 0.01;</p></fn><fn id="psyg13200-note-0004"><label>*</label><p>
+<italic toggle="yes">P</italic> &lt; 0.05;</p></fn><fn id="psyg13200-note-0005"><label>
+<sup>+</sup>
+</label><p>
+<italic toggle="yes">P</italic> &lt; 0.10.</p></fn><fn id="psyg13200-note-0006"><label>
+<sup>†</sup>
+</label><p>Other includes: married, living separated from spouse, divorced, widowed, single.</p></fn><fn id="psyg13200-note-0007"><p>Unstandardised beta coefficients are displayed; 95% CI in parentheses; cluster‐robust standard errors were calculated; weights were used; adjusted for sample cells (used for the stratification of the secondary sampling unit).</p></fn></table-wrap-foot></table-wrap><p>Linear regressions revealed that higher death anxiety was significantly associated with being female (β = 0.21, <italic toggle="yes">P</italic> &lt; 0.01), younger age (β = −0.02, <italic toggle="yes">P</italic> &lt; 0.001), being married (β = 0.09, <italic toggle="yes">P</italic> &lt; 0.001), high education (compared to low education, β = 0.07, <italic toggle="yes">P</italic> &lt; 0.05), the presence of meaning in life (β = 0.13, <italic toggle="yes">P</italic> &lt; 0.001), higher loneliness levels (β = 0.18, <italic toggle="yes">P</italic> &lt; 0.001), the presence of multimorbidity (β = 0.07, <italic toggle="yes">P</italic> &lt; 0.05), and poorer self‐rated health (β = −0.07, <italic toggle="yes">P</italic> &lt; 0.001). In another model, linear regressions were replaced by ordinal logistic regressions (see Table <xref rid="psyg13200-supitem-0001" ref-type="supplementary-material">S1</xref>). Findings remained virtually the same in terms of significance.</p><p>In a further analysis, probable depression was added as an independent variable (see Table <xref rid="psyg13200-tbl-0004" ref-type="table">4</xref>). The findings were mostly comparable. It should be noted that the beta coefficient for loneliness was somewhat attenuated but remained significant. Probable depression was associated with higher death anxiety (β = 0.31, <italic toggle="yes">P</italic> &lt; 0.001), whereas the significant association between poorer self‐rated health and higher death anxiety disappeared in this model.</p><table-wrap position="float" id="psyg13200-tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Determinants of death anxiety: results of linear regressions (with probable depression as independent variable)</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Independent variables</th><th align="left" valign="bottom" rowspan="1" colspan="1">Death anxiety (with listwise deletion to handle missing data)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Death anxiety (with full‐information maximum likelihood to handle missing data)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex: women (reference category: men)</td><td align="center" valign="top" rowspan="1" colspan="1">0.18<xref rid="psyg13200-note-0010" ref-type="table-fn">*</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.19<xref rid="psyg13200-note-0009" ref-type="table-fn">**</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.04–0.32)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.06–0.33)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02<xref rid="psyg13200-note-0009" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02<xref rid="psyg13200-note-0009" ref-type="table-fn">**</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.03 to −0.01)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.03 to −0.01)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Marital status: married (reference category: other<xref rid="psyg13200-note-0012" ref-type="table-fn">
+<sup>†</sup>
+</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">0.08<xref rid="psyg13200-note-0009" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.08<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.03–0.13)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.03–0.12)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Presence of at least one child: yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td><td align="center" valign="top" rowspan="1" colspan="1">0.02</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.06–0.09)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.04–0.09)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Living arrangement: institutionalised setting (reference category: private household)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.08</td><td align="center" valign="top" rowspan="1" colspan="1">−0.06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.18–0.02)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.15–0.03)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Education</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Medium (reference: low)</td><td align="center" valign="top" rowspan="1" colspan="1">0.04</td><td align="center" valign="top" rowspan="1" colspan="1">0.04<xref rid="psyg13200-note-0011" ref-type="table-fn">+</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.01–0.10)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.01–0.09)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">High</td><td align="center" valign="top" rowspan="1" colspan="1">0.08<xref rid="psyg13200-note-0010" ref-type="table-fn">*</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.07<xref rid="psyg13200-note-0010" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.01–0.14)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.01–0.14)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sports activity: yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02</td><td align="center" valign="top" rowspan="1" colspan="1">−0.03</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.07–0.02)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.07–0.02)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Meaning in life: yes (reference category: neither/no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.20<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.19<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.14–0.25)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.14–0.24)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Loneliness (1 = never/almost never to 4 = almost or almost always, with higher values reflecting higher loneliness levels)</td><td align="center" valign="top" rowspan="1" colspan="1">0.12<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.12<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.08–0.16)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.09–0.16)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multimorbidity (i.e., at least two chronic conditions): yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.08<xref rid="psyg13200-note-0009" ref-type="table-fn">**</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.07<xref rid="psyg13200-note-0010" ref-type="table-fn">*</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.02–0.15)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.01–0.13)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Self‐rated health (1 = very bad to 4 = very good)</td><td align="center" valign="top" rowspan="1" colspan="1">−0.01</td><td align="center" valign="top" rowspan="1" colspan="1">−0.02</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.05–0.03)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.05–0.02)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Functional impairment (Instrumental Activities of Daily Living; ranging from 0 to 2, with higher values reflect higher functional impairment)</td><td align="center" valign="top" rowspan="1" colspan="1">0.01</td><td align="center" valign="top" rowspan="1" colspan="1">−0.00</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(−0.03–0.06)</td><td align="center" valign="top" rowspan="1" colspan="1">(−0.04–0.04)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Probable depression: yes (reference category: no)</td><td align="center" valign="top" rowspan="1" colspan="1">0.32<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.31<xref rid="psyg13200-note-0008" ref-type="table-fn">***</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">(0.27–0.37)</td><td align="center" valign="top" rowspan="1" colspan="1">(0.27–0.36)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Observations</td><td align="center" valign="top" rowspan="1" colspan="1">8010</td><td align="center" valign="top" rowspan="1" colspan="1">9542</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">R</italic>
+<sup>2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">0.06</td><td align="center" valign="top" rowspan="1" colspan="1">0.06</td></tr></tbody></table><table-wrap-foot id="psyg13200-ntgp-0003"><fn id="psyg13200-note-0008"><label>***</label><p>
+<italic toggle="yes">P</italic> &lt; 0.001;</p></fn><fn id="psyg13200-note-0009"><label>**</label><p>
+<italic toggle="yes">P</italic> &lt; 0.01;</p></fn><fn id="psyg13200-note-0010"><label>*</label><p>
+<italic toggle="yes">P</italic> &lt; 0.05;</p></fn><fn id="psyg13200-note-0011"><label>
+<sup>+</sup>
+</label><p>
+<italic toggle="yes">P</italic> &lt; 0.10.</p></fn><fn id="psyg13200-note-0012"><label>
+<sup>†</sup>
+</label><p>Other includes: married, living separated from spouse, divorced, widowed, single.</p></fn><fn id="psyg13200-note-0013"><p>Unstandardised beta coefficients are displayed; 95% CI in parentheses; cluster‐robust standard errors were calculated; weights were used; adjusted for sample cells (used for the stratification of the secondary sampling unit).</p></fn></table-wrap-foot></table-wrap><p>In another model, the factor of how the Covid‐19 pandemic has influenced one's health was added to our regression model. A stronger influence of one's own health due to the pandemic was associated with higher death anxiety (β = 0.04, <italic toggle="yes">P</italic> &lt; 0.01). The other findings remained nearly the same in terms of effect size and significance.</p></sec></sec><sec sec-type="discussion" id="psyg13200-sec-0014"><title>DISCUSSION</title><p>The aim of this study was to investigate the prevalence and determinants of death anxiety among the oldest old in Germany during the Covid‐19 pandemic. We have shown that death anxiety is strong or very strong in about one in four individuals. Some sociodemographic, psychosocial, and health‐related factors are associated with higher death anxiety. Based on data from a large, nationally representative sample, our present study markedly extends our current understanding in this research area based on small, selective samples conducted during the Covid‐19 pandemic.</p><p>Our reported prevalence rates are lower compared to the death anxiety scores reported by a previous meta‐analysis.<xref rid="psyg13200-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> However, this former meta‐analysis converted the average score (raw score) to a standard score. Due to these methodological differences, these rates are hardly comparable. Conducted during the pandemic and using a single‐item tool (five response categories from 1 = disagree strongly to 5 = agree strongly; item: ‘I am afraid of death’), a former study<xref rid="psyg13200-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> showed that 26.3% agree ‘a little’ and 18.8% agreed ‘strongly’ to this item (453 adult MTurk workers in the United States). Such prevalence rates are roughly comparable. The high rate of individuals reporting strong death anxiety may be explained by the fact that data collection took place in a very early stage of the Covid‐19 pandemic (April 15, 2020).</p><p>With regard to sociodemographic factors, we found that higher death anxiety was significantly associated with being female, having a younger age, being married, and having a high education. This is partly (female and younger age) in accordance with previous research.<xref rid="psyg13200-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> Former research has already demonstrated the link between being female and higher death anxiety.<xref rid="psyg13200-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> This is often attributed to a higher tendency to worry among women.<xref rid="psyg13200-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> The factor that women outlive their husbands and then die without their partners may also be of importance here. Following the death anxiety model suggested by Tomer and Eliason,<xref rid="psyg13200-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> regret about the future may be particularly strong among individuals aged 80 years (e.g., compared to individuals 95 years old) because the former group has even more lifetime to lose. Death could also lose some of its horror in very old age, as one has already seen many friends and relatives die. Death could also be seen in part as a release from the discomforts of old age.</p><p>The fact that highly educated people (compared to individuals with low education) have a greater fear of death in our study may be explained by the fact that they may have more to lose in their view (such as friends and family still alive, various cognitive activities, travelling).<xref rid="psyg13200-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Such factors may be less pronounced in less educated individuals as many friends may have already died, which may reflect a lower death anxiety among individuals with low education. Moreover, a high death anxiety among married individuals may be explained in particular by the fact that these individuals are afraid of being separated by death from their partner<xref rid="psyg13200-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> – who they presumably have been with for a long time.</p><p>With regard to psychosocial factors, the presence of meaning in life and higher loneliness were associated with higher death anxiety. This might seem counterintuitive at first glance, as a meaning in life might seem reassuring (with a potential anxiety‐relieving effect)<xref rid="psyg13200-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="psyg13200-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>. However, from our point of view, such findings are very plausible, as meaning in life could also be linked to fears of loss, for example, the realisation that this meaningful life may one day come to an end. A sense of purpose can also reflect valuable friendships and relationships with relatives that he or she does not want to give up and are afraid of losing. The association between higher loneliness levels and higher death anxiety may particularly reflect the fact that individuals do not want to die alone but rather long for warmth, contact, and security at the end of their lives.<xref rid="psyg13200-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</p><p>In terms of health‐related factors, poorer self‐rated health and the presence of multimorbidity were associated with higher death anxiety in our study. Generally, poorer health is likely to make individuals even more aware of their own mortality – especially in pandemic times.<xref rid="psyg13200-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> This may contribute to a higher death anxiety. Moreover, a former meta‐analysis also showed a strong association between mental health and death anxiety<xref rid="psyg13200-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> – aligning with our results. Such an association is highly plausible. For example, depression is associated with a negative outlook on life and is also associated with pain.<xref rid="psyg13200-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="psyg13200-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> Both factors may increase the awareness of their own mortality, which in turn can contribute to a higher death anxiety.</p><p>When interpreting our present findings, some strengths and shortcomings should be kept in mind. Data were taken from a very large sample representing the population aged 80 and over residing in Germany. Both individuals residing in private households and those living in institutionalised surroundings were included. Death anxiety was assessed using a single‐item measure with a high face validity.<xref rid="psyg13200-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Nevertheless, future research could use multi‐item tools to better capture the complexity of death anxiety. One shortcoming of the D80+, particularly in terms of directionality, is its cross‐sectional design. Other factors (e.g., trust in political parties) could also be of relevance and should be examined in upcoming research.</p><p>In conclusion, one in four individuals aged 80 years and over had a strong or very strong fear of death in Germany during the Covid‐19 pandemic. A variety of factors (sociodemographic, psychosocial, and health‐related factors) were associated with higher death anxiety. This may help to provide targeted support for people at risk for high levels of death anxiety. This better understanding of the determinants of death anxiety can be relevant for, among others, the affected individuals, informal and professional carers, as well as friends and relatives. Future research using longitudinal data would be beneficial. Comparisons between countries may also be of interest.</p></sec><sec id="psyg13200-sec-0016"><title>FUNDING INFORMATION</title><p>None.</p></sec><sec sec-type="COI-statement" id="psyg13200-sec-0017"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></sec><sec id="psyg13200-sec-0018"><title>ETHICS STATEMENT</title><p>The ethics board of the Medical Faculty at the University of Cologne (Protocol #: 19‐1387_1) approved the D80+ study. The D80+ study is in line with the Helsinki Declaration. The interviews were only conducted with the consent of the interviewees. The questionnaire itself contains a brief introduction and the privacy policy. Consent is given when the respondents complete and return the questionnaire.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="psyg13200-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supplementary Table S1.</bold> Determinants of death anxiety: results of ordinal logistic regressions.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PSYG-24-1347-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="psyg13200-sec-0015"><title>ACKNOWLEDGMENTS</title><p>None.</p></ack><sec sec-type="data-availability" id="psyg13200-sec-0020"><title>DATA AVAILABILITY STATEMENT</title><p>All data are available from the German Centre of Gerontology. For further details (application for data use): <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.dza.de/en/research/fdz/access%E2%80%90to%E2%80%90data/application" ext-link-type="uri" specific-use="software is-supplemented-by">https://www.dza.de/en/research/fdz/access-to-data/application</ext-link>.</p></sec><ref-list id="psyg13200-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="psyg13200-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="psyg13200-cit-0001">
+<string-name name-style="western">
+<surname>Özgüç</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaplan Serin</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanriverdi</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Death anxiety associated with coronavirus (COVID‐19) disease: a systematic review and meta‐analysis</article-title>. <source>OMEGA – J Death Dying</source>
+<year>2024</year>; <volume>88</volume>: <fpage>823</fpage>–<lpage>856</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00302228211050503</pub-id><pub-id pub-id-type="pmcid">PMC10768329</pub-id><pub-id pub-id-type="pmid">34622711</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="psyg13200-cit-0002">
+<string-name name-style="western">
+<surname>Mercês</surname>
+<given-names>CAMF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Souto</surname>
+<given-names>JSS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaccaro</surname>
+<given-names>KRL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Souza</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Primo</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandão</surname>
+<given-names>MAG</given-names>
+</string-name>. <article-title>Death anxiety: concept analysis and clarification of nursing diagnosis</article-title>. <source>Int J Nurs Knowl</source>
+<year>2020</year>; <volume>31</volume>: <fpage>218</fpage>–<lpage>227</lpage>.<pub-id pub-id-type="pmid">31538748</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/2047-3095.12260</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="psyg13200-cit-0003">
+<string-name name-style="western">
+<surname>Karabağ Aydın</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fidan</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>The effect of nurses' death anxiety on life satisfaction during the COVID‐19 pandemic in Turkey</article-title>. <source>J Relig Health</source>
+<year>2022</year>; <volume>61</volume>: <fpage>811</fpage>–<lpage>826</lpage>.<pub-id pub-id-type="pmid">34313909</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10943-021-01357-9</pub-id><pub-id pub-id-type="pmcid">PMC8313412</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="psyg13200-cit-0004">
+<string-name name-style="western">
+<surname>Letzner</surname>
+<given-names>RD</given-names>
+</string-name>. <article-title>Death anxiety in connection to anxiety and depressive disorders: a meta‐analysis on emotional distress in clinical and community samples</article-title>. <source>Death Stud</source>
+<year>2024</year>; <volume>48</volume>: <fpage>393</fpage>–<lpage>406</lpage>.<pub-id pub-id-type="pmid">37416947</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/07481187.2023.2230556</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="psyg13200-cit-0005">
+<string-name name-style="western">
+<surname>Sims</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menzies</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menzies</surname>
+<given-names>RG</given-names>
+</string-name>. <article-title>A systematic review of the relationship between death anxiety, capability for suicide, and suicidality</article-title>. <source>Death Stud</source>
+<year>2024</year>; <volume>48</volume>: <fpage>16</fpage>–<lpage>26</lpage>.<pub-id pub-id-type="pmid">36802373</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/07481187.2023.2179686</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="psyg13200-cit-0006">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dong</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>
+<given-names>H</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. <article-title>Correlates of death anxiety for patients with cancer: a systematic review and meta‐analysis</article-title>. <source>J Clin Nurs</source>
+<year>2024</year>; <volume>33</volume>: <fpage>1933</fpage>–<lpage>1947</lpage>.<pub-id pub-id-type="pmid">38284499</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jocn.17021</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="psyg13200-cit-0007">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>BL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henderson</surname>
+<given-names>CE</given-names>
+</string-name>. <article-title>Death anxiety in persons with HIV/AIDS: a systematic review and meta‐analysis</article-title>. <source>Death Stud</source>
+<year>2012</year>; <volume>36</volume>: <fpage>640</fpage>–<lpage>663</lpage>.<pub-id pub-id-type="pmid">24563943</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/07481187.2011.604467</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="psyg13200-cit-0008">
+<string-name name-style="western">
+<surname>Kisvetrova</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kralova</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Basic factors influencing death anxiety</article-title>. <source>Ceskoslovenska Psychol</source>
+<year>2014</year>; <volume>58</volume>: <fpage>41</fpage>–<lpage>51</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="psyg13200-cit-0009">
+<string-name name-style="western">
+<surname>Patra</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muda</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ketut Acwin Dwijendra</surname>
+<given-names>N</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. <article-title>A systematic review and meta‐analysis on death anxiety during COVID‐19 pandemic</article-title>. <source>OMEGA‐J Death Dying</source>
+<year>2023</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00302228221144791</pub-id><pub-id pub-id-type="pmcid">PMC10311374</pub-id><pub-id pub-id-type="pmid">37384902</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="psyg13200-cit-0010">
+<string-name name-style="western">
+<surname>Rababa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayajneh</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bani‐Iss</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Association of Death Anxiety with spiritual well‐being and religious coping in older adults during the COVID‐19 pandemic</article-title>. <source>J Relig Health</source>
+<year>2021</year>; <volume>60</volume>: <fpage>50</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="pmid">33284402</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10943-020-01129-x</pub-id><pub-id pub-id-type="pmcid">PMC7719733</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="psyg13200-cit-0011">
+<string-name name-style="western">
+<surname>Guner</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Erdogan</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demir</surname>
+<given-names>I</given-names>
+</string-name>. <article-title>The effect of loneliness on death anxiety in the elderly during the COVID‐19 pandemic</article-title>. <source>OMEGA – J Death Dying</source>
+<year>2023</year>; <volume>87</volume>: <fpage>262</fpage>–<lpage>282</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00302228211010587</pub-id><pub-id pub-id-type="pmcid">PMC8060692</pub-id><pub-id pub-id-type="pmid">33878967</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="psyg13200-cit-0012">
+<string-name name-style="western">
+<surname>Erbesler</surname>
+<given-names>ZA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demir</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Determination of death anxiety and death‐related depression levels in the elderly during the COVID‐19 pandemic</article-title>. <source>OMEGA – J Death Dying</source>
+<year>2023</year>; <volume>88</volume>: <fpage>274</fpage>–<lpage>286</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00302228221082429</pub-id><pub-id pub-id-type="pmcid">PMC8958305</pub-id><pub-id pub-id-type="pmid">35343311</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="psyg13200-cit-0013">
+<string-name name-style="western">
+<surname>Arpacıoğlu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yalçın</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Türkmenoğlu</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ünübol</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Çelebi</surname>
+<given-names>ÇO</given-names>
+</string-name>. <article-title>Mental health and factors related to life satisfaction in nursing home and community‐dwelling older adults during COVID‐19 pandemic in Turkey</article-title>. <source>Psychogeriatrics</source>
+<year>2021</year>; <volume>21</volume>: <fpage>881</fpage>–<lpage>891</lpage>.<pub-id pub-id-type="pmid">34545664</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/psyg.12762</pub-id><pub-id pub-id-type="pmcid">PMC8661814</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0014"><label>14</label><mixed-citation publication-type="book" id="psyg13200-cit-0014">
+<string-name name-style="western">
+<surname>Albrecht</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaspar</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simonson</surname>
+<given-names>J</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. <source>Old Age in Germany (D80+): Representative Survey 2020. Scientific Use File Version 1.0</source>. <publisher-loc>Berlin</publisher-loc>: <publisher-name>Research Data Centre of the German Centre of Gerontology</publisher-name>, <year>2022</year>.</mixed-citation></ref><ref id="psyg13200-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="psyg13200-cit-0015">
+<string-name name-style="western">
+<surname>Das</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pal</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Do socio‐demographic and corona reassurance‐seeking behaviour predict corona anxiety?‐a study among Indian population</article-title>. <source>Asia Pacific J Health Manag</source>
+<year>2021</year>; <volume>16</volume>: <fpage>86</fpage>–<lpage>93</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="psyg13200-cit-0016">
+<string-name name-style="western">
+<surname>Abdel‐Khalek</surname>
+<given-names>AM</given-names>
+</string-name>. <article-title>Single‐versus multi‐item scales in measuring death anxiety</article-title>. <source>Death Stud</source>
+<year>1998</year>; <volume>22</volume>: <fpage>763</fpage>–<lpage>772</lpage>.<pub-id pub-id-type="pmid">10346701</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/074811898201254</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="psyg13200-cit-0017">
+<string-name name-style="western">
+<surname>Bohlinger</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Internationale Standardklassifikation im Bildungswesen</article-title>. <source>Berufsbildung in Wissenschaft Und Praxis</source>
+<year>2012</year>; <volume>4</volume>: <fpage>16</fpage>–<lpage>19</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="psyg13200-cit-0018">
+<string-name name-style="western">
+<surname>Lawton</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brody</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Médecin</surname>
+<given-names>U</given-names>
+</string-name>. <article-title>Instrumental activities of daily living (IADL)</article-title>. <source>Gerontologist</source>
+<year>1969</year>; <volume>9</volume>: <fpage>179</fpage>–<lpage>186</lpage>.<pub-id pub-id-type="pmid">5349366</pub-id>
+</mixed-citation></ref><ref id="psyg13200-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="psyg13200-cit-0019">
+<string-name name-style="western">
+<surname>Diederichs</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berger</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bartels</surname>
+<given-names>DB</given-names>
+</string-name>. <article-title>The measurement of multiple chronic diseases—a systematic review on existing multimorbidity indices</article-title>. <source>J Gerontol: Ser A</source>
+<year>2010</year>; <volume>66A</volume>: <fpage>301</fpage>–<lpage>311</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/gerona/glq208</pub-id><pub-id pub-id-type="pmid">21112963</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0020"><label>20</label><mixed-citation publication-type="book" id="psyg13200-cit-0020">
+<string-name name-style="western">
+<surname>Diederichs</surname>
+<given-names>CP</given-names>
+</string-name>. <source>Entwicklung eines Multimorbiditätsindex zur standardisierten Erfassung von chronischen Erkrankungen in der älteren Bevölkerung: Hannover, Med</source>. <publisher-loc>Hochsch., Diss</publisher-loc>, <year>2012</year>.</mixed-citation></ref><ref id="psyg13200-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="psyg13200-cit-0021">
+<string-name name-style="western">
+<surname>Heidenblut</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zank</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Entwicklung eines neuen Depressionsscreenings für den Einsatz in der Geriatrie</article-title>. <source>Z Gerontol Geriatr</source>
+<year>2010</year>; <volume>43</volume>: <fpage>170</fpage>–<lpage>176</lpage>.<pub-id pub-id-type="pmid">19760357</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00391-009-0067-z</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="psyg13200-cit-0022">
+<string-name name-style="western">
+<surname>Heidenblut</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zank</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Screening for depression with the depression in old age scale (DIA‐S) and the geriatric depression scale (GDS15): diagnostic accuracy in a geriatric inpatient setting. Geropsych: the journal of Gerontopsychology and geriatric</article-title>. <source>Psychiatry</source>
+<year>2014</year>; <volume>27</volume>: <fpage>41</fpage>–<lpage>49</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="psyg13200-cit-0023">
+<string-name name-style="western">
+<surname>Heidenblut</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zank</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Screening for depression in old age with very short instruments: the DIA‐S4 compared to the GDS5 and GDS4</article-title>. <source>Gerontol Geriatr Med</source>
+<year>2020</year>; <volume>6</volume>: <fpage>1</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/2333721420981328</pub-id><pub-id pub-id-type="pmcid">PMC7734509</pub-id><pub-id pub-id-type="pmid">33354593</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0024"><label>24</label><mixed-citation publication-type="book" id="psyg13200-cit-0024">
+<string-name name-style="western">
+<surname>Angela Prussog‐Wagner</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liebich</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prussog‐Wagner</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schiel</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liebich</surname>
+<given-names>L</given-names>
+</string-name>. <source>Methodenbericht: Deutschlandweite bevölkerungsrepräsentative Befragung hochaltriger Personen zu Lebensqualität und Wohlbefinden (D80+)</source>. <publisher-loc>Cologne</publisher-loc>: <publisher-name>infas</publisher-name>, <year>2022</year>.</mixed-citation></ref><ref id="psyg13200-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="psyg13200-cit-0025">
+<string-name name-style="western">
+<surname>Von Hippel</surname>
+<given-names>PT</given-names>
+</string-name>. <article-title>New confidence intervals and bias comparisons show that maximum likelihood can beat multiple imputation in small samples</article-title>. <source>Struct Equ Model Multidiscip J</source>
+<year>2016</year>; <volume>23</volume>: <fpage>422</fpage>–<lpage>437</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="psyg13200-cit-0026">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jobe</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathis</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibbons</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>Incremental validity of coronaphobia: coronavirus anxiety explains depression, generalized anxiety, and death anxiety</article-title>. <source>J Anxiety Disord</source>
+<year>2020</year>; <volume>74</volume>: <elocation-id>102268</elocation-id>.<pub-id pub-id-type="pmid">32650221</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.janxdis.2020.102268</pub-id><pub-id pub-id-type="pmcid">PMC7328548</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="psyg13200-cit-0027">
+<string-name name-style="western">
+<surname>Alioğulları</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sönmez</surname>
+<given-names>AÖ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Erdoğan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Effect of sociodemographic variables on health anxiety and death anxiety levels in covid‐19 pandemic</article-title>. <source>Psikiyatride Güncel Yaklaşımlar</source>
+<year>2022</year>; <volume>14</volume>: <fpage>21</fpage>–<lpage>27</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="psyg13200-cit-0028">
+<string-name name-style="western">
+<surname>Mccann</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stewin</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Short</surname>
+<given-names>RH</given-names>
+</string-name>. <article-title>Sex differences, social desirability, masculinity, and the tendency to worry</article-title>. <source>J Genet Psychol</source>
+<year>1991</year>; <volume>152</volume>: <fpage>295</fpage>–<lpage>301</lpage>.<pub-id pub-id-type="pmid">1797980</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/00221325.1991.9914687</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="psyg13200-cit-0029">
+<string-name name-style="western">
+<surname>Tomer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eliason</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Toward a comprehensive model of death anxiety</article-title>. <source>Death Stud</source>
+<year>1996</year>; <volume>20</volume>: <fpage>343</fpage>–<lpage>365</lpage>.<pub-id pub-id-type="pmid">10160570</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/07481189608252787</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0030"><label>30</label><mixed-citation publication-type="book" id="psyg13200-cit-0030">
+<string-name name-style="western">
+<surname>Griffith</surname>
+<given-names>TD</given-names>
+</string-name>. <source>The Relationship between Death Awareness and Successful Aging among Older Adults</source>: <publisher-loc>Tallahassee, FL</publisher-loc>: <publisher-name>The Florida State University</publisher-name>, <year>2001</year>.</mixed-citation></ref><ref id="psyg13200-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="psyg13200-cit-0031">
+<string-name name-style="western">
+<surname>Momtaz</surname>
+<given-names>YA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haron</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ibrahim</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamid</surname>
+<given-names>TA</given-names>
+</string-name>. <article-title>Spousal death anxiety in old age: gender perspective</article-title>. <source>OMEGA‐J Death Dying</source>
+<year>2015</year>; <volume>72</volume>: <fpage>69</fpage>–<lpage>80</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="psyg13200-cit-0032">
+<string-name name-style="western">
+<surname>Yüksel</surname>
+<given-names>MY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Güneş</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akdağ</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Investigation of the death anxiety and meaning in life levels among middle‐aged adults</article-title>. <source>Spiritual Psychol Counseling</source>
+<year>2017</year>; <volume>2</volume>: <fpage>165</fpage>–<lpage>181</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="psyg13200-cit-0033">
+<string-name name-style="western">
+<surname>Çakar</surname>
+<given-names>FS</given-names>
+</string-name>. <article-title>The levels predicting the death anxiety of loneliness and meaning in life in youth</article-title>. <source>Eur J Educ Stud</source>
+<year>2020</year>; <volume>6</volume>: <fpage>97</fpage>–<lpage>121</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="psyg13200-cit-0034">
+<string-name name-style="western">
+<surname>Henke</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mauter</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behzadi</surname>
+<given-names>A</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. <article-title>Schmerzen sind eher zu ertragen als das Alleinsein</article-title>. <source>Z Palliativmedizin</source>
+<year>2015</year>; <volume>16</volume>: <fpage>254</fpage>–<lpage>263</lpage>.</mixed-citation></ref><ref id="psyg13200-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="psyg13200-cit-0035">
+<string-name name-style="western">
+<surname>Zenger</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glaesmer</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Höckel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hinz</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Pessimism predicts anxiety, depression and quality of life in female cancer patients</article-title>. <source>Jpn J Clin Oncol</source>
+<year>2011</year>; <volume>41</volume>: <fpage>87</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">20819835</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jjco/hyq168</pub-id></mixed-citation></ref><ref id="psyg13200-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="psyg13200-cit-0036">
+<string-name name-style="western">
+<surname>IsHak</surname>
+<given-names>WW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wen</surname>
+<given-names>RY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naghdechi</surname>
+<given-names>L</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. <article-title>Pain and depression: a systematic review</article-title>. <source>Harv Rev Psychiatry</source>
+<year>2018</year>; <volume>26</volume>: <fpage>352</fpage>–<lpage>363</lpage>.<pub-id pub-id-type="pmid">30407234</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/HRP.0000000000000198</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

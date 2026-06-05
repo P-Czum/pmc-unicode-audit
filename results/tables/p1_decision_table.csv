@@ -1,0 +1,5 @@
+class,crossref,openalex,pubmed,s2
+greek,faithful,faithful,faithful,faithful
+math,faithful,faithful,faithful,faithful
+typographic,faithful,partial,loss,faithful
+whitespace,faithful,loss,faithful,partial

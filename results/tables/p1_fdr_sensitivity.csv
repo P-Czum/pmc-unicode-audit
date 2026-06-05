@@ -1,0 +1,17 @@
+class_id,source,k,n,p_loss,p_loss_bh,loss_bh_sig
+1,pubmed,12,2113,6.904602296772817e-32,1.1047363674836508e-30,True
+1,crossref,1648,1682,1.0,1.0,False
+1,openalex,715,2101,1.0,1.0,False
+1,s2,2006,2088,1.0,1.0,False
+2,pubmed,636,638,1.0,1.0,False
+2,crossref,479,483,1.0,1.0,False
+2,openalex,617,636,1.0,1.0,False
+2,s2,604,633,1.0,1.0,False
+3,pubmed,445,448,1.0,1.0,False
+3,crossref,320,326,1.0,1.0,False
+3,openalex,426,446,1.0,1.0,False
+3,s2,419,440,1.0,1.0,False
+5,pubmed,1061,1085,1.0,1.0,False
+5,crossref,766,777,1.0,1.0,False
+5,openalex,0,1085,6.762569452490919e-25,5.410055561992735e-24,True
+5,s2,642,1078,1.0,1.0,False

@@ -1,0 +1,11 @@
+# Normalizacja EOL → LF dla całego repo (stabilne hashe cross-platform)
+* text=auto eol=lf
+
+# Pliki ZAMROŻONE hashem w rejestracji OSF §I — bez ŻADNEJ konwersji EOL,
+# checkout bit-w-bit (inaczej CRLF na Windows zmieniłby SHA-256).
+code/p1_extract_v1.py     -text
+code/p1_codepoints_v1.csv -text
+code/test_p1_extract_v1.py -text
+
+# Obrazy binarne
+*.png binary

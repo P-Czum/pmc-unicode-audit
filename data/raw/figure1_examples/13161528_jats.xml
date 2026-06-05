@@ -1,0 +1,986 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Br J Nutr</journal-id><journal-id journal-id-type="iso-abbrev">Br J Nutr</journal-id><journal-id journal-id-type="pmc-domain-id">937</journal-id><journal-id journal-id-type="pmc-domain">cambridgeopen</journal-id><journal-id journal-id-type="publisher-id">BJN</journal-id><journal-title-group><journal-title>The British Journal of Nutrition</journal-title></journal-title-group><issn pub-type="ppub">0007-1145</issn><issn pub-type="epub">1475-2662</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Cambridge Open Access</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13161528</article-id><article-id pub-id-type="pmcid-ver">PMC13161528.1</article-id><article-id pub-id-type="pmcaid">13161528</article-id><article-id pub-id-type="pmcaiid">13161528</article-id><article-id pub-id-type="pmid">39468832</article-id><article-id pub-id-type="doi">10.1017/S0007114524001703</article-id><article-id pub-id-type="pii">S0007114524001703</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group><subj-group subj-group-type="section"><subject>Human and Clinical Nutrition</subject></subj-group></article-categories><title-group><article-title>Evaluation of a probiotic blend on psychosocial health and biomarkers of inflammatory, immune and stress response in adults with subthreshold depression: a double-blind, randomised, placebo-controlled trial</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-3009-6675</contrib-id><name name-style="western"><surname>Moschonis</surname><given-names initials="G">George</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="a2" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="cor1" ref-type="corresp">*</xref><role content-type="https://credit.niso.org/contributor-roles/conceptualization">Conceptualization</role><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/funding-acquisition">Funding acquisition</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-original-draft">Writing – original draft</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-3397-8588</contrib-id><name name-style="western"><surname>Sarapis</surname><given-names initials="K">Katerina</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-original-draft">Writing – original draft</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Resciniti</surname><given-names initials="S">Stephanie</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hall</surname><given-names initials="R">Renate</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Yim</surname><given-names initials="K">Kanny</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Tonkovic</surname><given-names initials="M">Matilda</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Fitzgerald</surname><given-names initials="C">Clare</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Anixiadis</surname><given-names initials="F">Fay</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Vinh</surname><given-names initials="A">Antony</given-names></name><xref rid="a3" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="a4" ref-type="aff">
+<sup>4</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/resources">Resources</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Dinh</surname><given-names initials="QN">Quynh Nhu</given-names></name><xref rid="a3" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="a4" ref-type="aff">
+<sup>4</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/resources">Resources</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Cronin</surname><given-names initials="RA">Rachael A.</given-names></name><xref rid="a5" ref-type="aff">
+<sup>5</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hale</surname><given-names initials="MW">Matthew W.</given-names></name><xref rid="a6" ref-type="aff">
+<sup>6</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/resources">Resources</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Wright</surname><given-names initials="BJ">Bradley J.</given-names></name><xref rid="a6" ref-type="aff">
+<sup>6</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/resources">Resources</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Pane</surname><given-names initials="M">Marco</given-names></name><xref rid="a7" ref-type="aff">
+<sup>7</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/conceptualization">Conceptualization</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author"><name name-style="western"><surname>Tuck</surname><given-names initials="CJ">Caroline J.</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="a8" ref-type="aff">
+<sup>8</sup>
+</xref><role content-type="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role content-type="https://credit.niso.org/contributor-roles/writing-original-draft">Writing – original draft</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib><contrib contrib-type="author" corresp="yes"><name name-style="western"><surname>Biesiekierski</surname><given-names initials="JR">Jessica R.</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="a9" ref-type="aff">
+<sup>9</sup>
+</xref><xref rid="cor1" ref-type="corresp">*</xref><role content-type="https://credit.niso.org/contributor-roles/conceptualization">Conceptualization</role><role content-type="https://credit.niso.org/contributor-roles/funding-acquisition">Funding acquisition</role><role content-type="https://credit.niso.org/contributor-roles/project-administration">Project administration</role><role content-type="https://credit.niso.org/contributor-roles/writing-original-draft">Writing – original draft</role><role content-type="https://credit.niso.org/contributor-roles/writing-review-editing">Writing – review &amp; editing</role></contrib></contrib-group><aff id="a1">
+<label>
+1
+</label>Discipline of Food, Nutrition and Dietetics, Department of Sport, Exercise and Nutrition Sciences, School Allied Health, Human Services and Sport, <institution>La Trobe University</institution>, <city>Melbourne</city>, <state>VIC</state>
+<postal-code>3086</postal-code>, <country>Australia</country>
+</aff><aff id="a2">
+<label>
+2
+</label>
+<institution>La Trobe Institute for Sustainable Agriculture &amp; Food (LISAF), La Trobe University</institution>, <city>VIC</city>
+<postal-code>3086</postal-code>, <country>Australia</country>
+</aff><aff id="a3">
+<label>
+3
+</label>
+<institution>Centre for Cardiovascular Biology and Disease Research (CCBDR), La Trobe Institute of Medical Science (LIMS), La Trobe University</institution>, <city>Melbourne</city>, <state>VIC</state>
+<postal-code>3086</postal-code>, <country>Australia</country>
+</aff><aff id="a4">
+<label>
+4
+</label>Department of Microbiology, Anatomy, Physiology &amp; Pharmacology, <institution>School of Agriculture, Biomedicine and Environment, La Trobe University</institution>, <city>Melbourne</city>, <state>VIC</state>
+<postal-code>3086</postal-code>, <country>Australia</country>
+</aff><aff id="a5">
+<label>
+5
+</label>Department of Psychology, <institution>Counselling and Therapy, La Trobe University</institution>, <city>Albury Wodonga</city>, <state>VIC</state>
+<postal-code>3690</postal-code>, <country>Australia</country>
+</aff><aff id="a6">
+<label>
+6
+</label>Department of Psychology, <institution>Counselling and Therapy, La Trobe University</institution>, <city>Melbourne</city>, <state>VIC</state>
+<postal-code>3086</postal-code>, <country>Australia</country>
+</aff><aff id="a7">
+<label>
+7
+</label><institution>Probiotical Research srl</institution>, <city>Novara</city>, <postal-code>28100</postal-code>, <country>Italy</country>
+</aff><aff id="a8">
+<label>
+8
+</label>Department of Nursing and Allied Health, <institution>Swinburne University</institution>, <city>Melbourne</city>, <state>VIC</state>
+<postal-code>3122</postal-code>, <country>Australia</country>
+</aff><aff id="a9">
+<label>
+9
+</label>Department of Nutrition, Dietetics and Food, <institution>Monash University</institution>, <city>Melbourne</city>, <state>VIC</state>
+<postal-code>3168</postal-code>, <country>Australia</country>
+</aff><author-notes><corresp id="cor1"><label>*</label><bold>Corresponding authors:</bold> George Moschonis, email <email>g.moschonis@latrobe.edu.au</email>; Jessica R. Biesiekierski, email <email>jessica.biesiekierski@monash.edu</email></corresp></author-notes><pub-date date-type="pub" publication-format="print" iso-8601-date="2026-03-14"><day>14</day><month>3</month><year>2026</year></pub-date><pub-date date-type="pub" publication-format="electronic" iso-8601-date="2024-10-29"><day>29</day><month>10</month><year>2024</year></pub-date><volume>135</volume><issue seq="3">5</issue><issue-id pub-id-type="pmc-issue-id">513456</issue-id><issue-title content-type="special_issue">Interactions between Nutrition and Mental Health (Part 1)</issue-title><fpage>481</fpage><lpage>495</lpage><history><date date-type="received"><day>09</day><month>1</month><year>2024</year></date><date date-type="rev-recd"><day>24</day><month>6</month><year>2024</year></date><date date-type="accepted"><day>31</day><month>7</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>12</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>13</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-05-13 00:25:17.470"><day>13</day><month>05</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2024</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>The Author(s)</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</uri>), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="S0007114524001703a.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:title="pdf" xlink:href="S0007114524001703a.pdf"/><abstract><p>This study examined the efficacy of a probiotic in reducing depressive symptom severity in people with subthreshold depression. In a double-blind, randomised, placebo-controlled trial, a probiotic (1 × 10^9 live cells per strain: <italic toggle="yes">Limosilactobacillus fermentum</italic> LF16 (DSM26956), <italic toggle="yes">Lacticaseibacillus rhamnosus</italic> LR06 (DSM21981), <italic toggle="yes">Lactiplantibacillus plantarum</italic> LP01 (LMG P-21021) and <italic toggle="yes">Bifidobacterium longum</italic> 04 (DSM23233)) or placebo was taken daily for 12 weeks. Data were collected at baseline, 6 and 12 weeks including psychological symptom severity (Beck Depression Inventory, BDI; Patient Health Questionnaire, PHQ; Hospital Anxiety Depression Scale, HADS; and Depression Anxiety and Stress Scale, DASS). Biomarkers of glycaemia, inflammation (high-sensitivity C-reactive protein, hs-CRP), antioxidant status (total glutathione (GSH)) and stress (cortisol awakening response, CAR) were also measured. Thirty-nine participants (nineteen probiotic; twenty placebo) were enrolled. There were no significant between-group differences in the examined psychological symptom severity scores, despite certain significant within-group changes observed in both groups from baseline to 6 and/or 12 weeks of follow-up. Regarding biomarkers, the probiotic group showed reduced hs-CRP (–1520; 95 % CI –273·7, −2766·2 ng/dl) and CAR (–0·28; 95 % CI −0·05, −0·51 μg/dl) at 12 weeks, but increased total GSH (3·9; 95 % CI 0·1, 7·5 ng/dl) at 6 weeks, compared with the placebo. The current study reported favourable decreases in depressive symptoms in both groups. Although the within-group changes observed in the probiotic group were supported by favourable inflammatory, antioxidant status and stress biomarker changes compared with the placebo, further research is required to shed more light on the role of gut microbiota modulation on emotional regulation.</p></abstract><kwd-group><title>Keywords:</title><kwd>Depression</kwd><kwd>Subthreshold depression</kwd><kwd>Anxiety</kwd><kwd>Probiotics</kwd><kwd>Lactobacillus</kwd></kwd-group><kwd-group kwd-group-type="abbreviations"><title>Abbreviations:</title><compound-kwd><compound-kwd-part content-type="abbrev">BDI</compound-kwd-part><compound-kwd-part content-type="expansion">Beck Depression Inventory</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">CAR</compound-kwd-part><compound-kwd-part content-type="expansion">cortisol awakening response</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">DASS</compound-kwd-part><compound-kwd-part content-type="expansion">Depression Anxiety and Stress Scale</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">DSM</compound-kwd-part><compound-kwd-part content-type="expansion">Diagnostic and Statistical Manual of Mental Disorders</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">GSH</compound-kwd-part><compound-kwd-part content-type="expansion">glutathione</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">HADS</compound-kwd-part><compound-kwd-part content-type="expansion">Hospital Anxiety Depression Scale</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">hs-CRP</compound-kwd-part><compound-kwd-part content-type="expansion">high-sensitivity C-reactive protein</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">MDD</compound-kwd-part><compound-kwd-part content-type="expansion">major depressive disorder</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">PHQ</compound-kwd-part><compound-kwd-part content-type="expansion">Patient Health Questionnaire</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">SD</compound-kwd-part><compound-kwd-part content-type="expansion">subthreshold depression</compound-kwd-part></compound-kwd></kwd-group><counts><fig-count count="5"/><table-count count="3"/><ref-count count="62"/><page-count count="15"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>displayText</meta-name><meta-value>Special Issue</meta-value></custom-meta><custom-meta><meta-name>tdm-reservation</meta-name><meta-value>1</meta-value></custom-meta><custom-meta><meta-name>tdm-policy</meta-name><meta-value>https://www.cambridge.org/tdm/tdmrep-policy.json</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>Depression has emerged as the leading cause of global disability, with an estimated 322 million individuals affected<sup>(<xref rid="ref1" ref-type="bibr">1</xref>)</sup>. However, a substantial portion of those impacted do not meet the diagnostic criteria for major depressive disorder (MDD), falling into the category referred to as subthreshold depression (SD)<sup>(<xref rid="ref2" ref-type="bibr">2</xref>–<xref rid="ref4" ref-type="bibr">4</xref>)</sup>. The proposed definition of <sc>S</sc>D requires individuals experiencing at least two core depressive symptoms lasting for 2 weeks or more, one symptom of depressed mood, and is ideally based on additional patient- or caregiver-based rated scales<sup>(<xref rid="ref5" ref-type="bibr">5</xref>)</sup>. However, there is considerable heterogeneity underlying the concept of <sc>S</sc>D. These cases of mild depressive conditions (also referred to as subclinical or subsyndromal depression) are associated with increased functional and social impairment<sup>(<xref rid="ref2" ref-type="bibr">2</xref>)</sup>, increased utilisation of healthcare<sup>(<xref rid="ref6" ref-type="bibr">6</xref>)</sup> and an elevated risk of MDD<sup>(<xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref8" ref-type="bibr">8</xref>)</sup>. The lifetime prevalence of <sc>S</sc>D ranges from 2 % to 21 % worldwide<sup>(<xref rid="ref9" ref-type="bibr">9</xref>)</sup>, with <sc>S</sc>D suggested to be twice as common as MDD<sup>(<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref6" ref-type="bibr">6</xref>)</sup>, while about 8 % of individuals with <sc>S</sc>D go on to develop MDD each year<sup>(<xref rid="ref10" ref-type="bibr">10</xref>)</sup>. In this regard, early identification of <sc>S</sc>D and timely and effective intervention is key to MDD prevention.</p><p>Current international best practice management guidelines for <sc>S</sc>D recommend active monitoring as an initial approach, with up to 70 % of cases resolving spontaneously<sup>(<xref rid="ref11" ref-type="bibr">11</xref>)</sup>. If symptoms persist, individually facilitated self-help programmes, structured physical activity or peer support programmes are recommended<sup>(<xref rid="ref12" ref-type="bibr">12</xref>)</sup>. If no improvement occurs, a step-up approach is taken with interventions encompassing both pharmacological and psychological treatments. While pharmacological treatments and cognitive therapies have proven effective for moderate to severe MDD, their limitations of cost, accessibility<sup>(<xref rid="ref13" ref-type="bibr">13</xref>–<xref rid="ref15" ref-type="bibr">15</xref>)</sup> and stigma<sup>(<xref rid="ref16" ref-type="bibr">16</xref>)</sup> make them less suitable for <sc>S</sc>D. Further, systematic reviews have shown that antidepressants do not outperform placebos in treating minor depression<sup>(<xref rid="ref17" ref-type="bibr">17</xref>)</sup> and antidepressants have been linked to adverse reactions<sup>(<xref rid="ref18" ref-type="bibr">18</xref>)</sup>. Even those who do seek treatment may not achieve full remission or may still have subclinical depression despite an initial response<sup>(<xref rid="ref19" ref-type="bibr">19</xref>)</sup>. Given the wide-reaching impact of depression and the challenges associated with treatment, there is a pressing need for novel, population-based, accessible and evidence-based treatment and prevention strategies for <sc>S</sc>D.</p><p>The pathophysiology of depression is complex, encompassing interactions with the central nervous system and with persistent low-grade inflammation. A potential causal relationship has been proposed between the gut microbiota and depression<sup>(<xref rid="ref20" ref-type="bibr">20</xref>)</sup>, as the gut microbiota plays a role in the development and functioning of the immune system and the brain through the microbiota–gut–brain axis. This axis is crucial for maintaining homoeostasis and modulating neuropsychological functions of the central nervous system. Consequently, dysregulation of the microbiota–gut–brain axis has been implicated in the aetiology of various metabolic and mental health disorders, including depression<sup>(<xref rid="ref21" ref-type="bibr">21</xref>)</sup>.</p><p>There has been growing interest in non-pharmacological approaches for preventing or treating depressive symptoms. In this regard, recent research has focused on probiotics, which as per their definition by the WHO represent ‘live microorganisms that when administered in adequate amounts will confer a health benefit on the host’ as an adjunctive therapy for depression<sup>(<xref rid="ref22" ref-type="bibr">22</xref>)</sup>. This emerging field, often termed ‘psychobiotics’<sup>(<xref rid="ref23" ref-type="bibr">23</xref>)</sup> explores the effects of beneficial bacteria (probiotics) or substances that support such bacteria (e.g. prebiotics) on the brain. These substances exert their influence through microbiome-mediated psychological effects via the gut–brain axis, with both animal and human studies indicating potential benefits of probiotics on central nervous system function<sup>(<xref rid="ref24" ref-type="bibr">24</xref>)</sup>. Probiotics may modulate brain activity, possibly due to the production of various signalling molecules, involved in neuroactive, neuroendocrine and immunomodulatory pathways<sup>(<xref rid="ref25" ref-type="bibr">25</xref>)</sup>. Evidence from randomised controlled trials and meta-analyses supports the efficacy of probiotics in reducing clinical depression and depressive-like symptoms in MDD patients, particularly when used as adjuncts to conventional antidepressants or other clinical management strategies<sup>(<xref rid="ref26" ref-type="bibr">26</xref>–<xref rid="ref31" ref-type="bibr">31</xref>)</sup>. Proof-of-concept data suggest that a probiotic multi-species formulation may be effective in alleviating depressive symptoms, as a 6-week double-blind, placebo-controlled study involving thirty-eight healthy volunteers reported improvements in mood, depressive mood state, anger, fatigue and sleep quality<sup>(<xref rid="ref32" ref-type="bibr">32</xref>)</sup>. Furthermore, in another 6-week randomised, double-blind, placebo-controlled trial, supplementation of another multi-species probiotic resulted in improvements in several questionnaire-derived scores evaluating mood, anxiety and depression when administered to seventy healthy men and women<sup>(<xref rid="ref33" ref-type="bibr">33</xref>)</sup>.</p><p>Despite the promising evidence that probiotics are effective in reducing depressive symptoms in human studies, there are limitations including lack of consistent and reproducible evidence of mechanism, and support in wider clinical populations, including people experiencing depressive symptoms across all severity categories. Given that <sc>S</sc>D represents a significant but reversible preclinical condition, early clinical intervention and prevention is essential. Therefore, this study aimed to evaluate a multi-species probiotic’s efficacy in reducing depressive symptom severity in patients diagnosed with <sc>S</sc>D in comparison with a placebo. Secondary aims included assessing the probiotic’s impact on quality of life and psychosocial indicators (e.g. anxiety, stress and mood) and examining its effects on inflammatory, antioxidant and stress response biomarkers. The study hypothesised that the probiotic group would experience a reduction in depressive symptom severity compared with placebo, as well as improved levels of inflammatory and immune markers.</p><sec sec-type="methods" id="s1"><title>Materials and methods</title><p>The study was conducted in compliance with the NHMRC National Statement on Ethical Conduct in Human Research (2007), the Note for Guidance on Good Clinical Practice (CPMP/ICH-135/95) and the CONSORT statement. All procedures involving human subjects were approved by the Human Research Ethics Committee of La Trobe University (HEC21032), and written informed consent was obtained from all volunteers. The trial protocol was registered with the Australia New Zealand Clinical Trials Registry (ACTRN12621000675820).</p><sec sec-type="other" id="s1-1"><title>Study participants</title><p>All participants were recruited in Melbourne, Australia, between May and September 2022, via social media, flyers, word-of-mouth and a research recruitment company (Trialfacts, Melbourne, Australia). The Structured Clinical Interview for DSM-5 (SCID-5)<sup>(<xref rid="ref34" ref-type="bibr">34</xref>)</sup> was used during the screening phase (by phone or video call) with the study psychologist to exclude any specified depressive disorder diagnosis in the DSM-5 (Diagnostic and Statistical Manual of Mental Disorders) and assess the symptoms of <sc>S</sc>D (i.e. participants had to meet one of the two core symptoms for depressions, such as low or depressed mood, markedly diminished interest or pleasure in all or almost all activities most of the day, nearly every day, during a time period of at least 2 weeks before diagnosis), as well as one other symptom (i.e. low energy or fatigue, feelings of guilt, low self-esteem, insomnia, etc.). Eligible participants were required to be within the age range of 18 and 65 years, with a BMI ≥ 18·5 kg/m<sup>2</sup>, not been taking antidepressants or other medications acting on the central nervous system for at least 6 weeks prior to the initiation of the intervention and have access to the Internet and be able to understand English for completion of study questionnaires. Exclusion criteria included patients with substance use or organic mental disorders and/or patients with neurological conditions affecting the brain or other central functions, any suicidal ideation/ risk of harm; patients with organic co-morbidities affecting the gastrointestinal tract, or autoimmune or chronic inflammatory conditions; individuals taking nutritional supplements (i.e. probiotics, vitamins, minerals and antioxidants) or antibiotics for at least 6 weeks prior to the study intervention commencement; and pregnant or breast-feeding women.</p></sec><sec sec-type="other" id="s1-2"><title>Study design and intervention</title><p>The study was a double-blind, randomised, placebo-controlled, clinical trial conducted at the ‘Food, Nutrition and Dietetics’ Research Laboratory at La Trobe University, Melbourne. Enrolled participants were randomly assigned in a 1:1 ratio, to one of the two treatment groups, that is, probiotic food supplement or placebo, following a block randomisation process (<italic toggle="yes">n</italic> 17 blocks, ‘10 blocks of 2’ and ‘7 blocks of 4’), generated via the use of an online random sequence generation tool (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://randomization.com">http://randomization.com</uri>). An independent senior researcher not otherwise involved in the study generated and stored the sequence. The research team and participants were blinded until data collection and statistical analysis were complete.</p><p>Study participants were requested to ingest the probiotic or placebo supplement (one capsule) daily for 3- months (12 weeks). The product is a mix of selected probiotic bacteria, with one capsule weighing 355 mg and containing active ingredients comprised of a mixture of lyophilised probiotic strains of the following genus: <italic toggle="yes">Limosilactobacillus fermentum</italic> LF16 (DSM26956), <italic toggle="yes">Lacticaseibacillus rhamnosus</italic> LR06 (DSM21981), <italic toggle="yes">Lactiplantibacillus plantarum</italic> LP01 (LMG P-21021) and <italic toggle="yes">Bifidobacterium longum</italic> 04 (DSM23233), all with strain-specific activity, being extensively used for food supplement formulations. The live cell count for each strain is 1 × 10^9. This probiotic mixture has previously shown positive effects on mood state including a reduction in depressive mood in healthy volunteers<sup>(<xref rid="ref32" ref-type="bibr">32</xref>)</sup>. The probiotic is commercially available as Bifizen<sup>TM</sup> (Europe and USA) and as Biome Lift™ (Australia). The placebo contained the same non-active ingredients (Glyceryl palmitostearate (E471), Silicon dioxide, Maltodextrin, Hypromellose, Titanium dioxide) as the probiotic capsules, except for the active ingredients (i.e. the bacteria).</p><p>Both probiotic and placebo were shelf-stable and were administered to participants at baseline, packaged in blister packs that contained the same number of capsules provided by the study sponsor (Biome Australia Trading Pty Ltd). To ensure blinding to the supplement type, the probiotic and placebo capsules had identical appearance (i.e. size, colour and texture), while each blister pack was assigned a different code number that was concealed from study participants and research team members. The code was retained by the researcher who generated the sequence and only disclosed after completion of the statistical analyses. Reminders to aid compliance of probiotic or placebo consumption included daily prompts (via a push notification by the Medisafe App) and the blister pack being clearly labelled with the days of the week. To assess the level of compliance, participants were instructed to record the number of any unconsumed supplements (capsules) at the end of the intervention period. The probiotic product was analysed (Biolab SRL) via flow cytometry (ISO 19344, 2015: IDF 232:2015) upon batch release which resulted in a total viable cell count of &gt; 4 × 10<sup>9</sup> per capsule and plate count method as colony-forming units (Internal Method 014–06).</p></sec><sec sec-type="other" id="s1-3"><title>Measurements</title><p>Data were collected at three study visits (baseline, mid-intervention at 6 weeks and immediately post-intervention at 12 weeks). Participants were also invited to complete all online questionnaires at 6 weeks post-supplementation for a ‘Follow-up’ of data collection (this was optional). The study protocol and measurements are summarised in <xref rid="f1" ref-type="fig">Fig. 1</xref>.</p><p>
+<fig position="float" id="f1" orientation="portrait"><label>Fig. 1.</label><caption><p>Overview of study protocol. Clinical psychologist interviews were conducted pre- and post-intervention. Asterisks indicate weekly primary end point questionnaire. All other questionnaires were completed pre-, mid- and post-intervention, with an optional follow-up time point. Saliva and blood samples were collected pre-, mid- and post-intervention.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_fig1.jpg"/></fig>
+</p></sec><sec sec-type="other" id="s1-4"><title>Socio-demographics</title><p>Socio-demographic information was collected from participants during the screening phase and baseline visit. The socio-demographic data collected included level of education, employment status, ethnicity and country of birth. To evaluate individuals’ health status (e.g. weight, height), lifestyle habits (e.g. smoking) and other relevant medical information (e.g. medical history and use of medication and supplements) were also recorded.</p></sec><sec sec-type="other" id="s1-5"><title>Dietary intake</title><p>A handwritten 3-d food diary was used to collect information on the dietary intake of study participants during two weekdays and one weekend day (preferably non-consecutive) at baseline, 6 weeks and 12 weeks. Participants were instructed to record details on their intake of food and beverages, including information on the quantity, type/brand and cooking methods of the consumed items. The completed food diaries were returned and checked by a research team member for potential incorrect or missing entries during each scheduled study visit. FoodWorks®10 software (Xyris Software Pty Ltd) was used for assessing dietary intake and extracting data on energy, micro- and macronutrients as well as the consumption of food groups and individual food items.</p></sec><sec sec-type="other" id="s1-6"><title>Physical activity</title><p>Physical activity (PA) was assessed using the Active Australia Survey (AAS) questionnaire<sup>(<xref rid="ref35" ref-type="bibr">35</xref>)</sup>, a tool that has been validated in the Australian population. This questionnaire is designed to assess participation in a range of leisure-time physical activities of light, moderate and vigorous intensity. The questionnaire consists of eight questions, which assess the number of sessions and total weekly time spent in activities of different intensity. Participants were required to complete and submit the AAS questionnaire during the week preceding the baseline and post-intervention study visits. The amount of time (in minutes per d) that study participants were engaged in physical activity of different intensity was calculated.</p></sec><sec sec-type="other" id="s1-7"><title>Anthropometric measurements</title><p>Anthropometric measurements were taken at all three study visits (baseline, 6 weeks and 12 weeks). Body weight and standing height were measured with study participants in light clothing and barefoot, using a column scale and stadiometer (SECA 703) to the closest 0·1 kg and to the nearest 0·1 cm, respectively. BMI was calculated using Quetelet’s equation (weight (kg)/height (m)<sup>2</sup>.</p></sec><sec sec-type="other" id="s1-8"><title>Questionnaires</title><p>Questionnaires that measure severity of depressive symptoms, anxiety, stress and quality of life were filled in by study participants at baseline, 6 weeks and 12 weeks. These self-reported questionnaire data were collected and managed using REDCap (Research Electronic Data Capture) tools hosted at La Trobe University<sup>(<xref rid="ref36" ref-type="bibr">36</xref>)</sup>. Specifically, the <italic toggle="yes">Beck Depression Inventory (BDI-II)</italic>
+<sup>(<xref rid="ref37" ref-type="bibr">37</xref>)</sup> was used to measure the presence and degree of existing depression in study participants with particular reference to the cognitive and the somatic-affective areas. It consists of twenty-one items, each of which is rated on a four-point Likert scale, ranging from 0 to 3. Total scores range from 0 to 63, with high scores indicating severe levels of depression.</p><p>A brief online depression tool (<italic toggle="yes">Patient Health Questionnaire (PHQ9))</italic>
+<sup>(<xref rid="ref38" ref-type="bibr">38</xref>)</sup> that specifically measures depression was also completed weekly during the 3-month supplementation phase. The PHQ-9 is a scale that asks respondents to rate their experience of nine symptoms from 0 to 3; a total PHQ-9 score of 10 or more indicates moderate to severe symptoms, while scores of 5–9 indicate mild symptoms.</p><p>Anxiety and depression symptoms severity were assessed with the use of <italic toggle="yes">the Hospital Anxiety and Depression Scale (HADS)</italic>
+<sup>(<xref rid="ref39" ref-type="bibr">39</xref>)</sup>, which is a validated fourteen-item questionnaire. Each question was scored between 0 and 3 (no impairment <italic toggle="yes">v</italic>. severe impairment, respectively), with a maximum score of 21 for anxiety or depression.</p><p>Given the HADS does not capture all aspects of depression, multiple tools were used. Participants’ negative emotional states of depression, anxiety and stress were measured with the <italic toggle="yes">Depression, Anxiety and Stress Scale (DASS-21)</italic>
+<sup>(<xref rid="ref40" ref-type="bibr">40</xref>)</sup>. The DASS-21 is a set of three seven-item self-report scales divided into subscales with similar content. Each item comprises a statement and four short response options to reflect severity, scored from 0 to 3. Scores for depression, anxiety and stress are calculated by summing the scores for the relevant items, with higher ratings indicating more severe symptoms. Stress perception was also measured by the <italic toggle="yes">Perceived Stress Scale (PSS)</italic>
+<sup>(<xref rid="ref41" ref-type="bibr">41</xref>)</sup>, a fourteen-item self-administered questionnaire with questions worded both positively and negatively and rated on a five-point Likert scale, ranging from 0 to 4.</p><p>The <italic toggle="yes">Assessment of Quality of Life (AQoL-8)</italic>
+<sup>(<xref rid="ref42" ref-type="bibr">42</xref>)</sup> was used to assess parameters of well-being, with a focus on psychosocial elements of health. This self-report thirty-five-item questionnaire uses eight separately scored dimensions (consisting of AQoL-6D and two additional dimensions) to give a global score representing range of good health. Item responses are assigned a psychometric value, with higher scores indicating ‘poor quality of life’.</p><p>A research team member reviewed the completed questionnaires within 1 week of completion. If a participant had a score that raised any concern (i.e. BDI scores that range from 29 to 63 indicative of severe depression and/or scoring high on questions related to risk of self-harm), this was flagged to the study psychologist and contact was made with the participant and referred to their general practitioner if and whenever appropriate.</p></sec><sec sec-type="other" id="s1-9"><title>Biological samples and laboratory analyses</title><sec sec-type="other" id="s1-9-1"><title>Blood collection</title><p>Venous blood was collected from participants (in the morning following a 10–12 h overnight fast) by a trained phlebotomist at La Trobe University and at three time points (baseline, 6 weeks and 12 weeks). Collected venous blood was centrifuged (Hettic Rotina 420r) at 2739 rcf for 10 min at 4°C, and the extracted plasma and/or serum was apportioned into aliquots of 500 μl each and stored at −80°C until analysis.</p><p>Serum insulin was measured by ELISA (KAQ1251, Thermo Fisher Scientific) (Analytical sensitivity: 0·17 μIU/ml; Assay range: 5·1–250 μIU/m). Plasma glucose was measured by ELISA (EIAGLUC, Thermo Fisher Scientific) (Analytical sensitivity: 0·413 mg/dl; Assay range: 0·5–32 mg/dl). Homoeostatic Model Assessment for Insulin Resistance (HOMA-IR) was calculated according to the formula: Fasting insulin (microU/l) × Fasting glucose (mmol/l)/22·5. Serum high-sensitivity C-reactive protein (hs-CRP) was measured by ELISA (BMS288INST, Thermo Fisher Scientific) (Analytical sensitivity: 3·0 pg/ml; Assay range: 78–5000 pg/ml). All hs-CRP values were also screened for the identification of any cases of acute infections. However, there was no case identified with serum hs-CRP concentration higher than 10 mg/l, which is the threshold for the identification of acute infections. Plasma total glutathione (GSH) was measured by ELISA (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="Ab239709">Ab239709</ext-link>, Abcam) (Assay range: 5–500 ng/ml). All ELISA protocols were followed as per manufacturer’s instructions. The absorbance was measured at 415 nm for total GSH, 450 nm for insulin and CRP, and 560 nm for hs-CRP using a Clariostar Plus Microplate reader (BMG; Labtech). The concentration of protein was estimated from the standard curve using GraphPad Prism 9.</p></sec><sec sec-type="other" id="s1-9-2"><title>Saliva sample collection</title><p>The Salivette® Oral Swabs (Sarstedt) were used to collect saliva samples to measure cortisol awakening response (CAR) levels. Participants were provided with written instructions on sample storage (–20°C) and collection that were largely consistent with expert consensus guidelines<sup>(<xref rid="ref43" ref-type="bibr">43</xref>)</sup>. Participants (all daytime employees) were asked to provide samples upon awakening between 06.30 and 07.30 (S1) and 30 min after waking (S2) on the day before each study visit. The CAR was calculated by subtracting S2 to S1. Samples were frozen until analysis, which was conducted with a high-sensitivity salivary cortisol enzyme immunoassay kit (No. 1–3002, Salimetrics, LLC) according to manufacturer’s instructions<sup>(<xref rid="ref44" ref-type="bibr">44</xref>)</sup>.</p></sec><sec sec-type="other" id="s1-9-3"><title>Adverse event reporting</title><p>Adverse events information was collected from study participants during follow-up phone calls and was recorded in the withdrawal form. The frequency of each adverse event was reported based on severity ratings such as ‘mild’, ‘moderate’ or ‘severe’.</p></sec><sec sec-type="other" id="s1-9-4"><title>Sample size</title><p>Sample size was determined based on the differences in the mean reductions of BDI-II scores between the mean changes from pre- to post intervention<sup>(<xref rid="ref45" ref-type="bibr">45</xref>)</sup>. Based on this calculation, a sample size of forty participants (twenty in each group) was determined to provide at least 80 % power with two-sided type I error of 0·05 in order to detect a mean difference of 4·2 (minimal important change difference) between the probiotic and the placebo group. As we predicted a probable loss to follow-up of 20 %, we considered a total sample size of 48 at the recruitment stage.</p></sec></sec><sec sec-type="other" id="s1-14"><title>Statistical analysis</title><p>Statistical analyses were performed using the SPSS statistical analysis software for Windows (version 25.0). Five multiple imputations were conducted to estimate missing values, thus allowing intention-to-treat analyses with the maximum possible sample size. All continuous variables were checked for the normality of their distribution, with normally distributed variables presented as mean and standard deviation. General linear models were used to examine the between-group differences (treatment effect, i.e. probiotic <italic toggle="yes">v</italic>. placebo) of mean values at each time point of measurement, the within-group changes (time effect) from baseline to follow-up time points in each treatment group, and the differences in the changes from baseline to follow-up between the two treatment groups (treatment × time interaction effect). Bonferroni corrections were applied in <italic toggle="yes">post hoc</italic> multiple comparisons to account for type I error, while all analyses were adjusted for those variables that were found to differ significantly between the two treatment groups. All reported <italic toggle="yes">P</italic>-values were two-tailed, while the level of statistical significance was set at <italic toggle="yes">P</italic> &lt; 0·05.</p></sec></sec><sec sec-type="results" id="s2"><title>Results</title><sec sec-type="other" id="s2-1"><title>Participant characteristics</title><p>From the 912 volunteers who expressed interest in participating to the study, 737 were excluded in the initial screening phase due to either not meeting the eligibility criteria or due to other reasons (e.g. declined to participate, duplicate expressions of interest, as indicated in <xref rid="f2" ref-type="fig">Fig. 2</xref>). This allowed 165 volunteers to be referred to the second screening phase with the study psychologist. Through the second screening, sixty-two volunteers were found to be eligible to participate in the study (103 did not meet the inclusion criteria or declined screening). However, as twenty-three out of the sixty-two eligible volunteers were either uncontactable or unwilling to participate, a final number of thirty-nine eligible volunteers agreed to participate and were randomly allocated to one of the two treatment groups (<italic toggle="yes">n</italic> 19, probiotic group; <italic toggle="yes">n</italic> 20, placebo group). Due to losses to follow-up or discontinuation of the intervention, at the end of the 12-week intervention period, complete data were collected from thirty study participants (i.e. <italic toggle="yes">n</italic> 14, probiotic group; <italic toggle="yes">n</italic> 16, placebo group) (<xref rid="f2" ref-type="fig">Fig. 2</xref>). Data from nineteen participants were collected at the optional follow-up time point of 6 weeks post-intervention (see Supplementary material).</p><p>
+<fig position="float" id="f2" orientation="portrait"><label>Fig. 2.</label><caption><p>Study participant flow diagram (CONSORT).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_fig2.jpg"/></fig>
+</p></sec><sec sec-type="other" id="s2-2"><title>Supplementation compliance</title><p>Compliance data were captured from eighteen participants, assessed by the number of remaining capsules at the end of the intervention (12 weeks). Specifically, compliance in the probiotic group (<italic toggle="yes">n</italic> 7) was 100 % (with 0 capsules left unconsumed). In the placebo group (<italic toggle="yes">n</italic> 11), the number of unconsumed capsules ranged from 0 to 3 (<italic toggle="yes">n</italic> 8 and <italic toggle="yes">n</italic> 3 participants, respectively).</p></sec><sec sec-type="other" id="s2-3"><title>Adverse event reporting</title><p>Adverse events were self-reported throughout the study. Only one participant from the probiotic group reported feeling ill and experiencing mild to moderate symptoms of reflux and nausea, and who withdrew within the first week of participation. During the concurrent questionnaire checks completed throughout the study, four participants were identified as scoring high (2 or above on questions related to self-harm on the BDI) and referred to the study psychologist. However, none of these were subsequently referred to their general practitioner or psychologist.</p></sec><sec sec-type="other" id="s2-4"><title>Socio-demographics, anthropometrics and dietary intake data</title><p>
+<xref rid="tbl1" ref-type="table">Table 1</xref> summarises the descriptive characteristics of study participants, in terms of socio-demographics and anthropometrics, in the total sample (<italic toggle="yes">n</italic> 39) and by treatment group. There was no difference observed between the two treatment groups in almost all descriptive characteristics, thus indicating homogeneity at baseline. The only exemption was participants’ education level, with higher percentage of participants allocated to the probiotic group having a postgraduate degree compared with those allocated to the placebo group (36·9 % <italic toggle="yes">v</italic>. 15·0 %, <italic toggle="yes">P</italic> &lt; 0·05).</p><p>
+<table-wrap position="float" id="tbl1" orientation="portrait"><label>Table 1.</label><caption><p>Baseline differences in demographic and anthropometric indices between treatment groups (Mean values and standard deviations; numbers and percentages)</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th colspan="1" rowspan="1"/><th colspan="2" rowspan="1">Placebo (<italic toggle="yes">n</italic> 20)</th><th colspan="2" rowspan="1">Probiotic (<italic toggle="yes">n</italic> 19)</th><th colspan="1" rowspan="1">
+<italic toggle="yes">P</italic>
+<sup>
+<xref rid="t1fn1" ref-type="table-fn">*</xref>
+</sup>
+</th></tr><tr><th colspan="1" rowspan="1"/><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1"/></tr></thead><tbody><tr><td colspan="1" rowspan="1">Age (years)</td><td colspan="1" rowspan="1">41·8</td><td colspan="1" rowspan="1">11·4</td><td colspan="1" rowspan="1">42·9</td><td colspan="1" rowspan="1">15·8</td><td colspan="1" rowspan="1">0·804</td></tr><tr><td colspan="1" rowspan="1">Weight (kg)</td><td colspan="1" rowspan="1">83·4</td><td colspan="1" rowspan="1">21·3</td><td colspan="1" rowspan="1">76·1</td><td colspan="1" rowspan="1">18·5</td><td colspan="1" rowspan="1">0·257</td></tr><tr><td colspan="1" rowspan="1">Height (cm)</td><td colspan="1" rowspan="1">170·1</td><td colspan="1" rowspan="1">8·3</td><td colspan="1" rowspan="1">166·3</td><td colspan="1" rowspan="1">10·1</td><td colspan="1" rowspan="1">0·207</td></tr><tr><td colspan="1" rowspan="1">BMI (kg/m<sup>2</sup>)</td><td colspan="1" rowspan="1">28·8</td><td colspan="1" rowspan="1">6·6</td><td colspan="1" rowspan="1">27·6</td><td colspan="1" rowspan="1">6·4</td><td colspan="1" rowspan="1">0·568</td></tr><tr><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</td><td colspan="1" rowspan="1">%</td><td colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</td><td colspan="1" rowspan="1">%</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">BMI categories</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·413</td></tr><tr><td colspan="1" rowspan="1"> Normal weight</td><td colspan="1" rowspan="1">6</td><td colspan="1" rowspan="1">30·0</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">47·4</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Overweight</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">35·0</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">15·8</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Obese</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">35·0</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">36·8</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Sex</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·365</td></tr><tr><td colspan="1" rowspan="1"> Males</td><td colspan="1" rowspan="1">8</td><td colspan="1" rowspan="1">40·0</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">26·3</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Females</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">60·0</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">73·7</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Educational level</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">
+<bold>0·024</bold>
+</td></tr><tr><td colspan="1" rowspan="1"> Apprentice/Trade</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">10·0</td><td colspan="1" rowspan="1">0</td><td colspan="1" rowspan="1">0·0</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Secondary school</td><td colspan="1" rowspan="1">0</td><td colspan="1" rowspan="1">0·0</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">21·1</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Certificate/Diploma</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">35·0</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">10·5</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Bachelor’s degree</td><td colspan="1" rowspan="1">8</td><td colspan="1" rowspan="1">40·0</td><td colspan="1" rowspan="1">6</td><td colspan="1" rowspan="1">31·6</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Postgraduate (Master’s/PhD)</td><td colspan="1" rowspan="1">
+<bold>3</bold>
+</td><td colspan="1" rowspan="1">
+<bold>15·0</bold>
+<sup>
+<xref rid="t1fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1">
+<bold>7</bold>
+</td><td colspan="1" rowspan="1">
+<bold>36·9</bold>
+<sup>
+<xref rid="t1fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Employment status</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·443</td></tr><tr><td colspan="1" rowspan="1"> Unemployed</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">15·0</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">5·3</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Casual employment</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">20·0</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">21·1</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Part-time employment</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">25·0</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">10·5</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Full-time employment</td><td colspan="1" rowspan="1">8</td><td colspan="1" rowspan="1">40·0</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">57·9</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Retired</td><td colspan="1" rowspan="1">0</td><td colspan="1" rowspan="1">0·0</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">5·3</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Place of birth</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·763</td></tr><tr><td colspan="1" rowspan="1"> Australian/New Zealander</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">80·0</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">78·9</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> European</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">5·0</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">10·5</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Asian</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">15·0</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">10·5</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Region of residence</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·064</td></tr><tr><td colspan="1" rowspan="1"> Urban</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">100·0</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">84·2</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Rural</td><td colspan="1" rowspan="1">0</td><td colspan="1" rowspan="1">0·0</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">15·8</td><td colspan="1" rowspan="1"/></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_tab1.jpg"/></alternatives><table-wrap-foot><p>Data are presented as mean and standard deviation or as frequencies (<italic toggle="yes">n</italic>) and percentages (%).</p><fn id="t1fn1" fn-type="other"><label>*</label><p>Derived from Student’s <italic toggle="yes">t</italic> test for continuous variables and from <italic toggle="yes">χ</italic>
+<sup>2</sup> test for categorical variables. Values in bold indicate statistical significance (<italic toggle="yes">P</italic> &lt; 0·05) in the comparisons between treatment arms at baseline.</p></fn></table-wrap-foot></table-wrap>
+</p><p>
+<xref rid="tbl2" ref-type="table">Table 2</xref> illustrates the changes observed in body weight and BMI from baseline to the follow-up time points, the between-group differences (i.e. at 6 and 12 weeks) and the treatment × time interaction effects. There were no within-group changes, between-group differences or treatment × time interaction effects observed in the examined anthropometric indices. Considering that changes (especially increases) in weight status/body size can be associated with changes in anxiety and stress levels, the non-existence of between-group differences or within-group changes in anthropometric indices indicates that there is no confounding effect of weight status on the study outcomes.</p><p>
+<table-wrap position="float" id="tbl2" orientation="portrait"><label>Table 2.</label><caption><p>Changes in anthropometric measurements of people diagnosed with subthreshold depression receiving either a probiotic food supplement (<italic toggle="yes">n</italic> 19) or a placebo (<italic toggle="yes">n</italic> 20), from baseline to 6 and 12 weeks of intervention (Mean values and standard deviations; mean values and 95 % confidence intervals)</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th colspan="1" rowspan="1"/><th colspan="2" rowspan="1">Baseline</th><th colspan="2" rowspan="1">6-week follow-up</th><th colspan="2" rowspan="1">6-week change</th><th colspan="2" rowspan="1">12-week follow-up</th><th colspan="2" rowspan="1">12-week change</th></tr><tr><th colspan="1" rowspan="1"/><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">95 % CI</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">95 % CI</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Body weight (kg)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">83·4</td><td colspan="1" rowspan="1">21·3</td><td colspan="1" rowspan="1">84·7</td><td colspan="1" rowspan="1">21·5</td><td colspan="1" rowspan="1">1·2</td><td colspan="1" rowspan="1">–12·0, 14·5</td><td colspan="1" rowspan="1">85·0</td><td colspan="1" rowspan="1">19·9</td><td colspan="1" rowspan="1">1·6</td><td colspan="1" rowspan="1">–11·6, 14·8</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">76·1</td><td colspan="1" rowspan="1">18·5</td><td colspan="1" rowspan="1">76·5</td><td colspan="1" rowspan="1">17·7</td><td colspan="1" rowspan="1">0·4</td><td colspan="1" rowspan="1">–11·4, 12·2</td><td colspan="1" rowspan="1">77·0</td><td colspan="1" rowspan="1">18·3</td><td colspan="1" rowspan="1">0·9</td><td colspan="1" rowspan="1">–10·8, 12·8</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes"> P</italic>
+<sup>
+<xref rid="t2fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·257</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·202</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·660<sup>
+<xref rid="t2fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·200</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·768<sup>
+<xref rid="t2fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">BMI (kg/m<sup>2</sup>)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">28·8</td><td colspan="1" rowspan="1">6·6</td><td colspan="1" rowspan="1">29·2</td><td colspan="1" rowspan="1">6·9</td><td colspan="1" rowspan="1">0·5</td><td colspan="1" rowspan="1">–3·6, 4·5</td><td colspan="1" rowspan="1">29·2</td><td colspan="1" rowspan="1">5·7</td><td colspan="1" rowspan="1">0·5</td><td colspan="1" rowspan="1">–3·6, 4·6</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">27·6</td><td colspan="1" rowspan="1">6·4</td><td colspan="1" rowspan="1">27·7</td><td colspan="1" rowspan="1">6·1</td><td colspan="1" rowspan="1">0·2</td><td colspan="1" rowspan="1">–3·9, 4·3</td><td colspan="1" rowspan="1">28·0</td><td colspan="1" rowspan="1">6·4</td><td colspan="1" rowspan="1">0·4</td><td colspan="1" rowspan="1">–3·7, 4·5</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes"> P</italic>
+<sup>
+<xref rid="t2fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·568</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·477</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·687<sup>
+<xref rid="t2fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·513</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·913<sup>
+<xref rid="t2fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_tab2.jpg"/></alternatives><table-wrap-foot><fn id="t2fn1" fn-type="other"><label>*</label><p>Treatment × Time interaction effect.</p></fn><fn id="t2fn2" fn-type="other"><label>†</label><p>Between-groups’ differences in mean values at baseline, 6 and 12 weeks, as well as in 6- and 12-week changes from baseline (treatment effect).</p></fn></table-wrap-foot></table-wrap>
+</p><p>The within-group changes observed in dietary energy and macronutrients’ intake from baseline to follow-up time points as well as the between-group differences and the treatment × time interaction effects are summarised in <xref rid="tbl3" ref-type="table">Table 3</xref>. Overall, there were no within-group changes, between-group differences or treatment × time interaction effects observed for the vast majority of dietary intake indices. However, a decrease was observed for energy intake from baseline to the 6-week (–1683·4, 95 % CI −3080·0, −286·8 kJ/d) and 12-week follow-up (–1467·5, 96 % CI −2864·01, −70·9 kJ/d) only in the placebo group. Similarly, protein intake was found to decrease from baseline to the 12-week follow-up, but only in the probiotic group (–2·5, 95 % CI –4·8, −0·7). Finally, dietary fibre intake was found to be higher in the probiotic compared with the placebo group (2·8 (<sc>sd</sc> 1·4) <italic toggle="yes">v</italic>. 2·0 <sc>(sd</sc> 0·8), <italic toggle="yes">P</italic> = 0·045) at the 6-week follow-up but not at 12-week follow-up.</p><p>
+<table-wrap position="float" id="tbl3" orientation="portrait"><label>Table 3.</label><caption><p>Changes in dietary intake of people diagnosed with subthreshold depression receiving either a probiotic food supplement (<italic toggle="yes">n</italic> 19) or a placebo (<italic toggle="yes">n</italic> 20), from baseline to 6 and 12 weeks of intervention (Mean values and standard deviations; mean values and 95 % confidence intervals)</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th colspan="1" rowspan="1"/><th colspan="2" rowspan="1">Baseline</th><th colspan="2" rowspan="1">6-week follow-up</th><th colspan="2" rowspan="1">6-week change</th><th colspan="2" rowspan="1">12-week follow-up</th><th colspan="2" rowspan="1">12-week change</th></tr><tr><th colspan="1" rowspan="1"/><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">95 % CI</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">95 % CI</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Energy intake (kJ/d)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">8942·8</td><td colspan="1" rowspan="1">2537·5</td><td colspan="1" rowspan="1">7259·3</td><td colspan="1" rowspan="1">1901·8</td><td colspan="1" rowspan="1">
+<bold>–1683·4</bold>
+</td><td colspan="1" rowspan="1">
+<bold>–3080·0, −286·8</bold>
+</td><td colspan="1" rowspan="1">7475·2</td><td colspan="1" rowspan="1">2130·1</td><td colspan="1" rowspan="1">
+<bold>–1467·5</bold>
+</td><td colspan="1" rowspan="1">
+<bold>–2864·01, −70·9</bold>
+</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">7733·4</td><td colspan="1" rowspan="1">2081·5</td><td colspan="1" rowspan="1">7613·6</td><td colspan="1" rowspan="1">1189·5</td><td colspan="1" rowspan="1">–119·8</td><td colspan="1" rowspan="1">–1221·1, 981·4</td><td colspan="1" rowspan="1">7645·5</td><td colspan="1" rowspan="1">1688·6</td><td colspan="1" rowspan="1">–87·9</td><td colspan="1" rowspan="1">–1189·2, 1013·4</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·113</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·493</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">
+<bold>0·050</bold>
+<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·784</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·113<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Protein intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">19·7</td><td colspan="1" rowspan="1">5·2</td><td colspan="1" rowspan="1">19·7</td><td colspan="1" rowspan="1">4·7</td><td colspan="1" rowspan="1">0·01</td><td colspan="1" rowspan="1">–3·0, 3·0</td><td colspan="1" rowspan="1">18·9</td><td colspan="1" rowspan="1">4·4</td><td colspan="1" rowspan="1">–0·7</td><td colspan="1" rowspan="1">–3·8, 2·3</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">19·3</td><td colspan="1" rowspan="1">4·1</td><td colspan="1" rowspan="1">18·5</td><td colspan="1" rowspan="1">3·0</td><td colspan="1" rowspan="1">–0·8</td><td colspan="1" rowspan="1">–3·1, 1·5</td><td colspan="1" rowspan="1">16·8</td><td colspan="1" rowspan="1">3·4</td><td colspan="1" rowspan="1">
+<bold>–2·5</bold>
+</td><td colspan="1" rowspan="1">
+<bold>–4·8, −0·7</bold>
+</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·806</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·361</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·590<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·109</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·419<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Carbohydrates intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">39·3</td><td colspan="1" rowspan="1">10·5</td><td colspan="1" rowspan="1">38·6</td><td colspan="1" rowspan="1">7·2</td><td colspan="1" rowspan="1">–0·7</td><td colspan="1" rowspan="1">–6·2, 4·8</td><td colspan="1" rowspan="1">37·7</td><td colspan="1" rowspan="1">8·2</td><td colspan="1" rowspan="1">–1·5</td><td colspan="1" rowspan="1">–7·1, 4·0</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">37·7</td><td colspan="1" rowspan="1">5·5</td><td colspan="1" rowspan="1">39·1</td><td colspan="1" rowspan="1">7·3</td><td colspan="1" rowspan="1">1·4</td><td colspan="1" rowspan="1">–2·8, 5·6</td><td colspan="1" rowspan="1">41·1</td><td colspan="1" rowspan="1">6·4</td><td colspan="1" rowspan="1">3·4</td><td colspan="1" rowspan="1">–0·7, 7·6</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·555</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·830</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·503<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·160</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·111<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Total fibre intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">2·1</td><td colspan="1" rowspan="1">0·6</td><td colspan="1" rowspan="1">
+<bold>2·0</bold>
+</td><td colspan="1" rowspan="1">
+<bold>0·8</bold>
+</td><td colspan="1" rowspan="1">–0·1</td><td colspan="1" rowspan="1">–0·6, 0·3</td><td colspan="1" rowspan="1">2·1</td><td colspan="1" rowspan="1">0·9</td><td colspan="1" rowspan="1">–0·1</td><td colspan="1" rowspan="1">–0·6, 0·4</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">2·3</td><td colspan="1" rowspan="1">0·9</td><td colspan="1" rowspan="1">
+<bold>2·8</bold>
+</td><td colspan="1" rowspan="1">
+<bold>1·4</bold>
+</td><td colspan="1" rowspan="1">0·4</td><td colspan="1" rowspan="1">–0·3, 1·2</td><td colspan="1" rowspan="1">2·7</td><td colspan="1" rowspan="1">1·2</td><td colspan="1" rowspan="1">0·3</td><td colspan="1" rowspan="1">–0·5, 1·1</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·446</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">
+<bold>0·045</bold>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·151<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·079</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·237<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Total fat intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">34·9</td><td colspan="1" rowspan="1">6·6</td><td colspan="1" rowspan="1">34·4</td><td colspan="1" rowspan="1">5·9</td><td colspan="1" rowspan="1">–0·5</td><td colspan="1" rowspan="1">–5·1, 4·2</td><td colspan="1" rowspan="1">35·8</td><td colspan="1" rowspan="1">9·1</td><td colspan="1" rowspan="1">0·9</td><td colspan="1" rowspan="1">–3·7, 5·6</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">35·7</td><td colspan="1" rowspan="1">6·2</td><td colspan="1" rowspan="1">35·1</td><td colspan="1" rowspan="1">5·7</td><td colspan="1" rowspan="1">–0·6</td><td colspan="1" rowspan="1">–4·3, 3·1</td><td colspan="1" rowspan="1">36·7</td><td colspan="1" rowspan="1">5·2</td><td colspan="1" rowspan="1">1·0</td><td colspan="1" rowspan="1">–2·7, 4·8</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·689</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·731</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·931<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·705</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·976<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Saturated fat intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">13·1</td><td colspan="1" rowspan="1">3·5</td><td colspan="1" rowspan="1">12·7</td><td colspan="1" rowspan="1">2·8</td><td colspan="1" rowspan="1">–0·4</td><td colspan="1" rowspan="1">–5·1, 4·2</td><td colspan="1" rowspan="1">13·1</td><td colspan="1" rowspan="1">2·5</td><td colspan="1" rowspan="1">–0·01</td><td colspan="1" rowspan="1">–1·9, 1·9</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">13·4</td><td colspan="1" rowspan="1">3·9</td><td colspan="1" rowspan="1">12·4</td><td colspan="1" rowspan="1">2·7</td><td colspan="1" rowspan="1">–1·0</td><td colspan="1" rowspan="1">–3·2, 1·2</td><td colspan="1" rowspan="1">14·0</td><td colspan="1" rowspan="1">3·4</td><td colspan="1" rowspan="1">0·6</td><td colspan="1" rowspan="1">–1·6, 2·8</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·797</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·742</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·588<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·327</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·623<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Monounsaturated fat intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">13·3</td><td colspan="1" rowspan="1">3·8</td><td colspan="1" rowspan="1">13·4</td><td colspan="1" rowspan="1">3·8</td><td colspan="1" rowspan="1">0·2</td><td colspan="1" rowspan="1">–2·9, 3·2</td><td colspan="1" rowspan="1">14·1</td><td colspan="1" rowspan="1">6·4</td><td colspan="1" rowspan="1">0·8</td><td colspan="1" rowspan="1">–2·2, 3·9</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">13·8</td><td colspan="1" rowspan="1">3·8</td><td colspan="1" rowspan="1">13·8</td><td colspan="1" rowspan="1">3·7</td><td colspan="1" rowspan="1">–0·01</td><td colspan="1" rowspan="1">–2·3, 2·3</td><td colspan="1" rowspan="1">14·0</td><td colspan="1" rowspan="1">3·0</td><td colspan="1" rowspan="1">0·2</td><td colspan="1" rowspan="1">–2·1, 2·5</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·687</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·793</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·906<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·929</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·667<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Polyunsaturated fat intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">5·6</td><td colspan="1" rowspan="1">1·7</td><td colspan="1" rowspan="1">5·3</td><td colspan="1" rowspan="1">1·5</td><td colspan="1" rowspan="1">–0·3</td><td colspan="1" rowspan="1">–1·6, 0·9</td><td colspan="1" rowspan="1">5·6</td><td colspan="1" rowspan="1">2·7</td><td colspan="1" rowspan="1">–0·05</td><td colspan="1" rowspan="1">–1·3, 1·2</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">5·4</td><td colspan="1" rowspan="1">2·0</td><td colspan="1" rowspan="1">5·4</td><td colspan="1" rowspan="1">2·0</td><td colspan="1" rowspan="1">–0·01</td><td colspan="1" rowspan="1">–1·3, 1·3</td><td colspan="1" rowspan="1">5·6</td><td colspan="1" rowspan="1">2·1</td><td colspan="1" rowspan="1">0·2</td><td colspan="1" rowspan="1">–1·1, 1·5</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·715</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·851</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·755<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·956</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·755<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">Alcohol intake (% kJ)</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"> Placebo</td><td colspan="1" rowspan="1">3·1</td><td colspan="1" rowspan="1">3·0</td><td colspan="1" rowspan="1">4·9</td><td colspan="1" rowspan="1">6·8</td><td colspan="1" rowspan="1">1·8</td><td colspan="1" rowspan="1">–1·4, 5·1</td><td colspan="1" rowspan="1">3·9</td><td colspan="1" rowspan="1">4·7</td><td colspan="1" rowspan="1">0·8</td><td colspan="1" rowspan="1">–2·4, 4·0</td></tr><tr><td colspan="1" rowspan="1"> Probiotic</td><td colspan="1" rowspan="1">4·1</td><td colspan="1" rowspan="1">5·3</td><td colspan="1" rowspan="1">3·9</td><td colspan="1" rowspan="1">3·4</td><td colspan="1" rowspan="1">–0·2</td><td colspan="1" rowspan="1">–2·8, 2·4</td><td colspan="1" rowspan="1">4·1</td><td colspan="1" rowspan="1">3·0</td><td colspan="1" rowspan="1">–0·02</td><td colspan="1" rowspan="1">–2·6, 2·6</td></tr><tr><td colspan="1" rowspan="1">
+<italic toggle="yes">  P</italic>
+<sup>
+<xref rid="t3fn2" ref-type="table-fn">†</xref>
+</sup>
+</td><td colspan="1" rowspan="1">0·445</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·577</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·239<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·843</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1">0·633<sup>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</sup>
+</td><td colspan="1" rowspan="1"/></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_tab3.jpg"/></alternatives><table-wrap-foot><p>Values in bold indicate statistical significance (<italic toggle="yes">P</italic> &lt; 0·05) of within-group changes from baseline to 6 or 12 weeks of intervention.</p><fn id="t3fn1" fn-type="other"><label>*</label><p>Treatment × Time interaction effect.</p></fn><fn id="t3fn2" fn-type="other"><label>†</label><p>Between-groups’ differences in mean values at baseline, 6 and 12 weeks, as well as in 6- and 12-week changes from baseline (treatment effect).</p></fn></table-wrap-foot></table-wrap>
+</p></sec><sec sec-type="other" id="s2-5"><title>Mood-related outcomes</title><p>
+<xref rid="f3" ref-type="fig">Figures 3</xref> and <xref rid="f4" ref-type="fig">4</xref> (online Supplementary Table <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1017/S0007114524001703">1</uri>) summarise the within-group changes, the between-group differences and the treatment × time interaction effects in the examined depression, anxiety, stress and quality of life scores. No significant between-group differences or treatment × time interaction effects were observed for these specific outcomes. However, the probiotic group decreased their BDI score by −6·5 (95 % CI –12·3, −0·7) and −7·6 (95 % CI −13·4, −1·8) at 6 and 12 weeks of intervention, respectively. A decrease of −6·6 (95 % CI −12·1, −1·1) was also observed in the placebo group, but only at the 12-week time point. The PHQ score decreased in both groups and more specifically by −4·2 (95 % CI −7·1, −1·3) and −4·1 (95 % CI −7·0, −1·2) in the probiotic group and by −2·5 (95 % CI −4·9, −0·006) and −3·2 (95 % CI −5·7, −0·7) in the placebo group after 6 and 12 weeks of intervention respectively. The HADS Anxiety (HADS-A) score decreased only in the probiotic group by −2·8 (95 % CI −5·2, −0·4) and −2·7 (95 % CI −5·1, −0·3) at 6 and 12 weeks of intervention, respectively. Similarly, the HADS Depression (HADS-D) score decreased in the probiotic group only by −3·0 (95 % CI −5·4, −0·7) and −2·5 (95% CI –4·9, −0·2) at 6 and 12 weeks of intervention, respectively. Furthermore, the DASS Depression (DASS-D) score also decreased in the probiotic group by −2·2 (95 % CI –4·3, −0·04), but only for the first 6 weeks of intervention. On the contrary, the DASS Stress (DASS-S) score decreased only in the placebo group by −2·1 (95 % CI –4·0, −0·1) during the 12-week intervention. No other statistically significant changes or differences were observed within or between groups, respectively.</p><p>
+<fig position="float" id="f3" orientation="portrait"><label>Fig. 3.</label><caption><p>Mean changes (95 % CI) of depression and anxiety total scores in people diagnosed with subthreshold depression receiving either a probiotic food supplement (<italic toggle="yes">n</italic> 19) or a placebo (<italic toggle="yes">n</italic> 20), from baseline to 6 and 12 weeks of intervention. These changes refer to (a) BDI, Beck Depression Inventory scores, (b) PHQ, Patient Health Questionnaire scores, (c) HADS-A, Hospital Anxiety and Depression Scale-A scores and (d) HADS-D, Hospital Anxiety and Depression Scale-D scores. *<italic toggle="yes">P</italic> &lt; 0·05, significant within-group change from baseline to follow-up. No significant treatment × time interaction effect was observed at 6 or 12 weeks.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_fig3.jpg"/></fig>
+</p><p>
+<fig position="float" id="f4" orientation="portrait"><label>Fig. 4.</label><caption><p>Mean changes (95 % CI) of depression, anxiety, stress and quality of life scores in people diagnosed with subthreshold depression receiving either a probiotic food supplement (<italic toggle="yes">n</italic> 19) or a placebo (<italic toggle="yes">n</italic> 20), from baseline to 6 and 12 weeks of intervention. These changes refer to (a) DASS-D, Depression, Anxiety and Stress Scale-D scores, (b) DASS-S, Depression, Anxiety and Stress Scale-S scores, (c) DASS-A, Depression, Anxiety and Stress Scale-A scores, (d) PSS, Perceived Stress Scale scores and (e) AQoL, Assessment of Quality of Life scores. *<italic toggle="yes">P</italic> &lt; 0·05, significant within-group change from baseline to follow-up. No significant treatment × time interaction effect was observed at 6 or 12 weeks.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_fig4.jpg"/></fig>
+</p><p>At the optional 6-week follow-up time point, the probiotic group showed significant decreases in their BDI total score by −7·5 (95 % CI –15·0, −0·005) and in the HADS-D score by −3·6 (95 % CI –6·4, −0·8; <italic toggle="yes">P</italic> = 0·037) compared with the placebo group (online Supplementary Table <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1017/S0007114524001703">2</uri>).</p></sec><sec sec-type="other" id="s2-6"><title>Biochemical outcomes</title><p>
+<xref rid="f5" ref-type="fig">Figure 5</xref> (online Supplementary Table <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1017/S0007114524001703">3</uri>) presents the within-group changes, the between-group differences and the treatment × time interaction effects in fasting plasma glucose, serum insulin, HOMA-IR (i.e. an index of insulin resistance), serum hs-CRP (i.e. a biomarker of inflammation), total GSH concentrations (i.e. a peptide with antioxidant/protective properties, especially in brain cells) and saliva CAR (i.e. a marker of stress levels). Fasting plasma glucose decreased only in the probiotic group by −0·9 mmol/l (95 % CI –1·5, −0·2) and by −1·8 mmol/l (95 % CI –2·8, −0·7) after 6 and 12 weeks of treatment, respectively. The decrease observed in the probiotic group after 12 weeks of intervention was higher compared with the change observed in the placebo group (–1·8 <italic toggle="yes">v</italic>. 0·1; treatment × time interaction <italic toggle="yes">P</italic> = 0·036). Regarding serum hs-CRP concentrations, they decreased only in the probiotic group by −822·6 ng/ml (95% CI –1528·2; −116·9) after 6 weeks of treatment. Furthermore, the decrease observed in hs-CRP was higher in the probiotic group after 12 weeks of treatment, compared with the relevant increase observed in the placebo group (–954·6 ng/ml <italic toggle="yes">v</italic>. 565·4 ng/ml; treatment × time interaction <italic toggle="yes">P</italic> = 0·047). In addition, the 12-week changes observed in the two treatment groups also led to lower hs-CRP levels in the probiotic compared with the placebo group (7286·2 <sc>(sd</sc> 1205·8) <italic toggle="yes">v</italic>. 5976·4 <sc>(sd</sc> 1408·3); <italic toggle="yes">P</italic> = 0·003). Increases in total GSH of 5·0 ng/dl (95% CI 1·9; 8·1) and 5·4 ng/dl (95% CI 0·1; 10·8) were observed only in the probiotic group after 6 and 12 weeks of treatment, respectively. These increases also resulted in a higher mean total serum GSH concentrations at the 6-week (13·8 <sc>(sd</sc> 5·0) <italic toggle="yes">v</italic>. 8·7 <sc>(sd</sc> 2·8); <italic toggle="yes">P</italic> = 0·006) and 12-week (14·2 <sc>(sd</sc> 8·9) <italic toggle="yes">v</italic>. 9·3 <sc>(sd</sc> 4·7); <italic toggle="yes">P</italic> = 0·049) follow-up time points in the probiotic compared with the placebo group. Within-group changes and between-group differences in the CAR are also presented in <xref rid="f5" ref-type="fig">Fig. 5</xref>. The mean levels of CAR at the end of the 12-week intervention were lower in the probiotic compared with the placebo group (–0·04 <sc>(sd</sc> 0·17) <italic toggle="yes">v</italic>. 0·16 <sc>(sd</sc> 0·25); <italic toggle="yes">P</italic> = 0·009), while the decrease of −0·22 μg/dl (95 % CI –0·40, −0·04) in CAR levels from baseline to 12 weeks observed in the probiotic group was different compared with the increase of 0·05 μg/dl (96 % CI –0·10; 0·21) in the placebo group (<italic toggle="yes">P</italic> = 0·038).</p><p>
+<fig position="float" id="f5" orientation="portrait"><label>Fig. 5.</label><caption><p>Mean changes (95 % CI) of inflammatory, immune and stress response biomarkers in adults with subthreshold depression receiving either a probiotic food supplement (<italic toggle="yes">n</italic> 19) or a placebo (<italic toggle="yes">n</italic> 20), from baseline to 6 and 12 weeks of intervention. These changes refer to (a) fasting plasma glucose, (b) serum insulin, (c) HOMA-IR, Homeostasis Model Assessment Insulin Resistance, (d) serum hs-CRP, high-sensitivity C-reactive protein, (e) total GSH, glutathione concentrations and (f) saliva CAR, cortisol awakening response. *<italic toggle="yes">P</italic> &lt; 0·05, significant within-group change from baseline to follow-up. #<italic toggle="yes">P</italic> &lt; 0·05, significant treatment × time interaction effects observed.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114524001703_fig5.jpg"/></fig>
+</p></sec></sec><sec sec-type="discussion" id="s3"><title>Discussion</title><p>This is the first study to examine the effects of a specific multi-strain probiotic supplement on changes related to depression, stress and anxiety scores, as well as blood and saliva biomarkers of glycaemia, inflammation, oxidation status and stress levels, in people with SD. In this double-blind, placebo-controlled, randomised, 12-week trial, the probiotic supplementation decreased depression and anxiety scores at 6 and 12 weeks, effects that were not seen with placebo. These reductions in depression and anxiety scores, which reflect improvements in the relevant symptoms, remained at the 6-week post-intervention follow-up. No changes in perceived stress or quality of life scores occurred. The changes seen in psychometric parameters were supported by physiological biomarkers, finding the probiotic group had lower CAR, reduced hs-CRP and increased total GSH compared with placebo post-intervention. These findings have important clinical relevance given the pressing need for enhanced management of <sc>S</sc>D, due to patients with <sc>S</sc>D representing a significant portion (10–35 %) of general practitioners’ caseloads<sup>(<xref rid="ref46" ref-type="bibr">46</xref>,<xref rid="ref47" ref-type="bibr">47</xref>)</sup>, and higher missed workdays compared with those without depressive symptoms<sup>(<xref rid="ref11" ref-type="bibr">11</xref>,<xref rid="ref46" ref-type="bibr">46</xref>)</sup>. Additionally, the increased likelihood of <sc>S</sc>D worsening to MDD if left untreated<sup>(<xref rid="ref10" ref-type="bibr">10</xref>)</sup> suggest that our findings have potential to lead to a safe and effective prevention option of depression that can be easily implemented to clinical practice.</p><p>The effect on mood seen in the current trial in <sc>S</sc>D are consistent with results from studies in healthy volunteers using the same probiotic formulation. At both 6 and 12 weeks of intervention, the current study found improvements in all measures including depression (measured via BDI, PHQ and HADS-D) and anxiety (measured via HADS-A), with DASS scores also improved at the 6-week time point. Similar data were found in thirty-eight healthy volunteers following a 6-week intervention, whereby Profile of Mood State scores showed lower depression, anger-hostility and fatigue<sup>(<xref rid="ref32" ref-type="bibr">32</xref>)</sup>. Although BDI scores were unchanged, this might be expected given the population were healthy controls<sup>(<xref rid="ref32" ref-type="bibr">32</xref>)</sup>. Similarly, the current study did not find differences in the stress (measured via the PSS) or quality of life scores, which may be explained by low levels at baseline which were unable to be lowered further by probiotic intake. The lack of between-group differences noted in the current study is similar to that found in another study of 4-week multi-strain probiotic in twenty healthy participants, where time–group interactions showed reduced self-reported cognitive reactivity to sad mood, although no differences were found between placebo and probiotic groups for depression and anxiety<sup>(<xref rid="ref26" ref-type="bibr">26</xref>)</sup>. The lack of between-group differences in the current study and those reported previously may represent the milder nature of symptoms in the population studied, with none meeting the clinical cut-off score for more moderate/severe depression. Importantly, and despite the smaller number of participants who completed the 6-week post-intervention follow-up data collection, the improvements observed during the intervention remained in the probiotic group. Overall, the findings are in line with a growing body of evidence showing beneficial effects of psychobiotics on depression symptoms, including meta-analytic data (although these authors concluded no specificity regarding strain, dosage nor treatment duration)<sup>(<xref rid="ref48" ref-type="bibr">48</xref>)</sup> and may also indicate longer-term effectiveness.</p><p>Previous studies have suggested that inflammation mediates stress-induced depression, including peripheral levels of CRP repeatedly associated with depression<sup>(<xref rid="ref49" ref-type="bibr">49</xref>)</sup>, and depression or depressive episodes may affect cortisol dysregulation<sup>(<xref rid="ref50" ref-type="bibr">50</xref>)</sup>. We observed significant improvements in hs-CRP, total GSH, fasting plasma glucose and CAR post-probiotic intervention in adults with <sc>sd</sc>. It is notewirthy that the significant reduction observed in fasting plasma glucose after the probiotic supplementation resulted to normal plasma glucose concentrations in this group. This is indicative of the effectiveness of the probiotc administered to study participants in ther glycemic control, a finding which to the best of our knowledge has not been previously reported by other trials examining the effectiveness of probiotics on mental health. The findings of the current study also elucidate the biological pathways through which multi-strain probiotics modulate psychosocial health and biomarkers of inflammatory, immune and stress response. Our study aligns with existing literature linking hs-CRP to depression<sup>(<xref rid="ref49" ref-type="bibr">49</xref>)</sup> and supports the inflammatory model of depression. Decreased serum hs-CRP has been reported in various patient groups post-probiotic intervention<sup>(<xref rid="ref45" ref-type="bibr">45</xref>,<xref rid="ref51" ref-type="bibr">51</xref>)</sup>. GSH improvement suggests potential amelioration of oxidative stress previously linked to anhedonia severity in patients with MDD<sup>(<xref rid="ref52" ref-type="bibr">52</xref>)</sup>. Future analysis should validate these anti-inflammatory effects through SCFA and inflammatory biomarkers. Unlike some prior studies reporting changes in HOMA-IR or serum insulin<sup>(<xref rid="ref45" ref-type="bibr">45</xref>)</sup>, we found no such alterations. This may be attributed to our cohort being normoglycaemic, with healthy insulin resistance status, indicating possible condition-specific effects. Improvement in CAR was noted after 12 weeks, corroborating the gradual modification of microbiota composition<sup>(<xref rid="ref48" ref-type="bibr">48</xref>)</sup>. Previous studies yielded insignificant effects of probiotics on urinary cortisol levels, but our focus on salivary cortisol allows for more sensitive short-term change detection<sup>(<xref rid="ref53" ref-type="bibr">53</xref>)</sup>.</p><p>It is critical to note that the current blood and saliva biomarker findings were not subjected to any ‘placebo-effect’, strengthening the results’ validity. Our findings show a link between biomarkers of inflammation, oxidative stress and depressive symptoms and align with previous studies<sup>(<xref rid="ref54" ref-type="bibr">54</xref>–<xref rid="ref56" ref-type="bibr">56</xref>)</sup>.</p><p>The reductions in depressive symptoms and anxiety found within the current study offer some hope for potential use as a therapeutic strategy for <sc>S</sc>D and align with previous interventions with multi-species probiotics showing reduced cognitive reactivity to sad mood in a triple blind, randomised, placebo-controlled study<sup>(<xref rid="ref26" ref-type="bibr">26</xref>)</sup>. However, the lack of between-group differences in the examined questionnaire scores that reflect depressive symptoms severity observed in the current study when comparing the probiotic and placebo groups means that results should be interpreted cautiously. This may have been due to placebo effects occurring within the placebo group, especially given the self-reported nature of the psychometric results. This would be supported by the non-significant changes observed in the placebo group for the salivary and blood parameters. Studies have suggested a 30 % (range 13–52 %) placebo response rate in studies of major depression<sup>(<xref rid="ref57" ref-type="bibr">57</xref>,<xref rid="ref58" ref-type="bibr">58</xref>)</sup>. Despite this lack of between-group differences, the changes seen in the probiotic group are sufficient to consider this probiotic as a potentially effective strategy to improve mood. The probiotic may be considered as an alternative or in combination with other recommended pharmacological therapy, especially given its lack of unwanted side effects, and relative ease of implementation. Patients with low-level symptoms who prefer to rely on their own self-help strategies<sup>(<xref rid="ref59" ref-type="bibr">59</xref>,<xref rid="ref60" ref-type="bibr">60</xref>)</sup> may be the most suitable candidates. However, longer-term studies including cost–benefit analysis will be required prior to addition of such therapy to clinical guidelines.</p><sec sec-type="other" id="s3-1"><title>Strengths and limitations</title><p>There are many strengths of this study which should be considered in its interpretation. First, the gold standard design is used, that is, a double-blinded, placebo-controlled, randomised controlled trial. Second, intention-to-treat analysis was conducted to compensate for missing values and increase statistical power. Third, strict inclusion and exclusion criteria were used, and importantly rather than relying on screening tools, this study included gold standard assessment by a psychologist using the DSM-5 to ensure accurate diagnoses of <sc>S</sc>D. Furthermore, multiple tools were used to assess the primary end point of depressive symptom severity to ensure increased validity and reduced bias, hence providing a more balanced and comprehensive assessment. Although the use of multiple tools can complicate the interpretation of findings if results are contradictory, we followed our <italic toggle="yes">a priori</italic> criteria and our results showed consistent findings between the BDI and HADS. This is of particular importance considering that the primary end point relied on self-reported data. Fourth, the participant cohort is likely to be representative of the population given the broad advertising strategies used, evidenced by some participants enrolling who had not approached their General Practitioner yet for complaints of their low mood or mild depression. Finally, adverse events and compliance to the intervention were recorded for the majority of study participants. Unfortunately, compliance could not be assessed for the entire study population, meaning those who did not report compliance may have been less compliant and consequently created a bias. Although our saliva sampling protocol adhered to most of the expert consortium guidelines<sup>(<xref rid="ref43" ref-type="bibr">43</xref>)</sup>, we do acknowledge that objective measures of waking, time-capped tubes and additional sampling points may have provided additional rigour. Other study limitations include that the length of the intervention (3 months) does not allow for understanding of the probiotic’s role in the longer term, although this was beyond the scope of this study. Furthermore, while the total sample size was only one participant lower than the estimated requirement (i.e. 39 instead of 40), the non-significant between-group differences observed in all mood-related outcomes possibly indicate that the actual effect size was not providing enough statistical power. Additionally, although common in studies of this nature<sup>(<xref rid="ref26" ref-type="bibr">26</xref>)</sup>, there were more females enrolled compared with males; hence, this may limit generalisability of the findings. Finally, the higher education level in the probiotic group may have influenced findings, although it would not be anticipated to have affected any physiological markers.</p><p>Given our findings, several avenues for future research and clinical implications emerge. To build upon the beneficial effects of multi-strain probiotics on psychosocial health, subsequent studies should examine faecal microbiota composition differences in patients with MDD compared with healthy controls<sup>(<xref rid="ref61" ref-type="bibr">61</xref>)</sup>. Future investigations could probe into neurotransmitters or their precursors as additional mechanistic pathways for understanding the influence of probiotics on depressive symptoms. Expanding the focus to other emotional processes, sleep quality and fatigue measures could provide a holistic understanding, especially given the known interplay between sleep quality and mood. Longer-term intervention or follow-up studies are warranted, including understanding the sustainability of observed improvements and potential recurrence of depressive symptoms upon cessation of probiotic intake. Finally, utilisation of proteomic, socio-demographic and clinical data in predictive models could enhance personalised treatment approaches for SD<sup>(<xref rid="ref62" ref-type="bibr">62</xref>)</sup>.</p><p>In summary, a significant sustainable improvement in depressive symptoms and anxiety was observed within the probiotic group, both during the 12-week intervention and the 6-week post-intervention follow-up. The 12-week improvements in depressive symptoms and anxiety were supported by observed improvements in biomarkers, suggesting that probiotics may support psychological well-being in adults experiencing <sc>S</sc>D and may exert their beneficial effects via cortisol regulation, inflammatory modulation and oxidative stress reduction. Although the within-group changes observed in the probiotic group were supported by favourable improved inflammatory, antioxidant status and stress biomarkers compared with the placebo, they are only exploratory and should be interpreted with caution. Future research is required to assess longer-term effects and understand changes within the intestinal microbiota and to clarify how their metabolites facilitate emotional regulation and psychological well-being.</p></sec></sec><sec sec-type="supplementary-material" id="secNaN"><title>Supporting information</title><supplementary-material id="sm01" position="float" content-type="local-data" orientation="portrait"><caption><title>Moschonis et al. supplementary material 1</title><p>Moschonis et al. supplementary material</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="S0007114524001703sup001.docx" id="d67e3143" position="anchor" orientation="portrait"/></supplementary-material><supplementary-material id="sm02" position="float" content-type="local-data" orientation="portrait"><caption><title>Moschonis et al. supplementary material 2</title><p>Moschonis et al. supplementary material</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="S0007114524001703sup002.docx" id="d67e3148" position="anchor" orientation="portrait"/></supplementary-material></sec></body><back><ack><title>Acknowledgements</title><p>The authors would like to thank the study participants for their cooperation.</p><p>The present study was funded by Biome Australia Trading Pty Ltd and La Trobe University. The funders had no role in the study design, analysis or writing of this article.</p><p>G. M., J. B. and M. P. conceptualised and designed the study; G. M., K. S., R. H., K. Y., C. F., F. A. and S. R. were involved in the investigation and data curation; Q. N. D., A. V., M. H. and B. W. provided essential resources for the research; G. M. performed statistical analysis; G. M., K. S., J. B. and C. T. were involved in preparing the original manuscript; G. M. and J. B. had the primary responsibility for content revision. All authors read and approved the final manuscript.</p><p>M.P. is employed by Probiotical Research SRL (Novara, Italy).</p></ack><sec sec-type="supplementary-material" id="s4"><title>Supplementary material</title><p>For supplementary material/s referred to in this article, please visit <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1017/S0007114524001703">https://doi.org/10.1017/S0007114524001703</uri>
+</p></sec><ref-list id="reflist1" content-type="normal"><title>References</title><ref id="ref1"><label>1.</label><mixed-citation publication-type="book" id="r1">
+<collab>Organization WH</collab> (<year>2017</year>) <source>Depression and Other Common Mental Disorders: Global Health Estimates</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>World Health Organization</publisher-name>.</mixed-citation></ref><ref id="ref2"><label>2.</label><mixed-citation publication-type="journal" id="r2">
+<string-name name-style="western">
+<surname>Rodríguez</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuevo</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chatterji</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal> (<year>2012</year>) <article-title>Definitions and factors associated with subthreshold depressive conditions: a systematic review</article-title>. <source>BMC Psychiatry</source>
+<volume>12</volume>, <fpage>1</fpage>–<lpage>7</lpage>.<pub-id pub-id-type="pmid">23110575</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-244X-12-181</pub-id><pub-id pub-id-type="pmcid">PMC3539957</pub-id></mixed-citation></ref><ref id="ref3"><label>3.</label><mixed-citation publication-type="journal" id="r3">
+<string-name name-style="western">
+<surname>Vuorilehto</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melartin</surname>
+<given-names>T</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Isometsä</surname>
+<given-names>E</given-names>
+</string-name> (<year>2005</year>) <article-title>Depressive disorders in primary care: recurrent, chronic, and co-morbid</article-title>. <source>Psychol Med</source>
+<volume>35</volume>, <fpage>673</fpage>–<lpage>682</lpage>.<pub-id pub-id-type="pmid">15918344</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/s0033291704003770</pub-id></mixed-citation></ref><ref id="ref4"><label>4.</label><mixed-citation publication-type="journal" id="r4">
+<string-name name-style="western">
+<surname>Rucci</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gherardi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tansella</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2003</year>) <article-title>Subthreshold psychiatric disorders in primary care: prevalence and associated characteristics</article-title>. <source>J Affect Disord</source>
+<volume>76</volume>, <fpage>171</fpage>–<lpage>181</lpage>.<pub-id pub-id-type="pmid">12943947</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0165-0327(02)00087-3</pub-id></mixed-citation></ref><ref id="ref5"><label>5.</label><mixed-citation publication-type="journal" id="r5">
+<string-name name-style="western">
+<surname>Volz</surname>
+<given-names>H-P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stirnweiß</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kasper</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal> (<year>2023</year>) <article-title>Subthreshold depression–concept, operationalisation and epidemiological data. A scoping review</article-title>. <source>Int J Psychiatry Clin Pract</source>
+<volume>27</volume>, <fpage>92</fpage>–<lpage>106</lpage>.<pub-id pub-id-type="pmid">35736807</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/13651501.2022.2087530</pub-id></mixed-citation></ref><ref id="ref6"><label>6.</label><mixed-citation publication-type="journal" id="r6">
+<string-name name-style="western">
+<surname>Goldney</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fisher</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dal Grande</surname>
+<given-names>E</given-names>
+</string-name>, <etal>et al.</etal> (<year>2004</year>) <article-title>Subsyndromal depression: prevalence, use of health services and quality of life in an Australian population</article-title>. <source>Soc Psychiatry Psychiatr Epidemiol</source>
+<volume>39</volume>, <fpage>293</fpage>–<lpage>298</lpage>.<pub-id pub-id-type="pmid">15085331</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00127-004-0745-5</pub-id></mixed-citation></ref><ref id="ref7"><label>7.</label><mixed-citation publication-type="journal" id="r7">
+<string-name name-style="western">
+<surname>Cuijpers</surname>
+<given-names>P</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Smit</surname>
+<given-names>F</given-names>
+</string-name> (<year>2004</year>) <article-title>Subthreshold depression as a risk indicator for major depressive disorder: a systematic review of prospective studies</article-title>. <source>Acta Psychiatr Scand</source>
+<volume>109</volume>, <fpage>325</fpage>–<lpage>331</lpage>.<pub-id pub-id-type="pmid">15049768</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1600-0447.2004.00301.x</pub-id></mixed-citation></ref><ref id="ref8"><label>8.</label><mixed-citation publication-type="journal" id="r8">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>YY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stockings</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2019</year>) <article-title>The risk of developing major depression among individuals with subthreshold depression: a systematic review and meta-analysis of longitudinal cohort studies</article-title>. <source>Psychol Med</source>
+<volume>49</volume>, <fpage>92</fpage>–<lpage>102</lpage>.<pub-id pub-id-type="pmid">29530112</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0033291718000557</pub-id></mixed-citation></ref><ref id="ref9"><label>9.</label><mixed-citation publication-type="journal" id="r9">
+<string-name name-style="western">
+<surname>Gutiérrez-Rojas</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Porras-Segovia</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunne</surname>
+<given-names>H</given-names>
+</string-name>, <etal>et al.</etal> (<year>2020</year>) <article-title>Prevalence and correlates of major depressive disorder: a systematic review</article-title>. <source>Braz J Psychiatry</source>
+<volume>42</volume>, <fpage>657</fpage>–<lpage>672</lpage>.<pub-id pub-id-type="pmid">32756809</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1590/1516-4446-2019-0650</pub-id><pub-id pub-id-type="pmcid">PMC7678895</pub-id></mixed-citation></ref><ref id="ref10"><label>10.</label><mixed-citation publication-type="journal" id="r10">
+<string-name name-style="western">
+<surname>Braam</surname>
+<given-names>AW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copeland</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delespaul</surname>
+<given-names>PA</given-names>
+</string-name>, <etal>et al.</etal> (<year>2014</year>) <article-title>Depression, subthreshold depression and comorbid anxiety symptoms in older Europeans: results from the EURODEP concerted action</article-title>. <source>J Affect Disord</source>
+<volume>155</volume>, <fpage>266</fpage>–<lpage>272</lpage>.<pub-id pub-id-type="pmid">24355647</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jad.2013.11.011</pub-id></mixed-citation></ref><ref id="ref11"><label>11.</label><mixed-citation publication-type="journal" id="r11">
+<string-name name-style="western">
+<surname>Pietrzak</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kinley</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Afifi</surname>
+<given-names>T</given-names>
+</string-name>, <etal>et al.</etal> (<year>2013</year>) <article-title>Subsyndromal depression in the United States: prevalence, course, and risk for incident psychiatric outcomes</article-title>. <source>Psychol Med</source>
+<volume>43</volume>, <fpage>1401</fpage>–<lpage>1414</lpage>.<pub-id pub-id-type="pmid">23111093</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0033291712002309</pub-id></mixed-citation></ref><ref id="ref12"><label>12.</label><mixed-citation publication-type="journal" id="r12">
+<string-name name-style="western">
+<surname>Watzke</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heddaeus</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinmann</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2020</year>) <article-title>Does symptom severity matter in stepped and collaborative care for depression?</article-title>
+<source>J Affect Disord</source>
+<volume>277</volume>, <fpage>287</fpage>–<lpage>295</lpage>.<pub-id pub-id-type="pmid">32854052</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jad.2020.07.079</pub-id></mixed-citation></ref><ref id="ref13"><label>13.</label><mixed-citation publication-type="journal" id="r13">
+<string-name name-style="western">
+<surname>Garcia-Marin</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulcahy</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byrne</surname>
+<given-names>EM</given-names>
+</string-name>, <etal>et al.</etal> (<year>2023</year>) <article-title>Discontinuation of antidepressant treatment: a retrospective cohort study on more than 20 000 participants</article-title>. <source>Ann Gen Psychiatry</source>
+<volume>22</volume>, <fpage>49</fpage>.<pub-id pub-id-type="pmid">38001492</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12991-023-00480-z</pub-id><pub-id pub-id-type="pmcid">PMC10668351</pub-id></mixed-citation></ref><ref id="ref14"><label>14.</label><mixed-citation publication-type="journal" id="r14">
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirkpatrick</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ridge</surname>
+<given-names>D</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Starting antidepressant use: a qualitative synthesis of UK and Australian data</article-title>. <source>BMJ Open</source>
+<volume>5</volume>, <fpage>e008636</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjopen-2015-008636</pub-id><pub-id pub-id-type="pmcid">PMC4710845</pub-id><pub-id pub-id-type="pmid">26719312</pub-id></mixed-citation></ref><ref id="ref15"><label>15.</label><mixed-citation publication-type="journal" id="r15">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paparo</surname>
+<given-names>J</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Wootton</surname>
+<given-names>BM</given-names>
+</string-name> (<year>2021</year>) <article-title>Understanding psychological treatment barriers, preferences and histories of individuals with clinically significant depressive symptoms in Australia: a preliminary study</article-title>. <source>Clin Psychol</source>
+<volume>25</volume>, <fpage>223</fpage>–<lpage>233</lpage>.</mixed-citation></ref><ref id="ref16"><label>16.</label><mixed-citation publication-type="journal" id="r16">
+<string-name name-style="western">
+<surname>Pedersen</surname>
+<given-names>ER</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Paves</surname>
+<given-names>AP</given-names>
+</string-name> (<year>2014</year>) <article-title>Comparing perceived public stigma and personal stigma of mental health treatment seeking in a young adult sample</article-title>. <source>Psychiatry Res</source>
+<volume>219</volume>, <fpage>143</fpage>–<lpage>150</lpage>.<pub-id pub-id-type="pmid">24889842</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.psychres.2014.05.017</pub-id><pub-id pub-id-type="pmcid">PMC4086709</pub-id></mixed-citation></ref><ref id="ref17"><label>17.</label><mixed-citation publication-type="journal" id="r17">
+<string-name name-style="western">
+<surname>Barbui</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cipriani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>V</given-names>
+</string-name>, <etal>et al.</etal> (<year>2011</year>) <article-title>Efficacy of antidepressants and benzodiazepines in minor depression: systematic review and meta-analysis</article-title>. <source>Br J Psychiatry</source>
+<volume>198</volume>, <fpage>11</fpage>–<lpage>16</lpage>.<pub-id pub-id-type="pmid">21200071</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1192/bjp.bp.109.076448</pub-id><pub-id pub-id-type="pmcid">PMC3014462</pub-id></mixed-citation></ref><ref id="ref18"><label>18.</label><mixed-citation publication-type="journal" id="r18">
+<string-name name-style="western">
+<surname>Uher</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farmer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henigsberg</surname>
+<given-names>N</given-names>
+</string-name>, <etal>et al.</etal> (<year>2009</year>) <article-title>Adverse reactions to antidepressants</article-title>. <source>Br J Psychiatry</source>
+<volume>195</volume>, <fpage>202</fpage>–<lpage>210</lpage>.<pub-id pub-id-type="pmid">19721108</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1192/bjp.bp.108.061960</pub-id></mixed-citation></ref><ref id="ref19"><label>19.</label><mixed-citation publication-type="journal" id="r19">
+<string-name name-style="western">
+<surname>Firth</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Torous</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicholas</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal> (<year>2017</year>) <article-title>The efficacy of smartphone-based mental health interventions for depressive symptoms: a meta-analysis of randomized controlled trials</article-title>. <source>World Psychiatry</source>
+<volume>16</volume>, <fpage>287</fpage>–<lpage>298</lpage>.<pub-id pub-id-type="pmid">28941113</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/wps.20472</pub-id><pub-id pub-id-type="pmcid">PMC5608852</pub-id></mixed-citation></ref><ref id="ref20"><label>20.</label><mixed-citation publication-type="journal" id="r20">
+<string-name name-style="western">
+<surname>Zhuang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W</given-names>
+</string-name>, <etal>et al.</etal> (<year>2020</year>) <article-title>Associations between gut microbiota and Alzheimer’s disease, major depressive disorder, and schizophrenia</article-title>. <source>J Neuroinflamm</source>
+<volume>17</volume>, <fpage>288</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12974-020-01961-8</pub-id><pub-id pub-id-type="pmcid">PMC7532639</pub-id><pub-id pub-id-type="pmid">33008395</pub-id></mixed-citation></ref><ref id="ref21"><label>21.</label><mixed-citation publication-type="other" id="r21">
+<string-name name-style="western">
+<surname>Cryan</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Riordan</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowan</surname>
+<given-names>CS</given-names>
+</string-name>, <etal>et al.</etal> (<year>2019</year>) The microbiota-gut-brain axis. Physiol Rev 99, <fpage>1877</fpage>–<lpage>2013</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.00018.2018</pub-id><pub-id pub-id-type="pmid">31460832</pub-id></mixed-citation></ref><ref id="ref22"><label>22.</label><mixed-citation publication-type="other" id="r22">
+<collab>WHO</collab> (<year>2001</year>) Food and Agriculture Organization and World Health Organization Expert Consultation, Evaluation of Health and Nutritional Properties of Powder Milk and Live Lactic Acid Bacteria. Córdoba: WHO.</mixed-citation></ref><ref id="ref23"><label>23.</label><mixed-citation publication-type="journal" id="r23">
+<string-name name-style="western">
+<surname>Sarkar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lehto</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harty</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal> (<year>2016</year>) <article-title>Psychobiotics and the manipulation of bacteria–gut–brain signals</article-title>. <source>Trends Neurosci</source>
+<volume>39</volume>, <fpage>763</fpage>–<lpage>781</lpage>.<pub-id pub-id-type="pmid">27793434</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tins.2016.09.002</pub-id><pub-id pub-id-type="pmcid">PMC5102282</pub-id></mixed-citation></ref><ref id="ref24"><label>24.</label><mixed-citation publication-type="journal" id="r24">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>I-S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braun</surname>
+<given-names>C</given-names>
+</string-name>, <etal>et al.</etal> (<year>2016</year>) <article-title>Effect of probiotics on central nervous system functions in animals and humans: a systematic review</article-title>. <source>J Neurogastroenterol Motil</source>
+<volume>22</volume>, <fpage>589</fpage>.<pub-id pub-id-type="pmid">27413138</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5056/jnm16018</pub-id><pub-id pub-id-type="pmcid">PMC5056568</pub-id></mixed-citation></ref><ref id="ref25"><label>25.</label><mixed-citation publication-type="book" id="r25">
+<string-name name-style="western">
+<surname>Wall</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cryan</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ross</surname>
+<given-names>RP</given-names>
+</string-name>, <etal>et al.</etal> (<year>2014</year>) <part-title>Bacterial neuroactive compounds produced by psychobiotics</part-title>. In <source>Microbial Endocrinology: The Microbiota-Gut-Brain Axis in Health and Disease</source>, pp. <fpage>221</fpage>–<lpage>239</lpage> [<string-name name-style="western">
+<given-names>M</given-names>
+<surname>Lyte</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J</given-names>
+<surname>Cryan</surname>
+</string-name>, editors]. <publisher-loc>New York, NY</publisher-loc>: <publisher-name>Springer</publisher-name>.</mixed-citation></ref><ref id="ref26"><label>26.</label><mixed-citation publication-type="journal" id="r26">
+<string-name name-style="western">
+<surname>Steenbergen</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sellaro</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Hemert</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>A randomized controlled trial to test the effect of multispecies probiotics on cognitive reactivity to sad mood</article-title>. <source>Brain, Behav, Immun</source>
+<volume>48</volume>, <fpage>258</fpage>–<lpage>264</lpage>.<pub-id pub-id-type="pmid">25862297</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbi.2015.04.003</pub-id></mixed-citation></ref><ref id="ref27"><label>27.</label><mixed-citation publication-type="journal" id="r27">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>K</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Hu</surname>
+<given-names>J</given-names>
+</string-name> (<year>2016</year>) <article-title>Effect of probiotics on depression: a systematic review and meta-analysis of randomized controlled trials</article-title>. <source>Nutrients</source>
+<volume>8</volume>, <fpage>483</fpage>.<pub-id pub-id-type="pmid">27509521</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu8080483</pub-id><pub-id pub-id-type="pmcid">PMC4997396</pub-id></mixed-citation></ref><ref id="ref28"><label>28.</label><mixed-citation publication-type="journal" id="r28">
+<string-name name-style="western">
+<surname>Goh</surname>
+<given-names>KK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y-W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuo</surname>
+<given-names>P-H</given-names>
+</string-name>, <etal>et al.</etal> (<year>2019</year>) <article-title>Effect of probiotics on depressive symptoms: a meta-analysis of human studies</article-title>. <source>Psychiatry Res</source>
+<volume>282</volume>, <fpage>112568</fpage>.<pub-id pub-id-type="pmid">31563280</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.psychres.2019.112568</pub-id></mixed-citation></ref><ref id="ref29"><label>29.</label><mixed-citation publication-type="journal" id="r29">
+<string-name name-style="western">
+<surname>Pirbaglou</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katz</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Souza</surname>
+<given-names>RJ</given-names>
+</string-name>, <etal>et al.</etal> (<year>2016</year>) <article-title>Probiotic supplementation can positively affect anxiety and depressive symptoms: a systematic review of randomized controlled trials</article-title>. <source>Nutr Res</source>
+<volume>36</volume>, <fpage>889</fpage>–<lpage>898</lpage>.<pub-id pub-id-type="pmid">27632908</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nutres.2016.06.009</pub-id></mixed-citation></ref><ref id="ref30"><label>30.</label><mixed-citation publication-type="journal" id="r30">
+<string-name name-style="western">
+<surname>McKean</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naug</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nikbakht</surname>
+<given-names>E</given-names>
+</string-name>, <etal>et al.</etal> (<year>2017</year>) <article-title>Probiotics and subclinical psychological symptoms in healthy participants: a systematic review and meta-analysis</article-title>. <source>J Altern Complement Med</source>
+<volume>23</volume>, <fpage>249</fpage>–<lpage>258</lpage>.<pub-id pub-id-type="pmid">27841940</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/acm.2016.0023</pub-id></mixed-citation></ref><ref id="ref31"><label>31.</label><mixed-citation publication-type="journal" id="r31">
+<string-name name-style="western">
+<surname>Wallace</surname>
+<given-names>CJ</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Milev</surname>
+<given-names>R</given-names>
+</string-name> (<year>2017</year>) <article-title>The effects of probiotics on depressive symptoms in humans: a systematic review</article-title>. <source>Ann Gen Psychiatry</source>
+<volume>16</volume>, <fpage>1</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="pmid">28239408</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12991-017-0138-2</pub-id><pub-id pub-id-type="pmcid">PMC5319175</pub-id></mixed-citation></ref><ref id="ref32"><label>32.</label><mixed-citation publication-type="journal" id="r32">
+<string-name name-style="western">
+<surname>Marotta</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarno</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Casale</surname>
+<given-names>A</given-names>
+</string-name>, <etal>et al.</etal> (<year>2019</year>) <article-title>Effects of probiotics on cognitive reactivity, mood, and sleep quality</article-title>. <source>Front Psychiatry</source>
+<volume>10</volume>, <fpage>164</fpage>.<pub-id pub-id-type="pmid">30971965</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fpsyt.2019.00164</pub-id><pub-id pub-id-type="pmcid">PMC6445894</pub-id></mixed-citation></ref><ref id="ref33"><label>33.</label><mixed-citation publication-type="journal" id="r33">
+<string-name name-style="western">
+<surname>Walden</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moon</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagele</surname>
+<given-names>AM</given-names>
+</string-name>, <etal>et al.</etal> (<year>2023</year>) <article-title>A randomized controlled trial to examine the impact of a multi-strain probiotic on self-reported indicators of depression, anxiety, mood, and associated biomarkers</article-title>. <source>Front Nutr</source>
+<volume>10</volume>, <fpage>1219313</fpage>.<pub-id pub-id-type="pmid">37720373</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnut.2023.1219313</pub-id><pub-id pub-id-type="pmcid">PMC10501394</pub-id></mixed-citation></ref><ref id="ref34"><label>34.</label><mixed-citation publication-type="book" id="r34">
+<string-name name-style="western">
+<surname>First</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>JBW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karg</surname>
+<given-names>RS</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>). <source>Structured clinical interview for DSM-5-Research version</source>. <publisher-loc>Arlington, VA</publisher-loc>: <publisher-name>American Psychiatric Association</publisher-name>.</mixed-citation></ref><ref id="ref35"><label>35.</label><mixed-citation publication-type="book" id="r35">
+<collab>Health AIo</collab> &amp; <collab>Welfare</collab> (<year>2003</year>) <source>The Active Australia Survey: A Guide and Manual for Implementation, Analysis and Reporting</source>. <publisher-loc>Canberra</publisher-loc>: <publisher-name>Australian Institute of Health and Welfare</publisher-name>.</mixed-citation></ref><ref id="ref36"><label>36.</label><mixed-citation publication-type="journal" id="r36">
+<string-name name-style="western">
+<surname>Harris</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thielke</surname>
+<given-names>R</given-names>
+</string-name>, <etal>et al.</etal> (<year>2009</year>) <article-title>Research electronic data capture (REDCap)—a metadata-driven methodology and workflow process for providing translational research informatics support</article-title>. <source>J Biomed Inf</source>
+<volume>42</volume>, <fpage>377</fpage>–<lpage>381</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jbi.2008.08.010</pub-id><pub-id pub-id-type="pmcid">PMC2700030</pub-id><pub-id pub-id-type="pmid">18929686</pub-id></mixed-citation></ref><ref id="ref37"><label>37.</label><mixed-citation publication-type="journal" id="r37">
+<string-name name-style="western">
+<surname>Beck</surname>
+<given-names>AT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>G</given-names>
+</string-name>, <etal>et al.</etal> (<year>1988</year>) <article-title>An inventory for measuring clinical anxiety: psychometric properties</article-title>. <source>J Consult Clin Psychol</source>
+<volume>56</volume>, <fpage>893</fpage>–<lpage>897</lpage>.<pub-id pub-id-type="pmid">3204199</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1037//0022-006x.56.6.893</pub-id></mixed-citation></ref><ref id="ref38"><label>38.</label><mixed-citation publication-type="journal" id="r38">
+<string-name name-style="western">
+<surname>Kroenke</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spitzer</surname>
+<given-names>RL</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>JB</given-names>
+</string-name> (<year>2001</year>) <article-title>The PHQ-9: validity of a brief depression severity measure</article-title>. <source>J Gen Intern Med</source>
+<volume>16</volume>, <fpage>606</fpage>–<lpage>613</lpage>.<pub-id pub-id-type="pmid">11556941</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1525-1497.2001.016009606.x</pub-id><pub-id pub-id-type="pmcid">PMC1495268</pub-id></mixed-citation></ref><ref id="ref39"><label>39.</label><mixed-citation publication-type="journal" id="r39">
+<string-name name-style="western">
+<surname>Zigmond</surname>
+<given-names>AS</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Snaith</surname>
+<given-names>RP</given-names>
+</string-name> (<year>1983</year>) <article-title>The hospital anxiety and depression scale</article-title>. <source>Acta Psychiatr Scand</source>
+<volume>67</volume>, <fpage>361</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="pmid">6880820</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1600-0447.1983.tb09716.x</pub-id></mixed-citation></ref><ref id="ref40"><label>40.</label><mixed-citation publication-type="book" id="r40">
+<string-name name-style="western">
+<surname>Lovibond</surname>
+<given-names>SH</given-names>
+</string-name> (<year>1995</year>) <source>Manual for the Depression Anxiety Stress Scales</source>. <publisher-loc>Sydney</publisher-loc>: <publisher-name>Sydney Psychology Foundation</publisher-name>.</mixed-citation></ref><ref id="ref41"><label>41.</label><mixed-citation publication-type="journal" id="r41">
+<string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamarck</surname>
+<given-names>T</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Mermelstein</surname>
+<given-names>R</given-names>
+</string-name> (<year>1983</year>) <article-title>A global measure of perceived stress</article-title>. <source>J Health Soc Behav</source>
+<volume>24</volume>, <fpage>385</fpage>–<lpage>396</lpage>.<pub-id pub-id-type="pmid">6668417</pub-id>
+</mixed-citation></ref><ref id="ref42"><label>42.</label><mixed-citation publication-type="journal" id="r42">
+<string-name name-style="western">
+<surname>Richardson</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iezzi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>MA</given-names>
+</string-name>, <etal>et al.</etal> (<year>2014</year>) <article-title>Validity and reliability of the Assessment of Quality of Life (AQoL)-8D multi-attribute utility instrument</article-title>. <source>Patient</source>
+<volume>7</volume>, <fpage>85</fpage>–<lpage>96</lpage>.<pub-id pub-id-type="pmid">24271592</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40271-013-0036-x</pub-id><pub-id pub-id-type="pmcid">PMC3929769</pub-id></mixed-citation></ref><ref id="ref43"><label>43.</label><mixed-citation publication-type="journal" id="r43">
+<string-name name-style="western">
+<surname>Stalder</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirschbaum</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kudielka</surname>
+<given-names>BM</given-names>
+</string-name>, <etal>et al.</etal> (<year>2016</year>) <article-title>Assessment of the cortisol awakening response: expert consensus guidelines</article-title>. <source>Psychoneuroendocrinology</source>
+<volume>63</volume>, <fpage>414</fpage>–<lpage>432</lpage>.<pub-id pub-id-type="pmid">26563991</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.psyneuen.2015.10.010</pub-id></mixed-citation></ref><ref id="ref44"><label>44.</label><mixed-citation publication-type="journal" id="r44">
+<string-name name-style="western">
+<surname>Eddy</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wertheim</surname>
+<given-names>EH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hale</surname>
+<given-names>MW</given-names>
+</string-name>, <etal>et al.</etal> (<year>2018</year>) <article-title>The salivary α amylase awakening response is related to over-commitment</article-title>. <source>Stress</source>
+<volume>21</volume>, <fpage>194</fpage>–<lpage>202</lpage>.<pub-id pub-id-type="pmid">29366366</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10253890.2018.1428553</pub-id></mixed-citation></ref><ref id="ref45"><label>45.</label><mixed-citation publication-type="journal" id="r45">
+<string-name name-style="western">
+<surname>Akkasheh</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kashani-Poor</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tajabadi-Ebrahimi</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2016</year>) <article-title>Clinical and metabolic response to probiotic administration in patients with major depressive disorder: a randomized, double-blind, placebo-controlled trial</article-title>. <source>Nutrition</source>
+<volume>32</volume>, <fpage>315</fpage>–<lpage>320</lpage>.<pub-id pub-id-type="pmid">26706022</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nut.2015.09.003</pub-id></mixed-citation></ref><ref id="ref46"><label>46.</label><mixed-citation publication-type="journal" id="r46">
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burns</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Broadhead</surname>
+<given-names>W</given-names>
+</string-name>, <etal>et al.</etal> (<year>2000</year>) <article-title>Minor depression in family practice: functional morbidity, co-morbidity, service utilization and outcomes</article-title>. <source>Psychol Med</source>
+<volume>30</volume>, <fpage>1377</fpage>–<lpage>1390</lpage>.<pub-id pub-id-type="pmid">11097078</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/s0033291799002998</pub-id></mixed-citation></ref><ref id="ref47"><label>47.</label><mixed-citation publication-type="journal" id="r47">
+<string-name name-style="western">
+<surname>Wong</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>YY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>
+<given-names>AT</given-names>
+</string-name>, <etal>et al.</etal> (<year>2018</year>) <article-title>Treating subthreshold depression in primary care: a randomized controlled trial of behavioral activation with mindfulness</article-title>. <source>Ann Fam Med</source>
+<volume>16</volume>, <fpage>111</fpage>–<lpage>119</lpage>.<pub-id pub-id-type="pmid">29531101</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1370/afm.2206</pub-id><pub-id pub-id-type="pmcid">PMC5847348</pub-id></mixed-citation></ref><ref id="ref48"><label>48.</label><mixed-citation publication-type="journal" id="r48">
+<string-name name-style="western">
+<surname>Misera</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liśkiewicz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Łoniewski</surname>
+<given-names>I</given-names>
+</string-name>, <etal>et al.</etal> (<year>2021</year>) <article-title>Effect of psychobiotics on psychometric tests and inflammatory markers in major depressive disorder: meta-analysis of randomized controlled trials with meta-regression</article-title>. <source>Pharmaceuticals</source>
+<volume>14</volume>, <fpage>952</fpage>.<pub-id pub-id-type="pmid">34681176</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ph14100952</pub-id><pub-id pub-id-type="pmcid">PMC8541446</pub-id></mixed-citation></ref><ref id="ref49"><label>49.</label><mixed-citation publication-type="journal" id="r49">
+<string-name name-style="western">
+<surname>Haapakoski</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathieu</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebmeier</surname>
+<given-names>KP</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Cumulative meta-analysis of interleukins 6 and 1<italic toggle="yes">β</italic>, tumour necrosis factor <italic toggle="yes">α</italic> and C-reactive protein in patients with major depressive disorder</article-title>. <source>Brain, Behav, Immun</source>
+<volume>49</volume>, <fpage>206</fpage>–<lpage>215</lpage>.<pub-id pub-id-type="pmid">26065825</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbi.2015.06.001</pub-id><pub-id pub-id-type="pmcid">PMC4566946</pub-id></mixed-citation></ref><ref id="ref50"><label>50.</label><mixed-citation publication-type="journal" id="r50">
+<string-name name-style="western">
+<surname>Yokoyama</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamada</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitani</surname>
+<given-names>H</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Relationship between hypothalamic–pituitary–adrenal axis dysregulation and insulin resistance in elderly patients with depression</article-title>. <source>Psychiatry Res</source>
+<volume>226</volume>, <fpage>494</fpage>–<lpage>498</lpage>.<pub-id pub-id-type="pmid">25757913</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.psychres.2015.01.026</pub-id></mixed-citation></ref><ref id="ref51"><label>51.</label><mixed-citation publication-type="journal" id="r51">
+<string-name name-style="western">
+<surname>Mazidi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rezaie</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferns</surname>
+<given-names>GA</given-names>
+</string-name>, <etal>et al.</etal> (<year>2017</year>) <article-title>Impact of probiotic administration on serum C-reactive protein concentrations: systematic review and meta-analysis of randomized control trials</article-title>. <source>Nutrients</source>
+<volume>9</volume>, <fpage>20</fpage>.<pub-id pub-id-type="pmid">28054937</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu9010020</pub-id><pub-id pub-id-type="pmcid">PMC5295064</pub-id></mixed-citation></ref><ref id="ref52"><label>52.</label><mixed-citation publication-type="journal" id="r52">
+<string-name name-style="western">
+<surname>Lapidus</surname>
+<given-names>KAB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabbay</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>
+<given-names>X</given-names>
+</string-name>, <etal>et al.</etal> (<year>2014</year>) <article-title>
+<italic toggle="yes">In vivo</italic> 1H MRS study of potential associations between glutathione, oxidative stress and anhedonia in major depressive disorder</article-title>. <source>Neurosci Lett</source>
+<volume>569</volume>, <fpage>74</fpage>–<lpage>79</lpage>.<pub-id pub-id-type="pmid">24704328</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neulet.2014.03.056</pub-id><pub-id pub-id-type="pmcid">PMC4108847</pub-id></mixed-citation></ref><ref id="ref53"><label>53.</label><mixed-citation publication-type="journal" id="r53">
+<string-name name-style="western">
+<surname>Hellhammer</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wüst</surname>
+<given-names>S</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Kudielka</surname>
+<given-names>BM</given-names>
+</string-name> (<year>2009</year>) <article-title>Salivary cortisol as a biomarker in stress research</article-title>. <source>Psychoneuroendocrinology</source>
+<volume>34</volume>, <fpage>163</fpage>–<lpage>171</lpage>.<pub-id pub-id-type="pmid">19095358</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.psyneuen.2008.10.026</pub-id></mixed-citation></ref><ref id="ref54"><label>54.</label><mixed-citation publication-type="journal" id="r54">
+<string-name name-style="western">
+<surname>Yamanishi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doe</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sumida</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Hepatocyte nuclear factor 4α is a key factor related to depression and physiological homeostasis in the mouse brain</article-title>. <source>PloS one</source>
+<volume>10</volume>, <fpage>e0119021</fpage>.<pub-id pub-id-type="pmid">25774879</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0119021</pub-id><pub-id pub-id-type="pmcid">PMC4361552</pub-id></mixed-citation></ref><ref id="ref55"><label>55.</label><mixed-citation publication-type="journal" id="r55">
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>C-C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jou</surname>
+<given-names>S-H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>T-T</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Mitochondria DNA change and oxidative damage in clinically stable patients with major depressive disorder</article-title>. <source>PloS one</source>
+<volume>10</volume>, <fpage>e0125855</fpage>.<pub-id pub-id-type="pmid">25946463</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0125855</pub-id><pub-id pub-id-type="pmcid">PMC4422713</pub-id></mixed-citation></ref><ref id="ref56"><label>56.</label><mixed-citation publication-type="journal" id="r56">
+<string-name name-style="western">
+<surname>Réus</surname>
+<given-names>GZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fries</surname>
+<given-names>GR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stertz</surname>
+<given-names>L</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>The role of inflammation and microglial activation in the pathophysiology of psychiatric disorders</article-title>. <source>Neuroscience</source>
+<volume>300</volume>, <fpage>141</fpage>–<lpage>154</lpage>.<pub-id pub-id-type="pmid">25981208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuroscience.2015.05.018</pub-id></mixed-citation></ref><ref id="ref57"><label>57.</label><mixed-citation publication-type="journal" id="r57">
+<string-name name-style="western">
+<surname>Walsh</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seidman</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sysko</surname>
+<given-names>R</given-names>
+</string-name>, <etal>et al.</etal> (<year>2002</year>) <article-title>Placebo response in studies of major depression: variable, substantial, and growing</article-title>. <source>JAMA: J Am Med Assoc</source>
+<volume>287</volume>, <fpage>1840</fpage>–<lpage>1847</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jama.287.14.1840</pub-id><pub-id pub-id-type="pmid">11939870</pub-id></mixed-citation></ref><ref id="ref58"><label>58.</label><mixed-citation publication-type="other" id="r58">
+<string-name name-style="western">
+<surname>Sonawalla</surname>
+<given-names>SB</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Rosenbaum</surname>
+<given-names>JF</given-names>
+</string-name> (<year>2022</year>) Placebo response in depression. Dialogues Clin Neurosci 4, <fpage>105</fpage>–<lpage>113</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.31887/DCNS.2002.4.1/ssonawalla</pub-id><pub-id pub-id-type="pmcid">PMC3181672</pub-id><pub-id pub-id-type="pmid">22034204</pub-id></mixed-citation></ref><ref id="ref59"><label>59.</label><mixed-citation publication-type="journal" id="r59">
+<string-name name-style="western">
+<surname>Morgan</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jorm</surname>
+<given-names>AF</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Mackinnon</surname>
+<given-names>AJ</given-names>
+</string-name> (<year>2012</year>) <article-title>Email-based promotion of self-help for subthreshold depression: mood memos randomised controlled trial</article-title>. <source>Br J Psychiatry</source>
+<volume>200</volume>, <fpage>412</fpage>–<lpage>418</lpage>.<pub-id pub-id-type="pmid">22442102</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1192/bjp.bp.111.101394</pub-id></mixed-citation></ref><ref id="ref60"><label>60.</label><mixed-citation publication-type="journal" id="r60">
+<string-name name-style="western">
+<surname>van Zoonen</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kleiboer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beekman</surname>
+<given-names>AT</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Reasons and determinants of help-seeking in people with a subclinical depression</article-title>. <source>J Affect Disord</source>
+<volume>173</volume>, <fpage>105</fpage>–<lpage>112</lpage>.<pub-id pub-id-type="pmid">25462403</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jad.2014.10.062</pub-id></mixed-citation></ref><ref id="ref61"><label>61.</label><mixed-citation publication-type="journal" id="r61">
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ling</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <etal>et al.</etal> (<year>2015</year>) <article-title>Altered fecal microbiota composition in patients with major depressive disorder</article-title>. <source>Brain, Behav, Immun</source>
+<volume>48</volume>, <fpage>186</fpage>–<lpage>194</lpage>.<pub-id pub-id-type="pmid">25882912</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbi.2015.03.016</pub-id></mixed-citation></ref><ref id="ref62"><label>62.</label><mixed-citation publication-type="journal" id="r62">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>SYS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ozcan</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal> (<year>2019</year>) <article-title>Integrating proteomic, sociodemographic and clinical data to predict future depression diagnosis in subthreshold symptomatic individuals</article-title>. <source>Transl Psychiatry</source>
+<volume>9</volume>, <fpage>277</fpage>.<pub-id pub-id-type="pmid">31699963</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41398-019-0623-2</pub-id><pub-id pub-id-type="pmcid">PMC6838310</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

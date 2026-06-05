@@ -1,0 +1,7 @@
+{
+  "mapping": {
+    "A": "pubmed",
+    "B": "openalex"
+  },
+  "note": "SEAL: otworzyć po kodowaniu"
+}

@@ -1,0 +1,23 @@
+# secrets / env
+.env
+.env.*
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+Thumbs.db
+# working backups / scratch
+*.bak
+*.bak.*
+*~
+# large data -> Zenodo, not git. Use data/raw/* (nie data/raw/) by negacja zadziałała:
+# git nie zejdzie do katalogu wykluczonego w całości, więc re-include musi działać per-wpis.
+data/raw/*
+# EXCEPTION: małe fixtures testowe wymagane przez zamrożony test_p1_extract_v1.py
+# (16 plików ~kilkaset KB; NIE operat). Bez nich test daje 26/36 zamiast 36/36.
+!data/raw/figure1_examples/
+data/processed/p1_matrix_long.csv
+# never include working scaffolding from the P2 working tree
+docs/internal/

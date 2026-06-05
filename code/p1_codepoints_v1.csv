@@ -1,0 +1,52 @@
+codepoint,char,unicode_name,class_id,class_label,role,ascii_fallback,rationale
+U+2010,‐,HYPHEN,1,typographic,primary,-,Unicode hyphen; deterministycznie zamieniany na U+002D przez PubMed (klasa wiążąca dla Mechanizmu 1)
+U+2011,‑,NON-BREAKING HYPHEN,1,typographic,primary,-,non-breaking hyphen; wariant w związkach typu 'anti-inflammatory'
+U+2013,–,EN DASH,1,typographic,primary,-,"en dash; zakresy liczbowe/dat ('300-500 mg', '2018-2024')"
+U+2014,—,EM DASH,1,typographic,primary,-,em dash; interpunkcja wtrąceniowa; kanoniczny marker typograficzny
+U+2212,−,MINUS SIGN,1,typographic,primary,-,"minus sign; wizualnie dash, normalizowany do hyphen-minus; placement w klasie 1 zgodny z instrumentem pilotażowym (Table M2) — borderline math/typo, patrz nota"
+U+2018,‘,LEFT SINGLE QUOTATION MARK,1,typographic,primary,',left single quote; apostrofy/cudzysłowy w cytatach
+U+2019,’,RIGHT SINGLE QUOTATION MARK,1,typographic,primary,',right single quote; dzierżawcze/apostrofy
+U+201C,“,LEFT DOUBLE QUOTATION MARK,1,typographic,primary,"""",left double quote
+U+201D,”,RIGHT DOUBLE QUOTATION MARK,1,typographic,primary,"""",right double quote
+U+00B1,±,PLUS-MINUS SIGN,2,math,primary,+/-,"plus-minus; wartości ± SD, najczęstszy znak math w pilocie (6,7%)"
+U+00D7,×,MULTIPLICATION SIGN,2,math,primary,x,"multiplication sign; 'magnification 400×', wymiary"
+U+2260,≠,NOT EQUAL TO,2,math,primary,!=,not equal to
+U+2264,≤,LESS-THAN OR EQUAL TO,2,math,primary,<=,less-than or equal; progi statystyczne (p≤0.05)
+U+2265,≥,GREATER-THAN OR EQUAL TO,2,math,primary,>=,greater-than or equal
+U+00B0,°,DEGREE SIGN,2,math,primary,deg,degree sign; temperatura/kąty (37°C)
+U+00B5,µ,MICRO SIGN,2,math,primary,u,"micro sign (U+00B5) — JEDNOSTKA (µg, µm); ODRÓŻNIONY od Greek mu U+03BC (klasa 3)"
+U+00C5,Å,LATIN CAPITAL LETTER A WITH RING ABOVE,2,math,primary,A,angstrom sign; długości (1.5 Å)
+U+2030,‰,PER MILLE SIGN,2,math,primary,permille,per mille sign
+U+03B1,α,GREEK SMALL LETTER ALPHA,3,greek,primary,alpha,"alfa; receptory/podjednostki (TGF-α), α-helix, poziom istotności"
+U+03B2,β,GREEK SMALL LETTER BETA,3,greek,primary,beta,"beta; TGF-β, β-amyloid, β-blocker — wysoka istotność biomedyczna"
+U+03B3,γ,GREEK SMALL LETTER GAMMA,3,greek,primary,gamma,gamma; IFN-γ
+U+03B4,δ,GREEK SMALL LETTER DELTA,3,greek,primary,delta,delta (mała); zmiana/różnica
+U+03BA,κ,GREEK SMALL LETTER KAPPA,3,greek,primary,kappa,"kappa; NF-κB, łańcuch κ"
+U+03BB,λ,GREEK SMALL LETTER LAMDA,3,greek,primary,lambda,"lambda; długość fali, łańcuch λ"
+U+03BC,μ,GREEK SMALL LETTER MU,3,greek,primary,mu,Greek small mu (U+03BC) — LITERA; ODRÓŻNIONA od micro sign U+00B5 (klasa 2)
+U+03C3,σ,GREEK SMALL LETTER SIGMA,3,greek,primary,sigma,sigma (mała); odchylenie
+U+03C9,ω,GREEK SMALL LETTER OMEGA,3,greek,primary,omega,omega (mała); kwasy ω-3
+U+0394,Δ,GREEK CAPITAL LETTER DELTA,3,greek,primary,Delta,"Delta (wielka); zmiana (ΔG, ΔΔCt)"
+U+03A3,Σ,GREEK CAPITAL LETTER SIGMA,3,greek,primary,Sigma,Sigma (wielka); suma
+U+03A9,Ω,GREEK CAPITAL LETTER OMEGA,3,greek,primary,Omega,Omega (wielka); opór/jednostka
+U+2080,₀,SUBSCRIPT ZERO,4,subsuper,exploratory,0,subscript 0
+U+2081,₁,SUBSCRIPT ONE,4,subsuper,exploratory,1,subscript 1
+U+2082,₂,SUBSCRIPT TWO,4,subsuper,exploratory,2,"subscript 2; H₂O, CO₂"
+U+2083,₃,SUBSCRIPT THREE,4,subsuper,exploratory,3,subscript 3
+U+2084,₄,SUBSCRIPT FOUR,4,subsuper,exploratory,4,subscript 4
+U+2085,₅,SUBSCRIPT FIVE,4,subsuper,exploratory,5,subscript 5
+U+2086,₆,SUBSCRIPT SIX,4,subsuper,exploratory,6,subscript 6
+U+2087,₇,SUBSCRIPT SEVEN,4,subsuper,exploratory,7,subscript 7
+U+2088,₈,SUBSCRIPT EIGHT,4,subsuper,exploratory,8,subscript 8
+U+2089,₉,SUBSCRIPT NINE,4,subsuper,exploratory,9,subscript 9
+U+00B2,²,SUPERSCRIPT TWO,4,subsuper,exploratory,2,"superscript two; m², jednostki kwadratowe"
+U+00B3,³,SUPERSCRIPT THREE,4,subsuper,exploratory,3,superscript three; m³
+U+2074,⁴,SUPERSCRIPT FOUR,4,subsuper,exploratory,4,superscript four
+U+00A0, ,NO-BREAK SPACE,5,whitespace,primary, ,"no-break space (NBSP); częsty (10,8% w pilocie); kasowany przez OpenAlex (Mechanizm 2)"
+U+2009, ,THIN SPACE,5,whitespace,primary, ,"thin space; separator tysięcy/jednostek (7,2% w pilocie)"
+U+200A, ,HAIR SPACE,5,whitespace,primary, ,hair space
+U+202F, ,NARROW NO-BREAK SPACE,5,whitespace,primary, ,narrow no-break space
+U+2022,•,BULLET,6,misc,exploratory,*,bullet
+U+2026,…,HORIZONTAL ELLIPSIS,6,misc,exploratory,...,horizontal ellipsis
+U+00AE,®,REGISTERED SIGN,6,misc,exploratory,(R),registered sign
+U+00A9,©,COPYRIGHT SIGN,6,misc,exploratory,(C),copyright sign
