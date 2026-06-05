@@ -1,88 +1,68 @@
-# CODEBOOK — `stage2_em_extraction.csv` / `stage2_em_extraction_with_doidate.csv`
+# CODEBOOK — P1: Unicode preservation in 2024 PMC Open Access bibliographic APIs
 
-Per-paper measurements extracted from medRxiv JATS XML (S3 Text-and-Data-Mining bucket).
-One row = one preprint version. Frozen at commit `21b65fd`. The `_with_doidate` variant
-adds the single column `deposit_date_doi` (see `code/derive_doi_dates.py`); all other
-columns are identical.
+Per-(paper × source × codepoint) measurements of whether a Unicode character present in
+the PMC JATS abstract survives in the abstract returned by four post-publication APIs.
+Produced by `code/p1_fetch.py` from a frozen API snapshot (date **2026-06-04**), using the
+frozen extractor `code/p1_extract_v1.py` and the frozen 51-codepoint instrument
+`code/p1_codepoints_v1.csv`. Sampling: simple random sample **N = 4,000** PMC OA 2024
+research articles, **seed = 20260603**. Pre-registration: OSF `osf.io/269b5`.
 
-**Primary cohort** (the analysis population, N = 69,632): `version == 1` AND
-`2020-01-01 <= deposit_date_doi <= 2025-12-31` AND `disc_len >= 500`.
-**Era split:** `post_ChatGPT = 1` if `deposit_date_doi >= 2022-11-30`, else `0`.
+Sampling frame = PMC OA `oa_file_list.csv` (public PMC FTP), snapshot SHA-256
+`83bef966a0490916c5864a5d2be883eac03b9afe1473144356f28cce049690d4`, pool size 709,947.
 
-## Identifiers and dates
+JATS is the **reference** ("ground truth, downstream"), not a "source": the four sources
+(PubMed, Crossref, OpenAlex, Semantic Scholar) are each compared to the same JATS.
+
+---
+
+## `p1_matrix_long.csv` — primary analytic table (816,000 rows = 4,000 × 4 sources × 51 codepoints)
 
 | Column | Type | Meaning |
 |---|---|---|
-| `doi` | string | medRxiv DOI. Two prefixes occur: `10.1101/…` and (from Dec 2025) `10.64898/…`. |
-| `year` | int | Year parsed from DOI; coarse, for reference only. |
-| `deposit_date` | date | **Defaulted to `YYYY-01-01` (year granularity only — 8 unique values).** Do NOT use for the era split. Retained unchanged from the pre-analysis extraction for audit. |
-| `deposit_date_doi` | date | **Canonical deposit date**, derived from the DOI date segment `YYYY.MM.DD` (`code/derive_doi_dates.py`). Empty only for 2019-format DOIs (out of window). Use this for cohort window and era split. |
-| `version` | int | Preprint version. Primary cohort uses `version == 1` (first deposit). |
+| `pmcid` | string | PMC accession, e.g. `PMC11543223`. |
+| `pmid` | string | PubMed ID (operat → NCBI ID Converter). **Empty** if unresolved → PubMed source non-eligible. |
+| `doi` | string | DOI (JATS `<article-id>` → ID Converter). **Empty** if unresolved → DOI-keyed sources (Crossref/OpenAlex/S2) non-eligible. |
+| `domain` | string | **Always empty — by design.** Domain subgrouping was exploratory and not computed in the confirmatory analysis; column retained for schema stability. |
+| `publisher` | string | Publisher from Crossref `message.publisher`. Empty when Crossref returned nothing for the paper. |
+| `source` | enum | API under evaluation: `pubmed` \| `crossref` \| `openalex` \| `s2`. (JATS reference is encoded via `jats_present`, not as a `source` row.) |
+| `codepoint` | string | Unicode codepoint, hex form `U+XXXX` (one of the 51 in the frozen instrument). |
+| `class_id` | int | Character class: `1`=typographic (dashes/quotes), `2`=math/science, `3`=Greek, `4`=sub/superscript, `5`=special whitespace, `6`=misc. |
+| `role` | enum | `primary` (classes 1,2,3,5) or `exploratory` (classes 4,6). |
+| `jats_present` | 0/1 | 1 iff the codepoint occurs ≥1× in the JATS (reference) abstract. **Constant across the four `source` rows** for a given (`pmcid`,`codepoint`). |
+| `source_present` | 0/1 | 1 iff the codepoint occurs ≥1× in *this* source's returned abstract. 0 when the source is non-eligible. |
+| `source_eligible` | 0/1 | 1 iff this source returned a non-empty abstract (after whitespace strip); 0 otherwise (empty / missing key / 404 / timeout / no ID). |
 
-## Section measurements
+**Estimands** (see `code/p1_analyze.py`): RQ1a conditional = mean `source_present` among
+rows with `jats_present=1 ∧ source_eligible=1`, per (class × source), paper-level (class
+preserved iff any codepoint of the class present). RQ1b end-to-end = among `jats_present=1`,
+fraction `source_eligible=1 ∧ source_present=1`. RQ2 coverage = mean `source_eligible`.
 
-For each IMRaD-style section, two columns: `<sec>_len` (character count of **prose only**)
-and `<sec>_em` (count of em-dash U+2014 in that prose). Non-prose is stripped before
-counting: tables, figures, formulas/math, and reference lists are removed
-(`strip_non_prose_xml` in `code/stage2_em_extraction.py`). This is why an independent
-re-parse that does not strip non-prose may report a larger `_len` while `_em` still matches.
+---
 
-| Prefix | Section |
+## `p1_coverage.csv` — coverage / non-eligibility catalog (16,000 rows = 4,000 × 4)
+
+| Column | Type | Meaning |
+|---|---|---|
+| `pmcid` | string | PMC accession. |
+| `source` | enum | `pubmed` \| `crossref` \| `openalex` \| `s2`. |
+| `abstract_nonempty` | 0/1 | 1 = source returned a non-empty abstract (eligible). |
+| `reason` | enum | `ok` \| `empty` \| `missing_key` \| `no_id` \| `404` \| `http_4xx` \| `timeout` \| `error`. |
+| `publisher` | string | Crossref publisher (as above). |
+
+---
+
+## Other files
+
+| File | Contents |
 |---|---|
-| `disc_` | Discussion — **the primary section** (`disc_em >= 1` is the primary endpoint) |
-| `results_` | Results |
-| `abstract_` | Abstract |
-| `intro_` | Introduction |
-| `methods_` | Methods |
-| `conc_` | Conclusion (if present as a distinct section) |
-| `ack_` | Acknowledgments (utility-section placebo) |
-| `das_` | Data-availability statement (utility-section placebo) |
+| `p1_sample.json` | The 4,000 sampled records (pmcid, pmid, doi, publisher), in walk order (seed 20260603, DISJOINT from the 500-paper pre-screen). |
+| `p1_prescreen_result.json` | Pre-screen (D-1): 500 included, Greek prevalence 12.6% [10.0–15.8] → N=4000; operat SHA-256, snapshot date, pool size, list of 500 pre-screen PMCIDs. |
+| `p1_subsup_structural.csv` | RQ4 (exploratory): per paper, structural `<sup>/<sub>` count vs Unicode sub/superscript (class 4) presence in JATS. |
+| `p1_openalex_rawtoken.csv` | OpenAlex exploratory "two states": codepoint presence in raw inverted-index tokens vs in reconstructed text. |
+| `p1_e6_worksheet.csv` | Mechanism-audit (RQ3) blind worksheet: 100 discordant records (50 source A / 50 source B), source label blinded to A/B. |
+| `p1_e6_coding_t1.csv`, `p1_e6_coding_t2.csv` | LLM auditor codings (intra-rater, two blind passes; see `code/p1_e6_audit_llm.py`). |
+| `p1_e6_panel_coding.csv` | Exploratory cross-model panel codings (inter-rater; `code/p1_e6_panel_llm.py`). |
+| `p1_e6_key.json` | A/B → source mapping, **unsealed only after both audit passes** (audit-blindness evidence). A=pubmed, B=openalex. |
 
-| Column | Type | Meaning |
-|---|---|---|
-| `<sec>_len` | int | Prose character count of the section (non-prose stripped). |
-| `<sec>_em` | int | Number of em-dashes (U+2014) in that prose. |
-| `has_disc` | 0/1 | 1 if a Discussion section was identified and `disc_em >= 1`. |
-
-## Paper-level metadata
-
-| Column | Type | Meaning |
-|---|---|---|
-| `first_author_cluster` | string | First-author identity key (ORCID where available, else a conservative name+initial+institution+country key) — the clustering unit for cluster-robust SE. |
-| `country` | string | First-author country (from affiliations). |
-| `category` | string | medRxiv subject category. |
-| `is_covid` | 0/1 | COVID-related paper (used in sensitivity s3). |
-| `n_authors` | int | Author count. |
-| `orcid_used` | 0/1 | 1 if the first-author cluster key used an ORCID (vs the fallback key). |
-| `parse_ok` | 0/1 | 1 if the XML parsed successfully. |
-| `section_titles_json` | json | Raw section titles found, for audit. |
-
-## Kobak excess-vocabulary flags  ⚠ see note
-
-`kobak_abs_<word>` and `kobak_disc_<word>` = 1 if `<word>` occurs in the abstract /
-Discussion respectively; `kobak_abs_any` / `kobak_disc_any` = 1 if any of the eight occur.
-The eight words **in these frozen columns** are: delve, intricate, underscore, boast,
-endeavor, showcase, underpinning, garner.
-
-> **⚠ Provenance note.** These frozen columns hold the *originally extracted* word list.
-> Two of them (`boast`, `underpinning`) were later found not to be on Kobak et al.'s
-> published excess-vocabulary list. The **canonical** Kobak supporting analysis reported in
-> the manuscript (composite OR 4.05 abstracts / 4.08 Discussion) uses a *corrected* objective
-> top-8-by-frequency-ratio list (delve, showcase, meticulously, underscore, intricate,
-> garner, groundbreaking, leverage), computed in a separate re-extraction
-> (`results/kobak_topr8_FINAL_*`, `code/kobak_topr8_finalize.py`; see Deviations §4.6).
-> **Do not recompute the headline Kobak figure from these CSV columns** — they are the
-> superseded list. They are retained for audit/transparency only.
-
-## Discussion edge-case flags
-
-| Column | Type | Meaning |
-|---|---|---|
-| `disc_fused` | 0/1 | Discussion was a fused "Results and Discussion" section (handled per protocol). |
-| `disc_range_only` | 0/1 | The only em-dash(es) occurred in numeric ranges; sensitivity s6 reclassifies these to `HasEm = 0`. |
-
-## Reproduction pointers
-
-- Canonical analysis: `code/stage2_analysis_v3_dualprefix.py` → `results/stage2_analysis_v3_dualprefix_*`.
-- Date derivation: `code/derive_doi_dates.py`.
-- Sensitivity `s1_overlap_exclusion` exclusion list: `data/processed/exploratory_overlap_dois.csv` (1,558 DOIs).
+To reproduce: place `p1_matrix_long.csv` in `data/processed/` of the GitHub repo
+(`github.com/P-Czum/pmc-unicode-audit`) and run `python code/p1_analyze.py`.
