@@ -5,7 +5,7 @@ the PMC JATS abstract survives in the abstract returned by four post-publication
 Produced by `code/p1_fetch.py` from a frozen API snapshot (date **2026-06-04**), using the
 frozen extractor `code/p1_extract_v1.py` and the frozen 51-codepoint instrument
 `code/p1_codepoints_v1.csv`. Sampling: simple random sample **N = 4,000** PMC OA 2024
-research articles, **seed = 20260603**. Pre-registration: OSF `osf.io/269b5`.
+research articles, **seed = 20260603**. Pre-registration: OSF `osf.io/zjevr`.
 
 Sampling frame = PMC OA `oa_file_list.csv` (public PMC FTP), snapshot SHA-256
 `83bef966a0490916c5864a5d2be883eac03b9afe1473144356f28cce049690d4`, pool size 709,947.

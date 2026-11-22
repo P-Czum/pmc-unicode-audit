@@ -13,8 +13,13 @@ for 24.6% of papers (publisher-correlated; Elsevier and ACS 0%).
 
 This repository is a tool to reproduce the result, not a work diary.
 
+## Preprint
+Czuma P. *Invisible to humans, visible to machines: a preregistered audit of Unicode
+fidelity across four biomedical bibliographic APIs.* arXiv:2606.24897 (2026).
+DOI [10.48550/arXiv.2606.24897](https://doi.org/10.48550/arXiv.2606.24897).
+
 ## Pre-registration
-OSF (Open-Ended, embargoed until publication): https://osf.io/269b5
+OSF Registries (Open-Ended, registered 2026-06-04): https://osf.io/zjevr
 
 ## Companion paper
 Czuma P. *Em-ergence of the em-dash…* (medRxiv preprint study applying this audit's

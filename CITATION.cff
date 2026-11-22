@@ -8,7 +8,11 @@ type: software
 version: 1.0.0
 date-released: 2026-06-05
 doi: "10.5281/zenodo.20556349"
-url: "https://osf.io/269b5"
+url: "https://osf.io/zjevr"
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2606.24897"
+    description: "Preprint (arXiv:2606.24897)"
 license: MIT
 keywords:
   - Unicode
