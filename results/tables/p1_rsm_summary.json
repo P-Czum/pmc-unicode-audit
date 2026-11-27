@@ -1,0 +1,97 @@
+{
+ "dedup": {
+  "n_papers": 3997,
+  "doi": {
+   "n": 3996,
+   "present": 3996,
+   "raw_equal": 3994,
+   "norm_equal": 3995
+  },
+  "oa": {
+   "n": 3979,
+   "raw_equal": 0,
+   "norm_equal": 3979
+  },
+  "period": {
+   "pubmed": [
+    3974,
+    3999
+   ],
+   "crossref": [
+    7,
+    3979
+   ],
+   "openalex": [
+    28,
+    3997
+   ],
+   "s2": [
+    8,
+    3951
+   ]
+  },
+  "unrelated": {
+   "openalex": 28,
+   "pubmed": 1
+  },
+  "residual": {
+   "papers": 104,
+   "unrelated_title": 29,
+   "byte_order_mark": 8,
+   "html_entity": 7
+  }
+ },
+ "phrase_across_sources": {
+  "all_four": {
+   "papers": 1650,
+   "literal_in_all": 1,
+   "ascii_in_all": 4,
+   "no_spelling_in_all": 1645
+  },
+  "pubmed_crossref": {
+   "papers": 1681,
+   "literal_in_all": 2,
+   "ascii_in_all": 22,
+   "no_spelling_in_all": 1657
+  }
+ },
+ "pubmed_typographic_by_publisher": {
+  "eligible": 2113,
+  "kept": 12,
+  "publishers": 121,
+  "publishers_with_kept": 8,
+  "max_kept_by_one_publisher": 3,
+  "largest": [
+   [
+    "Springer Science and Business Media LLC",
+    3,
+    533
+   ],
+   [
+    "MDPI AG",
+    0,
+    401
+   ],
+   [
+    "Wiley",
+    0,
+    195
+   ],
+   [
+    "Frontiers Media SA",
+    0,
+    158
+   ],
+   [
+    "Elsevier BV",
+    0,
+    128
+   ],
+   [
+    "Public Library of Science (PLoS)",
+    0,
+    81
+   ]
+  ]
+ }
+}

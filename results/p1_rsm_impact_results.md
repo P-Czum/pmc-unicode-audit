@@ -5,19 +5,21 @@ Cells: count/denominator (percent; 95% Wilson CI).
 
 ## A. Duplicate detection by title: pairs NOT recognized as the same paper
 
-| Pair | Exact string | ASCII normalization | Unicode-aware normalization | Unicode-aware normalization, markup tags removed | Levenshtein similarity >= 0.95 | Levenshtein similarity >= 0.90 |
-|---|---|---|---|---|---|---|
-| PubMed – Crossref | 3950/3978 (99.3%; 99.0–99.5) | 578/3978 (14.5%; 13.5–15.7) | 201/3978 (5.1%; 4.4–5.8) | 103/3978 (2.6%; 2.1–3.1) | 168/3978 (4.2%; 3.6–4.9) | 79/3978 (2.0%; 1.6–2.5) |
-| PubMed – OpenAlex | 3955/3996 (99.0%; 98.6–99.2) | 610/3996 (15.3%; 14.2–16.4) | 233/3996 (5.8%; 5.1–6.6) | 132/3996 (3.3%; 2.8–3.9) | 192/3996 (4.8%; 4.2–5.5) | 106/3996 (2.7%; 2.2–3.2) |
-| PubMed – Semantic Scholar | 3921/3950 (99.3%; 98.9–99.5) | 449/3950 (11.4%; 10.4–12.4) | 29/3950 (0.7%; 0.5–1.1) | 29/3950 (0.7%; 0.5–1.1) | 19/3950 (0.5%; 0.3–0.8) | 15/3950 (0.4%; 0.2–0.6) |
-| Crossref – OpenAlex | 81/3979 (2.0%; 1.6–2.5) | 30/3979 (0.8%; 0.5–1.1) | 30/3979 (0.8%; 0.5–1.1) | 30/3979 (0.8%; 0.5–1.1) | 28/3979 (0.7%; 0.5–1.0) | 28/3979 (0.7%; 0.5–1.0) |
-| Crossref – Semantic Scholar | 261/3933 (6.6%; 5.9–7.5) | 233/3933 (5.9%; 5.2–6.7) | 181/3933 (4.6%; 4.0–5.3) | 85/3933 (2.2%; 1.8–2.7) | 136/3933 (3.5%; 2.9–4.1) | 56/3933 (1.4%; 1.1–1.8) |
-| OpenAlex – Semantic Scholar | 294/3951 (7.4%; 6.7–8.3) | 265/3951 (6.7%; 6.0–7.5) | 213/3951 (5.4%; 4.7–6.1) | 114/3951 (2.9%; 2.4–3.5) | 163/3951 (4.1%; 3.5–4.8) | 84/3951 (2.1%; 1.7–2.6) |
-| Any pair (per paper) | 3968/3997 (99.3%; 99.0–99.5) | 643/3997 (16.1%; 15.0–17.3) | 237/3997 (5.9%; 5.2–6.7) | 137/3997 (3.4%; 2.9–4.0) | 198/3997 (5.0%; 4.3–5.7) | 107/3997 (2.7%; 2.2–3.2) |
+| Pair | Exact string | ASCII normalization | ASCII normalization, markup tags removed | Unicode-aware normalization | Unicode-aware normalization, markup tags removed | Levenshtein similarity >= 0.95 | Levenshtein similarity >= 0.90 |
+|---|---|---|---|---|---|---|---|
+| PubMed – Crossref | 3950/3978 (99.3%; 99.0–99.5) | 578/3978 (14.5%; 13.5–15.7) | 476/3978 (12.0%; 11.0–13.0) | 201/3978 (5.1%; 4.4–5.8) | 68/3978 (1.7%; 1.4–2.2) | 168/3978 (4.2%; 3.6–4.9) | 79/3978 (2.0%; 1.6–2.5) |
+| PubMed – OpenAlex | 3955/3996 (99.0%; 98.6–99.2) | 610/3996 (15.3%; 14.2–16.4) | 505/3996 (12.6%; 11.6–13.7) | 233/3996 (5.8%; 5.1–6.6) | 98/3996 (2.5%; 2.0–3.0) | 192/3996 (4.8%; 4.2–5.5) | 106/3996 (2.7%; 2.2–3.2) |
+| PubMed – Semantic Scholar | 3921/3950 (99.3%; 98.9–99.5) | 449/3950 (11.4%; 10.4–12.4) | 449/3950 (11.4%; 10.4–12.4) | 29/3950 (0.7%; 0.5–1.1) | 29/3950 (0.7%; 0.5–1.1) | 19/3950 (0.5%; 0.3–0.8) | 15/3950 (0.4%; 0.2–0.6) |
+| Crossref – OpenAlex | 81/3979 (2.0%; 1.6–2.5) | 30/3979 (0.8%; 0.5–1.1) | 30/3979 (0.8%; 0.5–1.1) | 30/3979 (0.8%; 0.5–1.1) | 30/3979 (0.8%; 0.5–1.1) | 28/3979 (0.7%; 0.5–1.0) | 28/3979 (0.7%; 0.5–1.0) |
+| Crossref – Semantic Scholar | 261/3933 (6.6%; 5.9–7.5) | 233/3933 (5.9%; 5.2–6.7) | 107/3933 (2.7%; 2.3–3.3) | 181/3933 (4.6%; 4.0–5.3) | 52/3933 (1.3%; 1.0–1.7) | 136/3933 (3.5%; 2.9–4.1) | 56/3933 (1.4%; 1.1–1.8) |
+| OpenAlex – Semantic Scholar | 294/3951 (7.4%; 6.7–8.3) | 265/3951 (6.7%; 6.0–7.5) | 137/3951 (3.5%; 2.9–4.1) | 213/3951 (5.4%; 4.7–6.1) | 82/3951 (2.1%; 1.7–2.6) | 163/3951 (4.1%; 3.5–4.8) | 84/3951 (2.1%; 1.7–2.6) |
+| Any pair (per paper) | 3968/3997 (99.3%; 99.0–99.5) | 643/3997 (16.1%; 15.0–17.3) | 541/3997 (13.5%; 12.5–14.6) | 237/3997 (5.9%; 5.2–6.7) | 104/3997 (2.6%; 2.2–3.1) | 198/3997 (5.0%; 4.3–5.7) | 107/3997 (2.7%; 2.2–3.2) |
 
 DOI in the PubMed record (retrieved by PMID): present 3996/3996 (100.0%; 99.9–100.0); equal to the PMC DOI as served 3994/3996 (99.9%; 99.8–100.0); equal after lower-casing and removing the resolver prefix 3995/3996 (100.0%; 99.9–100.0).
 DOI as served by OpenAlex vs Crossref (both retrieved by DOI): equal as served 0/3979 (0.0%; 0.0–0.1); equal after normalization 3979/3979 (100.0%; 99.9–100.0).
 Titles ending with a period: PubMed 3974/3999 (99.4%; 99.1–99.6); Crossref 7/3979 (0.2%; 0.1–0.4); OpenAlex 28/3997 (0.7%; 0.5–1.0); Semantic Scholar 8/3951 (0.2%; 0.1–0.4).
+Title unrelated to the titles from all other APIs (similarity < 0.5 to each, while the others agree): OpenAlex 28/3997 (0.7%; 0.5–1.0); PubMed 1/3997 (0.0%; 0.0–0.1).
+Papers still unmatched after Unicode-aware normalization with tags removed: 104; of these, an unrelated title in 29, a byte order mark (U+FEFF) in a title in 8, an HTML entity in a title in 7.
 
 ## B. Literal phrase retrieval: reference phrase found in the API abstract
 
@@ -34,6 +36,10 @@ Phrase = first character of the class in the JATS abstract with 20 characters on
 | special whitespace | OpenAlex | 0/1085 (0.0%; 0.0–0.4) | 833/1085 (76.8%; 74.2–79.2) | 860/1085 (79.3%; 76.7–81.6) |
 | special whitespace | Semantic Scholar | 502/1078 (46.6%; 43.6–49.6) | 370/1078 (34.3%; 31.5–37.2) | 952/1078 (88.3%; 86.3–90.1) |
 
+Typographic punctuation, papers with an abstract from all four APIs: 1650; phrase as in reference found in all of them: 1; phrase typed in ASCII found in all of them: 4; neither spelling found in all of them: 1645/1650 (99.7%; 99.3–99.9).
+
+Typographic punctuation, papers with an abstract from PubMed and Crossref: 1681; phrase as in reference found in all of them: 2; phrase typed in ASCII found in all of them: 22; neither spelling found in all of them: 1657/1681 (98.6%; 97.9–99.0).
+
 ## C. Em dash (U+2014) prevalence as seen through each source
 
 | Source | Abstracts with an em dash | Ratio to reference |
@@ -44,12 +50,18 @@ Phrase = first character of the class in the JATS abstract with 20 characters on
 | OpenAlex | 29/3977 (0.7%; 0.5–1.0) | 0.28 |
 | Semantic Scholar | 97/3933 (2.5%; 2.0–3.0) | 0.94 |
 
+Of the reference abstracts with an em dash, kept by each API (among abstracts the API returned): PubMed 1/104 (1.0%; 0.2–5.2); Crossref 80/83 (96.4%; 89.9–98.8); OpenAlex 28/104 (26.9%; 19.3–36.2); Semantic Scholar 96/104 (92.3%; 85.6–96.1).
+
 ## A (diagnostic). Characters that differ in title pairs matched only by the Unicode-aware rule
 
 | Pair | Pairs matched only by the Unicode-aware rule | Most frequent differing characters (pairs) |
 |---|---|---|
-| PubMed – Crossref | 378 | U+2019 right single quotation mark (123); U+2013 en dash (123); U+2010 hyphen (83); U+2014 em dash (44); U+201D right double quotation mark (15) |
-| PubMed – OpenAlex | 378 | U+2019 right single quotation mark (123); U+2013 en dash (123); U+2010 hyphen (83); U+2014 em dash (44); U+201D right double quotation mark (15) |
+| PubMed – Crossref | 378 | U+2019 right single quotation mark (123); U+2013 en dash (123); U+2010 hyphen (83); U+2014 em dash (44); U+201C left double quotation mark (15) |
+| PubMed – OpenAlex | 378 | U+2019 right single quotation mark (123); U+2013 en dash (123); U+2010 hyphen (83); U+2014 em dash (44); U+201C left double quotation mark (15) |
 | PubMed – Semantic Scholar | 422 | U+2013 en dash (125); U+2019 right single quotation mark (119); U+2010 hyphen (101); U+2014 em dash (45); U+00A0 no-break space (33) |
 | Crossref – Semantic Scholar | 52 | U+00A0 no-break space (36); U+2010 hyphen (12); U+2019 right single quotation mark (4); U+2013 en dash (1); U+2009 thin space (1) |
 | OpenAlex – Semantic Scholar | 52 | U+00A0 no-break space (36); U+2010 hyphen (12); U+2019 right single quotation mark (4); U+2013 en dash (1); U+2009 thin space (1) |
+
+## D. PubMed × typographic punctuation by publisher (descriptive, registered data)
+
+Eligible abstracts: 2113; preserved: 12; publishers: 121; publishers with at least one preserved abstract: 8; most preserved abstracts for one publisher: 3. Largest publishers (preserved/eligible): Springer Science and Business Media LLC 3/533; MDPI AG 0/401; Wiley 0/195; Frontiers Media SA 0/158; Elsevier BV 0/128; Public Library of Science (PLoS) 0/81.

@@ -1,0 +1,5 @@
+api,reference_abstracts_with_em_dash,returned,kept,pct,lo,hi
+PubMed,104,104,1,0.96,0.17,5.25
+Crossref,104,83,80,96.39,89.9,98.76
+OpenAlex,104,104,28,26.92,19.33,36.16
+Semantic Scholar,104,104,96,92.31,85.55,96.05

@@ -28,7 +28,7 @@ caution to the em-dash AI signal): https://osf.io/ucsqf
 ## Data availability
 - **Per-paper matrix and processed data** (`p1_matrix_long.csv` and others) are
   archived on Zenodo: DOI [10.5281/zenodo.20556349](https://doi.org/10.5281/zenodo.20556349)
-  (version 1.0.0). Version 1.1.0, DOI [10.5281/zenodo.24580685](https://doi.org/10.5281/zenodo.24580685),
+  (version 1.0.0). Version 1.1.1, DOI [10.5281/zenodo.24581445](https://doi.org/10.5281/zenodo.24581445),
   adds the per-record results of the exploratory analyses below.
 - **Sampling frame** (PMC OA `oa_file_list.csv`) is public PMC FTP data and is NOT
   redistributed here; the frozen snapshot is identified by SHA-256
@@ -58,13 +58,13 @@ python code/p1_rsm_impact.py --rebuild   # needs the raw API responses in data/r
 ```
 - **Duplicate detection:** titles of the same paper served by two APIs, compared under six
   matching rules (exact, ASCII normalization, Unicode-aware normalization, the same with markup
-  tags removed, Levenshtein similarity >= 0.95 and >= 0.90).
+  tags removed, Levenshtein similarity >= 0.95 and >= 0.90). Each normalization is also run with markup tags removed.
 - **Literal phrase matching:** a phrase from the reference abstract searched in the API abstract.
 - **Em dash prevalence** as seen through each source.
 
 Results: `results/p1_rsm_impact_results.md` and `results/tables/p1_rsm_*.csv`. The raw responses
 are not redistributed; the per-record results (identifiers and 0/1 outcomes) are in the Zenodo
-record, version 1.1.0. Additional dependencies: `rapidfuzz`, `lxml`.
+record, version 1.1.1 (1.1.0 inserted a space where a markup tag was removed, which inflated one result; corrected). Additional dependencies: `rapidfuzz`, `lxml`.
 
 ## Structure
 - `code/` — frozen instrument (`p1_codepoints_v1.csv`, `p1_extract_v1.py`,

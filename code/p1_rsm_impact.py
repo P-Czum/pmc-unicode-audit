@@ -120,10 +120,12 @@ def ascii_ws(s):
 
 # ---------- A. duplikaty ----------
 _ASCII_PUNCT = str.maketrans("", "", string.punctuation)
+TAG = re.compile(r"<[a-zA-Z/][^>]*>")
+ENTITY = re.compile(r"&(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);")
 
 
 def norm_ascii(s):
-    """Normalizacja „naiwna”: małe litery, usunięcie interpunkcji ASCII, zwinięcie białych znaków ASCII."""
+    """Normalizacja „naiwna”: małe litery, usunięcie interpunkcji ASCII (string.punctuation), zwinięcie białych znaków ASCII."""
     return ascii_ws(s.lower().translate(_ASCII_PUNCT))
 
 
@@ -134,11 +136,14 @@ def norm_unicode(s):
     return " ".join(s.split())
 
 
+def no_tags(s):
+    """Usuwa znaczniki bez wstawiania spacji: „CO<sub>2</sub>” -> „CO2”, tak jak wygląda tytuł podany bez znaczników.
+    (Wersja z 27.11.2026 wstawiała spację i zawyżała liczbę niedopasowań; poprawione po niezależnej recenzji.)"""
+    return TAG.sub("", s)
+
+
 def norm_doi(s):
     return re.sub(r"^https?://(dx\.)?doi\.org/", "", s.strip().lower())
-
-
-TAG = re.compile(r"<[a-zA-Z/][^>]*>")
 
 
 def lev(a, b):
@@ -149,9 +154,11 @@ def lev(a, b):
 RULES = [
     ("exact", "Exact string", lambda a, b: a == b),
     ("ascii_norm", "ASCII normalization", lambda a, b: norm_ascii(a) == norm_ascii(b)),
+    ("ascii_notags", "ASCII normalization, markup tags removed",
+     lambda a, b: norm_ascii(no_tags(a)) == norm_ascii(no_tags(b))),
     ("unicode_norm", "Unicode-aware normalization", lambda a, b: norm_unicode(a) == norm_unicode(b)),
     ("unicode_notags", "Unicode-aware normalization, markup tags removed",
-     lambda a, b: norm_unicode(TAG.sub(" ", a)) == norm_unicode(TAG.sub(" ", b))),
+     lambda a, b: norm_unicode(no_tags(a)) == norm_unicode(no_tags(b))),
     ("fuzzy95", "Levenshtein similarity >= 0.95", lambda a, b: lev(a, b) >= 0.95),
     ("fuzzy90", "Levenshtein similarity >= 0.90", lambda a, b: lev(a, b) >= 0.90),
 ]
@@ -162,6 +169,8 @@ def analysis_a(cache):
     n_paper = 0
     per_pair = {p: {"n": 0, **{key: 0 for key, _, _ in RULES}} for p in itertools.combinations(APIS, 2)}
     records, rescued = [], {p: collections.Counter() for p in per_pair}
+    unrelated = collections.Counter()      # tytuł niepodobny do tytułów ze wszystkich pozostałych API
+    residual = collections.Counter()       # prace nadal niedopasowane po regule unicode_notags: cechy tytułów
     for pmcid, rec in cache.items():
         t = {s: rec["title"].get(s) for s in APIS}
         t = {s: v for s, v in t.items() if v and v.strip()}
@@ -189,6 +198,18 @@ def analysis_a(cache):
                             rescued[(a, b)][ch] += 1
         for key in missed_any:
             paper[key] += missed_any[key]
+        odd = None
+        for s in t:
+            others = [o for o in t if o != s]
+            if (len(others) >= 2 and all(lev(t[s], t[o]) < 0.5 for o in others)
+                    and all(lev(t[x], t[y]) >= 0.5 for x, y in itertools.combinations(others, 2))):
+                unrelated[s] += 1
+                odd = s
+        if missed_any["unicode_notags"]:
+            residual["papers"] += 1
+            residual["unrelated_title"] += odd is not None
+            residual["byte_order_mark"] += any("﻿" in v for v in t.values())
+            residual["html_entity"] += any(ENTITY.search(v) for v in t.values())
     for (a, b), d in per_pair.items():
         row = {"pair": f"{LABEL[a]} – {LABEL[b]}", "n_pairs": d["n"]}
         for key, _, _ in RULES:
@@ -210,7 +231,13 @@ def analysis_a(cache):
     # identyfikator: DOI w rekordzie PubMed (pobranym po PMID) wobec DOI z PMC
     doi = {"n": 0, "present": 0, "raw_equal": 0, "norm_equal": 0}
     oa = {"n": 0, "raw_equal": 0, "norm_equal": 0}
+    period = {s: [0, 0] for s in APIS}   # tytuły zakończone kropką
     for rec in cache.values():
+        for s in APIS:
+            v = rec["title"].get(s)
+            if v and v.strip():
+                period[s][1] += 1
+                period[s][0] += v.strip().endswith(".")
         ref = rec["doi"].get("sample")
         if not ref:
             continue
@@ -232,15 +259,9 @@ def analysis_a(cache):
         for ch, k in cnt.most_common():
             chars.append({"pair": f"{LABEL[a]} – {LABEL[b]}", "pairs_matched_only_by_unicode_rule": n,
                           "codepoint": f"U+{ord(ch):04X}", "name": unicodedata.name(ch, "?"), "pairs": k})
-    # diagnostyka: tytuły zakończone kropką (PubMed dopisuje kropkę)
-    period = {s: [0, 0] for s in APIS}
-    for rec in cache.values():
-        for s in APIS:
-            v = rec["title"].get(s)
-            if v and v.strip():
-                period[s][1] += 1
-                period[s][0] += v.strip().endswith(".")
-    return rows, doi, oa, records, chars, period
+    diag = {"n_papers": n_paper, "doi": doi, "oa": oa, "period": period,
+            "unrelated": dict(unrelated), "residual": dict(residual)}
+    return rows, records, chars, diag
 
 
 # ---------- B. fraza dosłowna ----------
@@ -276,7 +297,21 @@ def analysis_b(cache):
                 row[f"{key}_lo"] = round(100 * lo, 2)
                 row[f"{key}_hi"] = round(100 * hi, 2)
             out.append(row)
-    return out, records
+    # czy jedna pisownia frazy działa we wszystkich źródłach naraz (typografia)
+    by_paper = collections.defaultdict(dict)
+    for r in records:
+        if r["class"] == CLASS_NAME[1]:
+            by_paper[r["pmcid"]][r["api"]] = r
+    across = {}
+    for name, group in (("all_four", APIS), ("pubmed_crossref", ["pubmed", "crossref"])):
+        papers = [p for p in by_paper.values() if all(s in p for s in group)]
+        lit = sum(all(p[s]["literal_found"] for s in group) for p in papers)
+        typed = sum(all(p[s]["ascii_query_found"] for s in group) for p in papers)
+        either = sum(all(p[s]["literal_found"] for s in group) or all(p[s]["ascii_query_found"] for s in group)
+                     for p in papers)
+        across[name] = {"papers": len(papers), "literal_in_all": lit, "ascii_in_all": typed,
+                        "no_spelling_in_all": len(papers) - either}
+    return out, records, across
 
 
 # ---------- C. myślnik jako marker ----------
@@ -295,7 +330,31 @@ def analysis_c(cache):
         out.append({"source": LABEL[s], "abstracts": n, "with_em_dash": k,
                     "pct": round(100 * rate, 2), "lo": round(100 * lo, 2), "hi": round(100 * hi, 2),
                     "ratio_to_reference": round(rate / ref_rate, 3)})
-    return out, records
+    # te same abstrakty: z abstraktów odniesienia z myślnikiem, w ilu API go zachowało
+    have = {r["pmcid"] for r in records if r["source"] == "jats" and r["has_em_dash"]}
+    paired = []
+    for s in APIS:
+        rr = [r for r in records if r["source"] == s and r["pmcid"] in have]
+        k, n = sum(r["has_em_dash"] for r in rr), len(rr)
+        lo, hi = wilson(k, n)
+        paired.append({"api": LABEL[s], "reference_abstracts_with_em_dash": len(have), "returned": n, "kept": k,
+                       "pct": round(100 * k / n, 2), "lo": round(100 * lo, 2), "hi": round(100 * hi, 2)})
+    return out, records, paired
+
+
+# ---------- D. PubMed × typografia według wydawcy (opisowo, na danych zarejestrowanych) ----------
+def analysis_d():
+    import pandas as pd
+    df = pd.read_csv(PROCESSED / "p1_matrix_long.csv",
+                     usecols=["pmcid", "publisher", "source", "class_id", "jats_present", "source_present", "source_eligible"])
+    df = df[(df["source"] == "pubmed") & (df["class_id"] == 1)]
+    g = df.groupby(["pmcid", "publisher"], dropna=False).agg(j=("jats_present", "max"), p=("source_present", "max"),
+                                                              e=("source_eligible", "max")).reset_index()
+    g = g[(g["j"] == 1) & (g["e"] == 1)]
+    pub = g.groupby("publisher", dropna=False).agg(n=("p", "size"), kept=("p", "sum")).sort_values("n", ascending=False)
+    return {"eligible": int(len(g)), "kept": int(g["p"].sum()), "publishers": int(len(pub)),
+            "publishers_with_kept": int((pub["kept"] > 0).sum()), "max_kept_by_one_publisher": int(pub["kept"].max()),
+            "largest": [(str(i), int(r["kept"]), int(r["n"])) for i, r in pub.head(6).iterrows()]}
 
 
 # ---------- zapis ----------
@@ -317,20 +376,27 @@ def main():
         cache = json.loads(CACHE.read_text(encoding="utf-8"))
     assert len(cache) == 4000, len(cache)
 
-    a_rows, doi, oa, a_rec, a_chars, period = analysis_a(cache)
-    b_rows, b_rec = analysis_b(cache)
-    c_rows, c_rec = analysis_c(cache)
+    a_rows, a_rec, a_chars, diag = analysis_a(cache)
+    b_rows, b_rec, across = analysis_b(cache)
+    c_rows, c_rec, c_paired = analysis_c(cache)
+    pub = analysis_d()
 
-    # kontrola z analizą zarejestrowaną: mianowniki RQ1a i liczba abstraktów JATS z myślnikiem
+    # kontrola z analizą zarejestrowaną: mianowniki RQ1a, liczba abstraktów JATS z myślnikiem, komórka PubMed × typografia
     b_n = {(r["class"], r["api"]): r["n"] for r in b_rows}
     assert b_n[("typographic punctuation", "PubMed")] == 2113, b_n
     assert b_n[("special whitespace", "OpenAlex")] == 1085, b_n
     assert c_rows[0]["with_em_dash"] == 104, c_rows[0]
+    assert (pub["kept"], pub["eligible"]) == (12, 2113), pub
 
     write_csv("p1_rsm_dedup_titles.csv", a_rows)
     write_csv("p1_rsm_phrase_retrieval.csv", b_rows)
     write_csv("p1_rsm_emdash_marker.csv", c_rows)
+    write_csv("p1_rsm_emdash_paired.csv", c_paired)
     write_csv("p1_rsm_dedup_chars.csv", a_chars)
+    doi, oa, period = diag["doi"], diag["oa"], diag["period"]
+    summary = {"dedup": {k: diag[k] for k in ("n_papers", "doi", "oa", "period", "unrelated", "residual")},
+               "phrase_across_sources": across, "pubmed_typographic_by_publisher": pub}
+    (TABLES / "p1_rsm_summary.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False), encoding="utf-8")
     # dane per rekord (bez tekstu): każdą liczbę z tabel da się z nich przeliczyć
     write_csv("p1_rsm_dedup_pairs.csv", a_rec, PROCESSED)
     write_csv("p1_rsm_phrase_records.csv", b_rec, PROCESSED)
@@ -344,13 +410,19 @@ def main():
          "|---|" + "---|" * len(RULES)]
     for r in a_rows:
         L.append(f"| {r['pair']} | " + " | ".join(pct(r[f"{k}_missed"], r["n_pairs"]) for k, _, _ in RULES) + " |")
+    res = diag["residual"]
     L += ["",
           f"DOI in the PubMed record (retrieved by PMID): present {pct(doi['present'], doi['n'])}; "
           f"equal to the PMC DOI as served {pct(doi['raw_equal'], doi['n'])}; "
           f"equal after lower-casing and removing the resolver prefix {pct(doi['norm_equal'], doi['n'])}.",
           f"DOI as served by OpenAlex vs Crossref (both retrieved by DOI): equal as served {pct(oa['raw_equal'], oa['n'])}; "
           f"equal after normalization {pct(oa['norm_equal'], oa['n'])}.",
-          "Titles ending with a period: " + "; ".join(f"{LABEL[s]} {pct(k, n)}" for s, (k, n) in period.items()) + ".", "",
+          "Titles ending with a period: " + "; ".join(f"{LABEL[s]} {pct(k, n)}" for s, (k, n) in period.items()) + ".",
+          "Title unrelated to the titles from all other APIs (similarity < 0.5 to each, while the others agree): "
+          + "; ".join(f"{LABEL[s]} {pct(k, diag['n_papers'])}" for s, k in diag["unrelated"].items()) + ".",
+          f"Papers still unmatched after Unicode-aware normalization with tags removed: {res.get('papers', 0)}; of these, "
+          f"an unrelated title in {res.get('unrelated_title', 0)}, a byte order mark (U+FEFF) in a title in "
+          f"{res.get('byte_order_mark', 0)}, an HTML entity in a title in {res.get('html_entity', 0)}.", "",
           "## B. Literal phrase retrieval: reference phrase found in the API abstract", "",
           f"Phrase = first character of the class in the JATS abstract with {WINDOW} characters on each side.", "",
           "| Class | API | Phrase as in reference | Phrase typed in ASCII | Both sides folded to ASCII |",
@@ -358,10 +430,17 @@ def main():
     for r in b_rows:
         L.append(f"| {r['class']} | {r['api']} | {pct(r['literal_found'], r['n'])} | "
                  f"{pct(r['ascii_query_found'], r['n'])} | {pct(r['both_folded_found'], r['n'])} |")
+    for name, lab in (("all_four", "all four APIs"), ("pubmed_crossref", "PubMed and Crossref")):
+        x = across[name]
+        L += ["", f"Typographic punctuation, papers with an abstract from {lab}: {x['papers']}; phrase as in reference found "
+                  f"in all of them: {x['literal_in_all']}; phrase typed in ASCII found in all of them: {x['ascii_in_all']}; "
+                  f"neither spelling found in all of them: {pct(x['no_spelling_in_all'], x['papers'])}."]
     L += ["", "## C. Em dash (U+2014) prevalence as seen through each source", "",
           "| Source | Abstracts with an em dash | Ratio to reference |", "|---|---|---|"]
     for r in c_rows:
         L.append(f"| {r['source']} | {pct(r['with_em_dash'], r['abstracts'])} | {r['ratio_to_reference']:.2f} |")
+    L += ["", "Of the reference abstracts with an em dash, kept by each API (among abstracts the API returned): "
+          + "; ".join(f"{r['api']} {pct(r['kept'], r['returned'])}" for r in c_paired) + "."]
     L += ["", "## A (diagnostic). Characters that differ in title pairs matched only by the Unicode-aware rule", "",
           "| Pair | Pairs matched only by the Unicode-aware rule | Most frequent differing characters (pairs) |",
           "|---|---|---|"]
@@ -369,6 +448,11 @@ def main():
         rr = [r for r in a_chars if r["pair"] == pair]
         L.append(f"| {pair} | {rr[0]['pairs_matched_only_by_unicode_rule']} | "
                  + "; ".join(f"{r['codepoint']} {r['name'].lower()} ({r['pairs']})" for r in rr[:5]) + " |")
+    L += ["", "## D. PubMed × typographic punctuation by publisher (descriptive, registered data)", "",
+          f"Eligible abstracts: {pub['eligible']}; preserved: {pub['kept']}; publishers: {pub['publishers']}; publishers with at "
+          f"least one preserved abstract: {pub['publishers_with_kept']}; most preserved abstracts for one publisher: "
+          f"{pub['max_kept_by_one_publisher']}. Largest publishers (preserved/eligible): "
+          + "; ".join(f"{n} {k}/{m}" for n, k, m in pub["largest"]) + "."]
     REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 
