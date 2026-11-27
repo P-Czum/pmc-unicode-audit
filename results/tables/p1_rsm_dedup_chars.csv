@@ -1,0 +1,43 @@
+pair,pairs_matched_only_by_unicode_rule,codepoint,name,pairs
+PubMed – Crossref,378,U+2019,RIGHT SINGLE QUOTATION MARK,123
+PubMed – Crossref,378,U+2013,EN DASH,123
+PubMed – Crossref,378,U+2010,HYPHEN,83
+PubMed – Crossref,378,U+2014,EM DASH,44
+PubMed – Crossref,378,U+201D,RIGHT DOUBLE QUOTATION MARK,15
+PubMed – Crossref,378,U+201C,LEFT DOUBLE QUOTATION MARK,15
+PubMed – Crossref,378,U+2018,LEFT SINGLE QUOTATION MARK,10
+PubMed – Crossref,378,U+00A0,NO-BREAK SPACE,3
+PubMed – Crossref,378,U+2032,PRIME,3
+PubMed – Crossref,378,U+2009,THIN SPACE,1
+PubMed – Crossref,378,U+2020,DAGGER,1
+PubMed – OpenAlex,378,U+2019,RIGHT SINGLE QUOTATION MARK,123
+PubMed – OpenAlex,378,U+2013,EN DASH,123
+PubMed – OpenAlex,378,U+2010,HYPHEN,83
+PubMed – OpenAlex,378,U+2014,EM DASH,44
+PubMed – OpenAlex,378,U+201D,RIGHT DOUBLE QUOTATION MARK,15
+PubMed – OpenAlex,378,U+201C,LEFT DOUBLE QUOTATION MARK,15
+PubMed – OpenAlex,378,U+2018,LEFT SINGLE QUOTATION MARK,10
+PubMed – OpenAlex,378,U+00A0,NO-BREAK SPACE,3
+PubMed – OpenAlex,378,U+2032,PRIME,3
+PubMed – OpenAlex,378,U+2009,THIN SPACE,1
+PubMed – OpenAlex,378,U+2020,DAGGER,1
+PubMed – Semantic Scholar,422,U+2013,EN DASH,125
+PubMed – Semantic Scholar,422,U+2019,RIGHT SINGLE QUOTATION MARK,119
+PubMed – Semantic Scholar,422,U+2010,HYPHEN,101
+PubMed – Semantic Scholar,422,U+2014,EM DASH,45
+PubMed – Semantic Scholar,422,U+00A0,NO-BREAK SPACE,33
+PubMed – Semantic Scholar,422,U+201D,RIGHT DOUBLE QUOTATION MARK,15
+PubMed – Semantic Scholar,422,U+201C,LEFT DOUBLE QUOTATION MARK,15
+PubMed – Semantic Scholar,422,U+2018,LEFT SINGLE QUOTATION MARK,11
+PubMed – Semantic Scholar,422,U+2032,PRIME,4
+PubMed – Semantic Scholar,422,U+2020,DAGGER,2
+Crossref – Semantic Scholar,52,U+00A0,NO-BREAK SPACE,36
+Crossref – Semantic Scholar,52,U+2010,HYPHEN,12
+Crossref – Semantic Scholar,52,U+2019,RIGHT SINGLE QUOTATION MARK,4
+Crossref – Semantic Scholar,52,U+2013,EN DASH,1
+Crossref – Semantic Scholar,52,U+2009,THIN SPACE,1
+OpenAlex – Semantic Scholar,52,U+00A0,NO-BREAK SPACE,36
+OpenAlex – Semantic Scholar,52,U+2010,HYPHEN,12
+OpenAlex – Semantic Scholar,52,U+2019,RIGHT SINGLE QUOTATION MARK,4
+OpenAlex – Semantic Scholar,52,U+2013,EN DASH,1
+OpenAlex – Semantic Scholar,52,U+2009,THIN SPACE,1

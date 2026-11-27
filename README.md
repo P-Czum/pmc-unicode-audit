@@ -27,7 +27,9 @@ caution to the em-dash AI signal): https://osf.io/ucsqf
 
 ## Data availability
 - **Per-paper matrix and processed data** (`p1_matrix_long.csv` and others) are
-  archived on Zenodo: DOI [10.5281/zenodo.20556349](https://doi.org/10.5281/zenodo.20556349).
+  archived on Zenodo: DOI [10.5281/zenodo.20556349](https://doi.org/10.5281/zenodo.20556349)
+  (version 1.0.0). Version 1.1.0, DOI [10.5281/zenodo.24580685](https://doi.org/10.5281/zenodo.24580685),
+  adds the per-record results of the exploratory analyses below.
 - **Sampling frame** (PMC OA `oa_file_list.csv`) is public PMC FTP data and is NOT
   redistributed here; the frozen snapshot is identified by SHA-256
   `83bef966a0490916c5864a5d2be883eac03b9afe1473144356f28cce049690d4` (date 2026-06-04,
@@ -47,6 +49,22 @@ OpenAlex×whitespace 0/1085=0.0% (loss); math & Greek faithful in all four APIs;
 coverage PubMed 3974/4000, Crossref 3017/4000, OpenAlex 3977/4000, S2 3933/4000;
 JATS-positive funnel typo 2114 / math 639 / greek 448 / whitespace 1086;
 E6 intra-rater κ=1.000, both loss cells retained (≥90% deterministic).
+
+## Exploratory analyses of consequences for evidence synthesis (not preregistered)
+Added in November 2026, after the registered results were known. They use the same frozen
+API responses of 4 June 2026.
+```
+python code/p1_rsm_impact.py --rebuild   # needs the raw API responses in data/raw/p1_run/
+```
+- **Duplicate detection:** titles of the same paper served by two APIs, compared under six
+  matching rules (exact, ASCII normalization, Unicode-aware normalization, the same with markup
+  tags removed, Levenshtein similarity >= 0.95 and >= 0.90).
+- **Literal phrase matching:** a phrase from the reference abstract searched in the API abstract.
+- **Em dash prevalence** as seen through each source.
+
+Results: `results/p1_rsm_impact_results.md` and `results/tables/p1_rsm_*.csv`. The raw responses
+are not redistributed; the per-record results (identifiers and 0/1 outcomes) are in the Zenodo
+record, version 1.1.0. Additional dependencies: `rapidfuzz`, `lxml`.
 
 ## Structure
 - `code/` — frozen instrument (`p1_codepoints_v1.csv`, `p1_extract_v1.py`,

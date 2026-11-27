@@ -7,3 +7,6 @@ requests>=2.31
 # E6 mechanism audit (optional; only to re-run the LLM auditor/panel)
 # anthropic>=0.39        # p1_e6_audit_llm.py  (needs ANTHROPIC_API_KEY in .env)
 # openai>=1.0            # p1_e6_panel_llm.py via OpenRouter (needs OPENROUTER_API_KEY)
+# Exploratory impact analyses (p1_rsm_impact.py)
+rapidfuzz>=3.0
+lxml>=4.9

@@ -1,0 +1,6 @@
+source,abstracts,with_em_dash,pct,lo,hi,ratio_to_reference
+PMC JATS (reference),3975,104,2.62,2.16,3.16,1.0
+PubMed,3974,1,0.03,0.0,0.14,0.01
+Crossref,3017,81,2.68,2.17,3.32,1.026
+OpenAlex,3977,29,0.73,0.51,1.05,0.279
+Semantic Scholar,3933,97,2.47,2.03,3.0,0.943
